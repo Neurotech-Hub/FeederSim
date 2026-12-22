@@ -1,0 +1,2301 @@
+{
+  "generated": "2026-12-21T14:24:53.067Z",
+  "source": "results/jamming/hybrid/settled/failure-mode-loaded.json",
+  "activeParticles": 497,
+  "penetrationLimitUm": 10,
+  "diagnosticBisection": false,
+  "rotations": [
+    {
+      "proposedRotationDeg": 0,
+      "surfaceTravelAt7mmUm": 0,
+      "proximityCandidates": 62,
+      "screeningMs": 11.113374999999905,
+      "existingPenetration": 60,
+      "existingPenetrationPellets": 13,
+      "existingPenetrationDebris": 47,
+      "proposedInterference": 60,
+      "newlyGeneratedInterference": 0,
+      "newlyGeneratedPellets": 0,
+      "newlyGeneratedDebris": 0,
+      "details": [
+        {
+          "id": 1,
+          "kind": "pellet",
+          "currentClearanceUm": -53.67011335487802,
+          "proposedClearanceUm": -53.67011335487802,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 2,
+          "kind": "pellet",
+          "currentClearanceUm": -28.17588450708267,
+          "proposedClearanceUm": -28.17588450708267,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 19,
+          "kind": "pellet",
+          "currentClearanceUm": -20.874558649254613,
+          "proposedClearanceUm": -20.874558649254613,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 40,
+          "kind": "pellet",
+          "currentClearanceUm": -26.911191512204223,
+          "proposedClearanceUm": -26.911191512204223,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 53,
+          "kind": "pellet",
+          "currentClearanceUm": -43.22114537204608,
+          "proposedClearanceUm": -43.22114537204608,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 65,
+          "kind": "pellet",
+          "currentClearanceUm": -62.94423745740237,
+          "proposedClearanceUm": -62.94423745740237,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 72,
+          "kind": "pellet",
+          "currentClearanceUm": -67.85542178870413,
+          "proposedClearanceUm": -67.85542178870413,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 74,
+          "kind": "pellet",
+          "currentClearanceUm": -111.63490352536846,
+          "proposedClearanceUm": -111.63490352536846,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 85,
+          "kind": "pellet",
+          "currentClearanceUm": -76.76773799794069,
+          "proposedClearanceUm": -76.76773799794069,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 111,
+          "kind": "pellet",
+          "currentClearanceUm": -20.6378658034064,
+          "proposedClearanceUm": -20.6378658034064,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 121,
+          "kind": "pellet",
+          "currentClearanceUm": -76.1814067345109,
+          "proposedClearanceUm": -76.1814067345109,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 126,
+          "kind": "pellet",
+          "currentClearanceUm": -18.181720574110074,
+          "proposedClearanceUm": -18.181720574110074,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 165,
+          "kind": "pellet",
+          "currentClearanceUm": -69.272421059186,
+          "proposedClearanceUm": -69.272421059186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 201,
+          "kind": "debris",
+          "currentClearanceUm": -29.975381110953677,
+          "proposedClearanceUm": -29.975381110953677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 209,
+          "kind": "debris",
+          "currentClearanceUm": -33.50717271994653,
+          "proposedClearanceUm": -33.50717271994653,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 220,
+          "kind": "debris",
+          "currentClearanceUm": -25.84140264361937,
+          "proposedClearanceUm": -25.84140264361937,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 224,
+          "kind": "debris",
+          "currentClearanceUm": -63.98931719477411,
+          "proposedClearanceUm": -63.98931719477411,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 238,
+          "kind": "debris",
+          "currentClearanceUm": -32.8668694515635,
+          "proposedClearanceUm": -32.8668694515635,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 241,
+          "kind": "debris",
+          "currentClearanceUm": -57.271268864568945,
+          "proposedClearanceUm": -57.271268864568945,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 246,
+          "kind": "debris",
+          "currentClearanceUm": -36.841638540328006,
+          "proposedClearanceUm": -36.841638540328006,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 248,
+          "kind": "debris",
+          "currentClearanceUm": -17.9825361457869,
+          "proposedClearanceUm": -17.9825361457869,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 250,
+          "kind": "debris",
+          "currentClearanceUm": -3.64828708361494,
+          "proposedClearanceUm": -3.64828708361494,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 252,
+          "kind": "debris",
+          "currentClearanceUm": -23.75676293094438,
+          "proposedClearanceUm": -23.75676293094438,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 255,
+          "kind": "debris",
+          "currentClearanceUm": -18.789912481634907,
+          "proposedClearanceUm": -18.789912481634907,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 257,
+          "kind": "debris",
+          "currentClearanceUm": -25.36398969200639,
+          "proposedClearanceUm": -25.36398969200639,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 271,
+          "kind": "debris",
+          "currentClearanceUm": -38.874668720013766,
+          "proposedClearanceUm": -38.874668720013766,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 277,
+          "kind": "debris",
+          "currentClearanceUm": -18.603788479717725,
+          "proposedClearanceUm": -18.603788479717725,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 278,
+          "kind": "debris",
+          "currentClearanceUm": -139.3652609949943,
+          "proposedClearanceUm": -139.3652609949943,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 283,
+          "kind": "debris",
+          "currentClearanceUm": -33.7447873083492,
+          "proposedClearanceUm": -33.7447873083492,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 299,
+          "kind": "debris",
+          "currentClearanceUm": -24.39528632676251,
+          "proposedClearanceUm": -24.39528632676251,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 309,
+          "kind": "debris",
+          "currentClearanceUm": -26.627199654809058,
+          "proposedClearanceUm": -26.627199654809058,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 319,
+          "kind": "debris",
+          "currentClearanceUm": -39.25244026739549,
+          "proposedClearanceUm": -39.25244026739549,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 334,
+          "kind": "debris",
+          "currentClearanceUm": -12.223253398734458,
+          "proposedClearanceUm": -12.223253398734458,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 342,
+          "kind": "debris",
+          "currentClearanceUm": -17.814698846598297,
+          "proposedClearanceUm": -17.814698846598297,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 346,
+          "kind": "debris",
+          "currentClearanceUm": -66.43645368716186,
+          "proposedClearanceUm": -66.43645368716186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 347,
+          "kind": "debris",
+          "currentClearanceUm": -25.873521838258906,
+          "proposedClearanceUm": -25.873521838258906,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 356,
+          "kind": "debris",
+          "currentClearanceUm": -20.245935056142276,
+          "proposedClearanceUm": -20.245935056142276,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 359,
+          "kind": "debris",
+          "currentClearanceUm": -21.946890860926434,
+          "proposedClearanceUm": -21.946890860926434,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 375,
+          "kind": "debris",
+          "currentClearanceUm": -37.82718895434771,
+          "proposedClearanceUm": -37.82718895434771,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 376,
+          "kind": "debris",
+          "currentClearanceUm": -46.140582891408656,
+          "proposedClearanceUm": -46.140582891408656,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 383,
+          "kind": "debris",
+          "currentClearanceUm": -159.4408820476518,
+          "proposedClearanceUm": -159.4408820476518,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 384,
+          "kind": "debris",
+          "currentClearanceUm": -26.062107569814962,
+          "proposedClearanceUm": -26.062107569814962,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 386,
+          "kind": "debris",
+          "currentClearanceUm": -20.48330857000062,
+          "proposedClearanceUm": -20.48330857000062,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 388,
+          "kind": "debris",
+          "currentClearanceUm": -27.849007286806227,
+          "proposedClearanceUm": -27.849007286806227,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 394,
+          "kind": "debris",
+          "currentClearanceUm": -116.00308411470147,
+          "proposedClearanceUm": -116.00308411470147,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 404,
+          "kind": "debris",
+          "currentClearanceUm": -442.73642667101535,
+          "proposedClearanceUm": -442.73642667101535,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 406,
+          "kind": "debris",
+          "currentClearanceUm": -45.965344027927266,
+          "proposedClearanceUm": -45.965344027927266,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 411,
+          "kind": "debris",
+          "currentClearanceUm": -44.2385614453677,
+          "proposedClearanceUm": -44.2385614453677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 415,
+          "kind": "debris",
+          "currentClearanceUm": -31.822740923262423,
+          "proposedClearanceUm": -31.822740923262423,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 421,
+          "kind": "debris",
+          "currentClearanceUm": -10.461285830438847,
+          "proposedClearanceUm": -10.461285830438847,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 427,
+          "kind": "debris",
+          "currentClearanceUm": -8.070463468963263,
+          "proposedClearanceUm": -8.070463468963263,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 435,
+          "kind": "debris",
+          "currentClearanceUm": -41.088820565317214,
+          "proposedClearanceUm": -41.088820565317214,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 440,
+          "kind": "debris",
+          "currentClearanceUm": -45.63991614118195,
+          "proposedClearanceUm": -45.63991614118195,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 450,
+          "kind": "debris",
+          "currentClearanceUm": -104.96244221868582,
+          "proposedClearanceUm": -104.96244221868582,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 458,
+          "kind": "debris",
+          "currentClearanceUm": -27.440066081262742,
+          "proposedClearanceUm": -27.440066081262742,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 459,
+          "kind": "debris",
+          "currentClearanceUm": -19.528106371724085,
+          "proposedClearanceUm": -19.528106371724085,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 470,
+          "kind": "debris",
+          "currentClearanceUm": -11.05372765824009,
+          "proposedClearanceUm": -11.05372765824009,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 472,
+          "kind": "debris",
+          "currentClearanceUm": -26.132474122112963,
+          "proposedClearanceUm": -26.132474122112963,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 482,
+          "kind": "debris",
+          "currentClearanceUm": -13.295356610805772,
+          "proposedClearanceUm": -13.295356610805772,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 483,
+          "kind": "debris",
+          "currentClearanceUm": -48.460772521581816,
+          "proposedClearanceUm": -48.460772521581816,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 485,
+          "kind": "debris",
+          "currentClearanceUm": -25.611600827703597,
+          "proposedClearanceUm": -25.611600827703597,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 496,
+          "kind": "debris",
+          "currentClearanceUm": -33.33848411298055,
+          "proposedClearanceUm": -33.33848411298055,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        }
+      ]
+    },
+    {
+      "proposedRotationDeg": 0.01125,
+      "surfaceTravelAt7mmUm": 1.3744467859455347,
+      "proximityCandidates": 62,
+      "screeningMs": 11.185665999999856,
+      "existingPenetration": 60,
+      "existingPenetrationPellets": 13,
+      "existingPenetrationDebris": 47,
+      "proposedInterference": 60,
+      "newlyGeneratedInterference": 0,
+      "newlyGeneratedPellets": 0,
+      "newlyGeneratedDebris": 0,
+      "details": [
+        {
+          "id": 1,
+          "kind": "pellet",
+          "currentClearanceUm": -53.67011335487802,
+          "proposedClearanceUm": -53.67011335487802,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 2,
+          "kind": "pellet",
+          "currentClearanceUm": -28.17588450708267,
+          "proposedClearanceUm": -28.17588450708267,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 19,
+          "kind": "pellet",
+          "currentClearanceUm": -20.874558649254613,
+          "proposedClearanceUm": -20.874558649254613,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 40,
+          "kind": "pellet",
+          "currentClearanceUm": -26.911191512204223,
+          "proposedClearanceUm": -26.898548932845603,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 53,
+          "kind": "pellet",
+          "currentClearanceUm": -43.22114537204608,
+          "proposedClearanceUm": -43.22114537204608,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 65,
+          "kind": "pellet",
+          "currentClearanceUm": -62.94423745740237,
+          "proposedClearanceUm": -62.94423745740237,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 72,
+          "kind": "pellet",
+          "currentClearanceUm": -67.85542178870413,
+          "proposedClearanceUm": -67.85542178870413,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 74,
+          "kind": "pellet",
+          "currentClearanceUm": -111.63490352536846,
+          "proposedClearanceUm": -111.63490352536846,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 85,
+          "kind": "pellet",
+          "currentClearanceUm": -76.76773799794069,
+          "proposedClearanceUm": -76.76773799794069,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 111,
+          "kind": "pellet",
+          "currentClearanceUm": -20.6378658034064,
+          "proposedClearanceUm": -20.6378658034064,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 121,
+          "kind": "pellet",
+          "currentClearanceUm": -76.1814067345109,
+          "proposedClearanceUm": -76.1814067345109,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 126,
+          "kind": "pellet",
+          "currentClearanceUm": -18.181720574110074,
+          "proposedClearanceUm": -18.170778260070616,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 165,
+          "kind": "pellet",
+          "currentClearanceUm": -69.272421059186,
+          "proposedClearanceUm": -69.272421059186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 201,
+          "kind": "debris",
+          "currentClearanceUm": -29.975381110953677,
+          "proposedClearanceUm": -29.975381110953677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 209,
+          "kind": "debris",
+          "currentClearanceUm": -33.50717271994653,
+          "proposedClearanceUm": -33.50717271994653,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 220,
+          "kind": "debris",
+          "currentClearanceUm": -25.84140264361937,
+          "proposedClearanceUm": -25.84140264361937,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 224,
+          "kind": "debris",
+          "currentClearanceUm": -63.98931719477411,
+          "proposedClearanceUm": -63.98931719477411,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 238,
+          "kind": "debris",
+          "currentClearanceUm": -32.8668694515635,
+          "proposedClearanceUm": -32.8668694515635,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 241,
+          "kind": "debris",
+          "currentClearanceUm": -57.271268864568945,
+          "proposedClearanceUm": -57.271268864568945,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 246,
+          "kind": "debris",
+          "currentClearanceUm": -36.841638540328006,
+          "proposedClearanceUm": -36.841638540328006,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 248,
+          "kind": "debris",
+          "currentClearanceUm": -17.9825361457869,
+          "proposedClearanceUm": -17.9825361457869,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 250,
+          "kind": "debris",
+          "currentClearanceUm": -3.64828708361494,
+          "proposedClearanceUm": -3.6595293869696857,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 252,
+          "kind": "debris",
+          "currentClearanceUm": -23.75676293094438,
+          "proposedClearanceUm": -23.75676293094438,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 255,
+          "kind": "debris",
+          "currentClearanceUm": -18.789912481634907,
+          "proposedClearanceUm": -18.789912481634907,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 257,
+          "kind": "debris",
+          "currentClearanceUm": -25.36398969200639,
+          "proposedClearanceUm": -25.36398969200639,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 271,
+          "kind": "debris",
+          "currentClearanceUm": -38.874668720013766,
+          "proposedClearanceUm": -38.874668720013766,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 277,
+          "kind": "debris",
+          "currentClearanceUm": -18.603788479717725,
+          "proposedClearanceUm": -18.603788479717725,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 278,
+          "kind": "debris",
+          "currentClearanceUm": -139.3652609949943,
+          "proposedClearanceUm": -139.3652609949943,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 283,
+          "kind": "debris",
+          "currentClearanceUm": -33.7447873083492,
+          "proposedClearanceUm": -33.7447873083492,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 299,
+          "kind": "debris",
+          "currentClearanceUm": -24.39528632676251,
+          "proposedClearanceUm": -24.39528632676251,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 309,
+          "kind": "debris",
+          "currentClearanceUm": -26.627199654809058,
+          "proposedClearanceUm": -26.627199654809058,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 319,
+          "kind": "debris",
+          "currentClearanceUm": -39.25244026739549,
+          "proposedClearanceUm": -39.25244026739549,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 334,
+          "kind": "debris",
+          "currentClearanceUm": -12.223253398734458,
+          "proposedClearanceUm": -12.223253398734458,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 342,
+          "kind": "debris",
+          "currentClearanceUm": -17.814698846598297,
+          "proposedClearanceUm": -17.779013802191344,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 346,
+          "kind": "debris",
+          "currentClearanceUm": -66.43645368716186,
+          "proposedClearanceUm": -66.43645368716186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 347,
+          "kind": "debris",
+          "currentClearanceUm": -25.873521838258906,
+          "proposedClearanceUm": -25.873521838258906,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 356,
+          "kind": "debris",
+          "currentClearanceUm": -20.245935056142276,
+          "proposedClearanceUm": -20.245935056142276,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 359,
+          "kind": "debris",
+          "currentClearanceUm": -21.946890860926434,
+          "proposedClearanceUm": -21.946890860926434,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 375,
+          "kind": "debris",
+          "currentClearanceUm": -37.82718895434771,
+          "proposedClearanceUm": -37.82718895434771,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 376,
+          "kind": "debris",
+          "currentClearanceUm": -46.140582891408656,
+          "proposedClearanceUm": -46.140582891408656,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 383,
+          "kind": "debris",
+          "currentClearanceUm": -159.4408820476518,
+          "proposedClearanceUm": -159.4408820476518,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 384,
+          "kind": "debris",
+          "currentClearanceUm": -26.062107569814962,
+          "proposedClearanceUm": -26.062107569814962,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 386,
+          "kind": "debris",
+          "currentClearanceUm": -20.48330857000062,
+          "proposedClearanceUm": -20.450220408335934,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 388,
+          "kind": "debris",
+          "currentClearanceUm": -27.849007286806227,
+          "proposedClearanceUm": -27.849007286806227,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 394,
+          "kind": "debris",
+          "currentClearanceUm": -116.00308411470147,
+          "proposedClearanceUm": -116.00308411470147,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 404,
+          "kind": "debris",
+          "currentClearanceUm": -442.73642667101535,
+          "proposedClearanceUm": -442.7781081956641,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 406,
+          "kind": "debris",
+          "currentClearanceUm": -45.965344027927266,
+          "proposedClearanceUm": -45.965344027927266,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 411,
+          "kind": "debris",
+          "currentClearanceUm": -44.2385614453677,
+          "proposedClearanceUm": -44.2385614453677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 415,
+          "kind": "debris",
+          "currentClearanceUm": -31.822740923262423,
+          "proposedClearanceUm": -31.822740923262423,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 421,
+          "kind": "debris",
+          "currentClearanceUm": -10.461285830438847,
+          "proposedClearanceUm": -10.461285830438847,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 427,
+          "kind": "debris",
+          "currentClearanceUm": -8.070463468963263,
+          "proposedClearanceUm": -8.070463468963263,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 435,
+          "kind": "debris",
+          "currentClearanceUm": -41.088820565317214,
+          "proposedClearanceUm": -41.088820565317214,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 440,
+          "kind": "debris",
+          "currentClearanceUm": -45.63991614118195,
+          "proposedClearanceUm": -45.63991614118195,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 450,
+          "kind": "debris",
+          "currentClearanceUm": -104.96244221868582,
+          "proposedClearanceUm": -104.96244221868582,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 458,
+          "kind": "debris",
+          "currentClearanceUm": -27.440066081262742,
+          "proposedClearanceUm": -27.440066081262742,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 459,
+          "kind": "debris",
+          "currentClearanceUm": -19.528106371724085,
+          "proposedClearanceUm": -19.528106371724085,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 470,
+          "kind": "debris",
+          "currentClearanceUm": -11.05372765824009,
+          "proposedClearanceUm": -11.014587986552392,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 472,
+          "kind": "debris",
+          "currentClearanceUm": -26.132474122112963,
+          "proposedClearanceUm": -26.132474122112963,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 482,
+          "kind": "debris",
+          "currentClearanceUm": -13.295356610805772,
+          "proposedClearanceUm": -13.295356610805772,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 483,
+          "kind": "debris",
+          "currentClearanceUm": -48.460772521581816,
+          "proposedClearanceUm": -48.460772521581816,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 485,
+          "kind": "debris",
+          "currentClearanceUm": -25.611600827703597,
+          "proposedClearanceUm": -25.611600827703597,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 496,
+          "kind": "debris",
+          "currentClearanceUm": -33.33848411298055,
+          "proposedClearanceUm": -33.33848411298055,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        }
+      ]
+    },
+    {
+      "proposedRotationDeg": 0.1,
+      "surfaceTravelAt7mmUm": 12.217304763960307,
+      "proximityCandidates": 62,
+      "screeningMs": 11.679125000000113,
+      "existingPenetration": 60,
+      "existingPenetrationPellets": 13,
+      "existingPenetrationDebris": 47,
+      "proposedInterference": 60,
+      "newlyGeneratedInterference": 0,
+      "newlyGeneratedPellets": 0,
+      "newlyGeneratedDebris": 0,
+      "details": [
+        {
+          "id": 1,
+          "kind": "pellet",
+          "currentClearanceUm": -53.67011335487802,
+          "proposedClearanceUm": -53.67011335487802,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 2,
+          "kind": "pellet",
+          "currentClearanceUm": -28.17588450708267,
+          "proposedClearanceUm": -28.17588450708267,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 19,
+          "kind": "pellet",
+          "currentClearanceUm": -20.874558649254613,
+          "proposedClearanceUm": -20.874558649254613,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 40,
+          "kind": "pellet",
+          "currentClearanceUm": -26.911191512204223,
+          "proposedClearanceUm": -26.809567549467094,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 53,
+          "kind": "pellet",
+          "currentClearanceUm": -43.22114537204608,
+          "proposedClearanceUm": -43.22114537204608,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 65,
+          "kind": "pellet",
+          "currentClearanceUm": -62.94423745740237,
+          "proposedClearanceUm": -62.94423745740237,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 72,
+          "kind": "pellet",
+          "currentClearanceUm": -67.85542178870413,
+          "proposedClearanceUm": -67.85542178870413,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 74,
+          "kind": "pellet",
+          "currentClearanceUm": -111.63490352536846,
+          "proposedClearanceUm": -111.63490352536846,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 85,
+          "kind": "pellet",
+          "currentClearanceUm": -76.76773799794069,
+          "proposedClearanceUm": -76.76773799794069,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 111,
+          "kind": "pellet",
+          "currentClearanceUm": -20.6378658034064,
+          "proposedClearanceUm": -20.6378658034064,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 121,
+          "kind": "pellet",
+          "currentClearanceUm": -76.1814067345109,
+          "proposedClearanceUm": -76.1814067345109,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 126,
+          "kind": "pellet",
+          "currentClearanceUm": -18.181720574110074,
+          "proposedClearanceUm": -18.07433224833418,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 165,
+          "kind": "pellet",
+          "currentClearanceUm": -69.272421059186,
+          "proposedClearanceUm": -69.272421059186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 201,
+          "kind": "debris",
+          "currentClearanceUm": -29.975381110953677,
+          "proposedClearanceUm": -29.975381110953677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 209,
+          "kind": "debris",
+          "currentClearanceUm": -33.50717271994653,
+          "proposedClearanceUm": -33.50717271994653,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 220,
+          "kind": "debris",
+          "currentClearanceUm": -25.84140264361937,
+          "proposedClearanceUm": -25.84140264361937,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 224,
+          "kind": "debris",
+          "currentClearanceUm": -63.98931719477411,
+          "proposedClearanceUm": -63.98931719477411,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 238,
+          "kind": "debris",
+          "currentClearanceUm": -32.8668694515635,
+          "proposedClearanceUm": -32.8668694515635,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 241,
+          "kind": "debris",
+          "currentClearanceUm": -57.271268864568945,
+          "proposedClearanceUm": -57.271268864568945,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 246,
+          "kind": "debris",
+          "currentClearanceUm": -36.841638540328006,
+          "proposedClearanceUm": -36.841638540328006,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 248,
+          "kind": "debris",
+          "currentClearanceUm": -17.9825361457869,
+          "proposedClearanceUm": -17.9825361457869,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 250,
+          "kind": "debris",
+          "currentClearanceUm": -3.64828708361494,
+          "proposedClearanceUm": -3.758098242475868,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 252,
+          "kind": "debris",
+          "currentClearanceUm": -23.75676293094438,
+          "proposedClearanceUm": -23.75676293094438,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 255,
+          "kind": "debris",
+          "currentClearanceUm": -18.789912481634907,
+          "proposedClearanceUm": -18.789912481634907,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 257,
+          "kind": "debris",
+          "currentClearanceUm": -25.36398969200639,
+          "proposedClearanceUm": -25.36398969200639,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 271,
+          "kind": "debris",
+          "currentClearanceUm": -38.874668720013766,
+          "proposedClearanceUm": -38.874668720013766,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 277,
+          "kind": "debris",
+          "currentClearanceUm": -18.603788479717725,
+          "proposedClearanceUm": -18.603788479717725,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 278,
+          "kind": "debris",
+          "currentClearanceUm": -139.3652609949943,
+          "proposedClearanceUm": -139.3652609949943,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 283,
+          "kind": "debris",
+          "currentClearanceUm": -33.7447873083492,
+          "proposedClearanceUm": -33.7447873083492,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 299,
+          "kind": "debris",
+          "currentClearanceUm": -24.39528632676251,
+          "proposedClearanceUm": -24.39528632676251,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 309,
+          "kind": "debris",
+          "currentClearanceUm": -26.627199654809058,
+          "proposedClearanceUm": -26.627199654809058,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 319,
+          "kind": "debris",
+          "currentClearanceUm": -39.25244026739549,
+          "proposedClearanceUm": -39.25244026739549,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 334,
+          "kind": "debris",
+          "currentClearanceUm": -12.223253398734458,
+          "proposedClearanceUm": -12.223253398734458,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 342,
+          "kind": "debris",
+          "currentClearanceUm": -17.814698846598297,
+          "proposedClearanceUm": -17.507231237510606,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 346,
+          "kind": "debris",
+          "currentClearanceUm": -66.43645368716186,
+          "proposedClearanceUm": -66.43645368716186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 347,
+          "kind": "debris",
+          "currentClearanceUm": -25.873521838258906,
+          "proposedClearanceUm": -25.873521838258906,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 356,
+          "kind": "debris",
+          "currentClearanceUm": -20.245935056142276,
+          "proposedClearanceUm": -20.245935056142276,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 359,
+          "kind": "debris",
+          "currentClearanceUm": -21.946890860926434,
+          "proposedClearanceUm": -21.946890860926434,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 375,
+          "kind": "debris",
+          "currentClearanceUm": -37.82718895434771,
+          "proposedClearanceUm": -37.82718895434771,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 376,
+          "kind": "debris",
+          "currentClearanceUm": -46.140582891408656,
+          "proposedClearanceUm": -46.140582891408656,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 383,
+          "kind": "debris",
+          "currentClearanceUm": -159.4408820476518,
+          "proposedClearanceUm": -159.4408820476518,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 384,
+          "kind": "debris",
+          "currentClearanceUm": -26.062107569814962,
+          "proposedClearanceUm": -26.062107569814962,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 386,
+          "kind": "debris",
+          "currentClearanceUm": -20.48330857000062,
+          "proposedClearanceUm": -20.19911098099142,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 388,
+          "kind": "debris",
+          "currentClearanceUm": -27.849007286806227,
+          "proposedClearanceUm": -27.849007286806227,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 394,
+          "kind": "debris",
+          "currentClearanceUm": -116.00308411470147,
+          "proposedClearanceUm": -116.00308411470147,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 404,
+          "kind": "debris",
+          "currentClearanceUm": -442.73642667101535,
+          "proposedClearanceUm": -443.11611620036757,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 406,
+          "kind": "debris",
+          "currentClearanceUm": -45.965344027927266,
+          "proposedClearanceUm": -45.965344027927266,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 411,
+          "kind": "debris",
+          "currentClearanceUm": -44.2385614453677,
+          "proposedClearanceUm": -44.2385614453677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 415,
+          "kind": "debris",
+          "currentClearanceUm": -31.822740923262423,
+          "proposedClearanceUm": -31.822740923262423,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 421,
+          "kind": "debris",
+          "currentClearanceUm": -10.461285830438847,
+          "proposedClearanceUm": -10.461285830438847,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 427,
+          "kind": "debris",
+          "currentClearanceUm": -8.070463468963263,
+          "proposedClearanceUm": -8.070463468963263,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 435,
+          "kind": "debris",
+          "currentClearanceUm": -41.088820565317214,
+          "proposedClearanceUm": -41.088820565317214,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 440,
+          "kind": "debris",
+          "currentClearanceUm": -45.63991614118195,
+          "proposedClearanceUm": -45.63991614118195,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 450,
+          "kind": "debris",
+          "currentClearanceUm": -104.96244221868582,
+          "proposedClearanceUm": -104.96244221868582,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 458,
+          "kind": "debris",
+          "currentClearanceUm": -27.440066081262742,
+          "proposedClearanceUm": -27.440066081262742,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 459,
+          "kind": "debris",
+          "currentClearanceUm": -19.528106371724085,
+          "proposedClearanceUm": -19.528106371724085,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 470,
+          "kind": "debris",
+          "currentClearanceUm": -11.05372765824009,
+          "proposedClearanceUm": -10.715442420804129,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 472,
+          "kind": "debris",
+          "currentClearanceUm": -26.132474122112963,
+          "proposedClearanceUm": -26.132474122112963,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 482,
+          "kind": "debris",
+          "currentClearanceUm": -13.295356610805772,
+          "proposedClearanceUm": -13.295356610805772,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 483,
+          "kind": "debris",
+          "currentClearanceUm": -48.460772521581816,
+          "proposedClearanceUm": -48.460772521581816,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 485,
+          "kind": "debris",
+          "currentClearanceUm": -25.611600827703597,
+          "proposedClearanceUm": -25.611600827703597,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 496,
+          "kind": "debris",
+          "currentClearanceUm": -33.33848411298055,
+          "proposedClearanceUm": -33.33848411298055,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        }
+      ]
+    },
+    {
+      "proposedRotationDeg": 1,
+      "surfaceTravelAt7mmUm": 122.17304763960307,
+      "proximityCandidates": 62,
+      "screeningMs": 11.84741699999995,
+      "existingPenetration": 60,
+      "existingPenetrationPellets": 13,
+      "existingPenetrationDebris": 47,
+      "proposedInterference": 60,
+      "newlyGeneratedInterference": 0,
+      "newlyGeneratedPellets": 0,
+      "newlyGeneratedDebris": 0,
+      "details": [
+        {
+          "id": 1,
+          "kind": "pellet",
+          "currentClearanceUm": -53.67011335487802,
+          "proposedClearanceUm": -53.67011335487802,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 2,
+          "kind": "pellet",
+          "currentClearanceUm": -28.17588450708267,
+          "proposedClearanceUm": -28.17588450708267,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 19,
+          "kind": "pellet",
+          "currentClearanceUm": -20.874558649254613,
+          "proposedClearanceUm": -20.874558649254613,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 40,
+          "kind": "pellet",
+          "currentClearanceUm": -26.911191512204223,
+          "proposedClearanceUm": -26.985572110378914,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 53,
+          "kind": "pellet",
+          "currentClearanceUm": -43.22114537204608,
+          "proposedClearanceUm": -43.22114537204608,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 65,
+          "kind": "pellet",
+          "currentClearanceUm": -62.94423745740237,
+          "proposedClearanceUm": -62.94423745740237,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 72,
+          "kind": "pellet",
+          "currentClearanceUm": -67.85542178870413,
+          "proposedClearanceUm": -67.85542178870413,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 74,
+          "kind": "pellet",
+          "currentClearanceUm": -111.63490352536846,
+          "proposedClearanceUm": -111.63490352536846,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 85,
+          "kind": "pellet",
+          "currentClearanceUm": -76.76773799794069,
+          "proposedClearanceUm": -76.76773799794069,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 111,
+          "kind": "pellet",
+          "currentClearanceUm": -20.6378658034064,
+          "proposedClearanceUm": -20.6378658034064,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 121,
+          "kind": "pellet",
+          "currentClearanceUm": -76.1814067345109,
+          "proposedClearanceUm": -76.1814067345109,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 126,
+          "kind": "pellet",
+          "currentClearanceUm": -18.181720574110074,
+          "proposedClearanceUm": -17.044218584638802,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 165,
+          "kind": "pellet",
+          "currentClearanceUm": -69.272421059186,
+          "proposedClearanceUm": -69.272421059186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 201,
+          "kind": "debris",
+          "currentClearanceUm": -29.975381110953677,
+          "proposedClearanceUm": -29.975381110953677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 209,
+          "kind": "debris",
+          "currentClearanceUm": -33.50717271994653,
+          "proposedClearanceUm": -33.50717271994653,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 220,
+          "kind": "debris",
+          "currentClearanceUm": -25.84140264361937,
+          "proposedClearanceUm": -25.84140264361937,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 224,
+          "kind": "debris",
+          "currentClearanceUm": -63.98931719477411,
+          "proposedClearanceUm": -63.98931719477411,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 238,
+          "kind": "debris",
+          "currentClearanceUm": -32.8668694515635,
+          "proposedClearanceUm": -32.8668694515635,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 241,
+          "kind": "debris",
+          "currentClearanceUm": -57.271268864568945,
+          "proposedClearanceUm": -57.271268864568945,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 246,
+          "kind": "debris",
+          "currentClearanceUm": -36.841638540328006,
+          "proposedClearanceUm": -36.841638540328006,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 248,
+          "kind": "debris",
+          "currentClearanceUm": -17.9825361457869,
+          "proposedClearanceUm": -17.9825361457869,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 250,
+          "kind": "debris",
+          "currentClearanceUm": -3.64828708361494,
+          "proposedClearanceUm": -5.718331949226124,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 252,
+          "kind": "debris",
+          "currentClearanceUm": -23.75676293094438,
+          "proposedClearanceUm": -23.75676293094438,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 255,
+          "kind": "debris",
+          "currentClearanceUm": -18.789912481634907,
+          "proposedClearanceUm": -18.789912481634907,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 257,
+          "kind": "debris",
+          "currentClearanceUm": -25.36398969200639,
+          "proposedClearanceUm": -25.36398969200639,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 271,
+          "kind": "debris",
+          "currentClearanceUm": -38.874668720013766,
+          "proposedClearanceUm": -38.874668720013766,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 277,
+          "kind": "debris",
+          "currentClearanceUm": -18.603788479717725,
+          "proposedClearanceUm": -18.603788479717725,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 278,
+          "kind": "debris",
+          "currentClearanceUm": -139.3652609949943,
+          "proposedClearanceUm": -139.3652609949943,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 283,
+          "kind": "debris",
+          "currentClearanceUm": -33.7447873083492,
+          "proposedClearanceUm": -33.7447873083492,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 299,
+          "kind": "debris",
+          "currentClearanceUm": -24.39528632676251,
+          "proposedClearanceUm": -24.39528632676251,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 309,
+          "kind": "debris",
+          "currentClearanceUm": -26.627199654809058,
+          "proposedClearanceUm": -26.627199654809058,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 319,
+          "kind": "debris",
+          "currentClearanceUm": -39.25244026739549,
+          "proposedClearanceUm": -39.25244026739549,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 334,
+          "kind": "debris",
+          "currentClearanceUm": -12.223253398734458,
+          "proposedClearanceUm": -12.223253398734458,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 342,
+          "kind": "debris",
+          "currentClearanceUm": -17.814698846598297,
+          "proposedClearanceUm": -15.727125802690795,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 346,
+          "kind": "debris",
+          "currentClearanceUm": -66.43645368716186,
+          "proposedClearanceUm": -66.43645368716186,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 347,
+          "kind": "debris",
+          "currentClearanceUm": -25.873521838258906,
+          "proposedClearanceUm": -25.873521838258906,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 356,
+          "kind": "debris",
+          "currentClearanceUm": -20.245935056142276,
+          "proposedClearanceUm": -20.245935056142276,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 359,
+          "kind": "debris",
+          "currentClearanceUm": -21.946890860926434,
+          "proposedClearanceUm": -21.946890860926434,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 375,
+          "kind": "debris",
+          "currentClearanceUm": -37.82718895434771,
+          "proposedClearanceUm": -37.82718895434771,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 376,
+          "kind": "debris",
+          "currentClearanceUm": -46.140582891408656,
+          "proposedClearanceUm": -46.140582891408656,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 383,
+          "kind": "debris",
+          "currentClearanceUm": -159.4408820476518,
+          "proposedClearanceUm": -159.4408820476518,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 384,
+          "kind": "debris",
+          "currentClearanceUm": -26.062107569814962,
+          "proposedClearanceUm": -26.062107569814962,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 386,
+          "kind": "debris",
+          "currentClearanceUm": -20.48330857000062,
+          "proposedClearanceUm": -18.647349416608982,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 388,
+          "kind": "debris",
+          "currentClearanceUm": -27.849007286806227,
+          "proposedClearanceUm": -27.849007286806227,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 394,
+          "kind": "debris",
+          "currentClearanceUm": -116.00308411470147,
+          "proposedClearanceUm": -116.00308411470147,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 404,
+          "kind": "debris",
+          "currentClearanceUm": -442.73642667101535,
+          "proposedClearanceUm": -441.642274540303,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 406,
+          "kind": "debris",
+          "currentClearanceUm": -45.965344027927266,
+          "proposedClearanceUm": -45.965344027927266,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 411,
+          "kind": "debris",
+          "currentClearanceUm": -44.2385614453677,
+          "proposedClearanceUm": -44.2385614453677,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 415,
+          "kind": "debris",
+          "currentClearanceUm": -31.822740923262423,
+          "proposedClearanceUm": -31.822740923262423,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 421,
+          "kind": "debris",
+          "currentClearanceUm": -10.461285830438847,
+          "proposedClearanceUm": -10.685811226571767,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 427,
+          "kind": "debris",
+          "currentClearanceUm": -8.070463468963263,
+          "proposedClearanceUm": -8.070463468963263,
+          "existingPenetration": false,
+          "proposedInterference": false,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 435,
+          "kind": "debris",
+          "currentClearanceUm": -41.088820565317214,
+          "proposedClearanceUm": -41.088820565317214,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 440,
+          "kind": "debris",
+          "currentClearanceUm": -45.63991614118195,
+          "proposedClearanceUm": -45.63991614118195,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 450,
+          "kind": "debris",
+          "currentClearanceUm": -104.96244221868582,
+          "proposedClearanceUm": -104.96244221868582,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 458,
+          "kind": "debris",
+          "currentClearanceUm": -27.440066081262742,
+          "proposedClearanceUm": -27.440066081262742,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 459,
+          "kind": "debris",
+          "currentClearanceUm": -19.528106371724085,
+          "proposedClearanceUm": -19.528106371724085,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 470,
+          "kind": "debris",
+          "currentClearanceUm": -11.05372765824009,
+          "proposedClearanceUm": -10.598234899177212,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 472,
+          "kind": "debris",
+          "currentClearanceUm": -26.132474122112963,
+          "proposedClearanceUm": -26.132474122112963,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 482,
+          "kind": "debris",
+          "currentClearanceUm": -13.295356610805772,
+          "proposedClearanceUm": -13.295356610805772,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 483,
+          "kind": "debris",
+          "currentClearanceUm": -48.460772521581816,
+          "proposedClearanceUm": -48.460772521581816,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 485,
+          "kind": "debris",
+          "currentClearanceUm": -25.611600827703597,
+          "proposedClearanceUm": -25.611600827703597,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        },
+        {
+          "id": 496,
+          "kind": "debris",
+          "currentClearanceUm": -33.33848411298055,
+          "proposedClearanceUm": -33.33848411298055,
+          "existingPenetration": true,
+          "proposedInterference": true,
+          "newlyGeneratedInterference": false
+        }
+      ]
+    }
+  ]
+}

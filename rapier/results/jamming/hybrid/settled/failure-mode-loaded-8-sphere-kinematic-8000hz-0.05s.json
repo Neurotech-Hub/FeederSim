@@ -1,0 +1,12 @@
+{
+  "timeS": 0.05000000000000004,
+  "drumAngleRad": 0.000008897785846725542,
+  "settleWallS": 1.020003208,
+  "audit": {
+    "timeS": 0.05000000000000004,
+    "maximumPenetrationUm": 7.635401966348151,
+    "maximumParticleId": 348,
+    "particlesAbove10Um": [],
+    "disabled": []
+  }
+}

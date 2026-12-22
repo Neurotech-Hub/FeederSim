@@ -1,0 +1,47 @@
+{
+  "particleId": 310,
+  "timeS": 0.510875,
+  "proposedDrumRotation": {
+    "previousDeg": 0.6484527773535059,
+    "proposedDeg": 0.659453569898549,
+    "acceptedDeg": 0.6484527534123243
+  },
+  "rapierProposedParticleMovement": {
+    "translationUm": 0.8553214249761768,
+    "rotationDeg": 0.7131581695931547,
+    "penetrationAtProposedDrumUm": 10.699481079114662,
+    "penetrationAtPreviousDrumUm": 10.699481079114662,
+    "applied": false
+  },
+  "escapeAnalyzerProposedParticleMovement": {
+    "outcome": "escapable",
+    "translationUm": 0,
+    "rotationDeg": 14.999994161179977,
+    "clearanceUm": -2.469170879699096,
+    "applied": false,
+    "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+  },
+  "acceptedParticleMovement": {
+    "translationUm": 0,
+    "rotationDeg": 0,
+    "penetrationUm": 9.999132228187177
+  },
+  "constraintThatPreventedRotation": "Hybrid drum limitation for debris 310. The previous pose penetrated 10.014 µm at the proposed drum angle, the Rapier proposal penetrated 10.699 µm, and the escape rotation was not applied.",
+  "neighborsWithinReach": 0,
+  "coordinatedEscapePath": {
+    "pathValid": true,
+    "worstPenetrationUm": 9.999132228187177,
+    "worstNeighborPenetrationUm": 0,
+    "endPenetrationUm": 2.469170879699096,
+    "note": "The 15 degree escape rotation can be interpolated with the drum increment while remaining within 10 µm. That path was not applied."
+  },
+  "mechanicalIncrement": {
+    "particleAngularSpeedDegS": 2534.6973968970206,
+    "oneStepRotationDeg": 0.31683717461212757,
+    "penetrationAfterOneStepEscapeRotationUm": 9.872710715220762,
+    "rapierMotionWithinLimit": false,
+    "note": "A one-step rotation along the escape orientation stays within 10 µm, but Rapier proposed a different motion that exceeds the limit. The escape increment was not prescribed."
+  },
+  "classification": "Unresolved",
+  "motorBehavior": "Report unresolved. Geometric escape exists, but the simulation did not realize a mechanically admissible escape."
+}

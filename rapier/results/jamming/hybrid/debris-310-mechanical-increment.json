@@ -1,0 +1,42 @@
+{
+  "angularSpeedDegS": 2534.6973968970206,
+  "oneStepRotationDeg": 0.31683717461212757,
+  "rapierRotationDeg": 0.7131581695931547,
+  "samples": [
+    {
+      "rotationDeg": 0,
+      "penetrationUm": 10.013594744637762,
+      "withinLimit": false
+    },
+    {
+      "rotationDeg": 0.31683717461212757,
+      "penetrationUm": 9.872710715220762,
+      "withinLimit": true
+    },
+    {
+      "rotationDeg": 0.713,
+      "penetrationUm": 9.712532642808764,
+      "withinLimit": true
+    },
+    {
+      "rotationDeg": 1,
+      "penetrationUm": 9.595034830528956,
+      "withinLimit": true
+    },
+    {
+      "rotationDeg": 2,
+      "penetrationUm": 9.176123815148186,
+      "withinLimit": true
+    },
+    {
+      "rotationDeg": 5,
+      "penetrationUm": 7.832085929397369,
+      "withinLimit": true
+    },
+    {
+      "rotationDeg": 15,
+      "penetrationUm": 2.469170503916012,
+      "withinLimit": true
+    }
+  ]
+}

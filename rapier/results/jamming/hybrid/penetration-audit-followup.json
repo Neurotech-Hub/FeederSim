@@ -1,0 +1,480 @@
+{
+  "agreement38": {
+    "shapeTypeCounts": {
+      "0": 8800,
+      "6": 2
+    },
+    "particles": [
+      {
+        "id": 111,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 38,
+        "descriptionSpheres": 38,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0006794761468359198,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 53,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 38,
+        "descriptionSpheres": 38,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0006358969189301527,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 257,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004654018437878922,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 252,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00031841554456912114,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 278,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00036478344318926126,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 404,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00026138128036564046,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 383,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004377278435817186,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 394,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00043977873725932536,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 74,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 38,
+        "descriptionSpheres": 38,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0005523328300500688,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 450,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004811909957005455,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 15,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 38,
+        "descriptionSpheres": 38,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0005433020183725483,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 10,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 38,
+        "descriptionSpheres": 38,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0006622827461375972,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      }
+    ]
+  },
+  "meshColliders": [
+    {
+      "type": 6,
+      "vertices": 8990,
+      "triangles": 17976,
+      "translation": [
+        -1.0775193004519679e-7,
+        0,
+        5.698334870369443e-14
+      ],
+      "rotation": [
+        5.0874186807714494e-11,
+        3.951089802556318e-11,
+        0.00009620712808100507,
+        1
+      ]
+    },
+    {
+      "type": 6,
+      "vertices": 1730,
+      "triangles": 3464,
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "eightSphereFinal": {
+    "active": 500,
+    "invalidAbove10Um": 404,
+    "deepest": [
+      {
+        "id": 454,
+        "kind": "debris",
+        "analyzerPenetrationUm": 636.3550504868971,
+        "independent": {
+          "penetrationUm": 636.3550504868971,
+          "clearanceUm": -636.3550504868971,
+          "insideCenters": 2,
+          "offending": {
+            "sphere": 1,
+            "centerMm": [
+              -11.126603928272411,
+              2.8167581859172452,
+              5.0883081999581785
+            ],
+            "radiusMm": 0.41726086055859923,
+            "surface": "hopper",
+            "surfaceDistanceUm": 219.09418992829782,
+            "penetrationUm": 636.3550504868971,
+            "centerInside": true,
+            "votes": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "nearestPointMm": [
+              -10.971680945507202,
+              2.9716811779857832,
+              5.088308199815044
+            ],
+            "triangle": 3257
+          }
+        }
+      },
+      {
+        "id": 481,
+        "kind": "debris",
+        "analyzerPenetrationUm": 368.4186164078751,
+        "independent": {
+          "penetrationUm": 368.41870730030655,
+          "clearanceUm": -368.41870730030655,
+          "insideCenters": 1,
+          "offending": {
+            "sphere": 0,
+            "centerMm": [
+              4.660552162109415,
+              4.530432510396238,
+              -8.54326130338404
+            ],
+            "radiusMm": 0.24954299442470074,
+            "surface": "drum",
+            "surfaceDistanceUm": 118.87571287560583,
+            "penetrationUm": 368.41870730030655,
+            "centerInside": true,
+            "votes": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "nearestPointMm": [
+              4.740098003442215,
+              4.618772163091618,
+              -8.543261303384014
+            ],
+            "triangle": 2290
+          }
+        }
+      },
+      {
+        "id": 369,
+        "kind": "debris",
+        "analyzerPenetrationUm": 350.5424771160798,
+        "independent": {
+          "penetrationUm": 350.5424771160798,
+          "clearanceUm": -350.5424771160798,
+          "insideCenters": 2,
+          "offending": {
+            "sphere": 1,
+            "centerMm": [
+              -10.896523450873586,
+              3.604475267305792,
+              -5.504142845157524
+            ],
+            "radiusMm": 0.29808160616084933,
+            "surface": "hopper",
+            "surfaceDistanceUm": 52.46087095523045,
+            "penetrationUm": 350.5424771160798,
+            "centerInside": true,
+            "votes": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "nearestPointMm": [
+              -10.89652344913126,
+              3.6551485774785255,
+              -5.4905649728087615
+            ],
+            "triangle": 3107
+          }
+        }
+      },
+      {
+        "id": 383,
+        "kind": "debris",
+        "analyzerPenetrationUm": 303.5556787299899,
+        "independent": {
+          "penetrationUm": 303.5556554767099,
+          "clearanceUm": -303.5556554767099,
+          "insideCenters": 2,
+          "offending": {
+            "sphere": 3,
+            "centerMm": [
+              3.98978171442045,
+              5.093936262857047,
+              -10.822547786590945
+            ],
+            "radiusMm": 0.20079780369997025,
+            "surface": "drum",
+            "surfaceDistanceUm": 102.75785177673959,
+            "penetrationUm": 303.5556554767099,
+            "centerInside": true,
+            "votes": [
+              true,
+              true,
+              true,
+              true
+            ],
+            "nearestPointMm": [
+              4.04893318185917,
+              5.177961735195002,
+              -10.822547786590945
+            ],
+            "triangle": 2285
+          }
+        }
+      },
+      {
+        "id": 434,
+        "kind": "debris",
+        "analyzerPenetrationUm": 260.1636040002466,
+        "independent": {
+          "penetrationUm": 260.1636040002466,
+          "clearanceUm": -260.1636040002466,
+          "insideCenters": 0,
+          "offending": {
+            "sphere": 0,
+            "centerMm": [
+              -9.246509857887451,
+              1.5879672321512937,
+              13.558252017636695
+            ],
+            "radiusMm": 0.34813082311302423,
+            "surface": "hopper",
+            "surfaceDistanceUm": 87.96721911277761,
+            "penetrationUm": 260.1636040002466,
+            "centerInside": false,
+            "votes": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "nearestPointMm": [
+              -9.246509857887451,
+              1.500000013038516,
+              13.558252017636695
+            ],
+            "triangle": 3260
+          }
+        }
+      }
+    ]
+  },
+  "agreement8": {
+    "shapeTypeCounts": {
+      "0": 2800,
+      "6": 2
+    },
+    "particles": [
+      {
+        "id": 454,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004202360322884221,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 481,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00046211507887800735,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 369,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0003822118275725864,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 383,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004570719818745806,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 434,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.00046306891674309275,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 414,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0004075630606643487,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      },
+      {
+        "id": 486,
+        "matchedBody": true,
+        "enabled": true,
+        "rapierColliders": 4,
+        "descriptionSpheres": 4,
+        "colliderShapeTypes": [
+          0
+        ],
+        "maxCenterDifferenceUm": 0.0010916431607256472,
+        "maxRadiusDifferenceUm": 0,
+        "rotationDifference": 0
+      }
+    ]
+  }
+}

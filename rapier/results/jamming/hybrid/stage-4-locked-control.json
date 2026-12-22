@@ -1,0 +1,381 @@
+{
+  "generated": "2026-12-21T14:25:13.203Z",
+  "geometry": "3d/Failure Mode",
+  "case": 2,
+  "initialPositionMm": [
+    -6.749999999999999,
+    -1.9999999999999931,
+    4.500000000000014
+  ],
+  "proposedRotationDeg": 1,
+  "initialClearanceUm": 6.527965863056433,
+  "lockedInterferenceAtProposedAngleUm": 65.68520341113691,
+  "penetrationLimitUm": 10,
+  "locked": {
+    "classification": "Geometric obstruction",
+    "particleClassification": "Geometric obstruction",
+    "penetrationUm": 65.68520341113691,
+    "escape": "geometrically-blocked",
+    "escapeReason": "The particle is locked in its initial position and orientation, and the proposed surface configuration penetrates it beyond the penetration limit.",
+    "displacementUm": 0,
+    "escapePositionMm": null,
+    "admissibleFraction": 0.219573974609375,
+    "stallsMotor": true
+  },
+  "unlocked": {
+    "classification": "Displaceable debris",
+    "particleClassification": "Displaceable debris",
+    "penetrationUm": 65.68520341113691,
+    "escape": "escapable",
+    "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+    "displacementUm": 65.68520341113691,
+    "escapePositionMm": [
+      -6.787923369871193,
+      -2.0379233698711885,
+      4.537923369871209
+    ],
+    "admissibleFraction": 1,
+    "stallsMotor": false
+  },
+  "lockedControlPassed": true,
+  "unlockedEscapeRestored": true,
+  "originalUnlockedPath": [
+    {
+      "object": "drum",
+      "minimumClearanceUm": -1.1472624305265906,
+      "initialClearanceUm": 6.527965863056433,
+      "samplesBeyondLimit": 0,
+      "withinLimit": true
+    },
+    {
+      "object": "hopper",
+      "minimumClearanceUm": 89.40671550236134,
+      "initialClearanceUm": 133.78727505792529,
+      "samplesBeyondLimit": 0,
+      "withinLimit": true
+    }
+  ],
+  "blockerChecks": [
+    {
+      "halfSizeMm": 0.03,
+      "initialBlockerClearanceUm": 6.901921352799807,
+      "originalEscapePathAgainstBlocker": {
+        "object": "blocker",
+        "minimumClearanceUm": -46.729822649820285,
+        "initialClearanceUm": 6.901921352799807,
+        "samplesBeyondLimit": 28,
+        "withinLimit": false
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 131.37040682227382,
+        "escapePositionMm": [
+          -6.825846739742389,
+          -2.075846739742383,
+          4.424153260257624
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -2.702511508243858,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 45.02615594679629,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "blocker",
+          "minimumClearanceUm": 4.916548324739337,
+          "initialClearanceUm": 6.901921352799807,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ],
+      "returnedPathDiffersFromOriginal": true
+    },
+    {
+      "halfSizeMm": 0.05,
+      "initialBlockerClearanceUm": 11.277455699887717,
+      "originalEscapePathAgainstBlocker": {
+        "object": "blocker",
+        "minimumClearanceUm": -42.354288302837766,
+        "initialClearanceUm": 11.277455699887717,
+        "samplesBeyondLimit": 25,
+        "withinLimit": false
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 131.37040682227382,
+        "escapePositionMm": [
+          -6.825846739742389,
+          -2.075846739742383,
+          4.424153260257624
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -2.702511508243858,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 45.02615594679629,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "blocker",
+          "minimumClearanceUm": 9.57926499360624,
+          "initialClearanceUm": 11.277455699887717,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ],
+      "returnedPathDiffersFromOriginal": true
+    },
+    {
+      "halfSizeMm": 0.08,
+      "initialBlockerClearanceUm": 9.675875456473866,
+      "originalEscapePathAgainstBlocker": {
+        "object": "blocker",
+        "minimumClearanceUm": -43.95586854625106,
+        "initialClearanceUm": 9.675875456473866,
+        "samplesBeyondLimit": 26,
+        "withinLimit": false
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 131.37040682227382,
+        "escapePositionMm": [
+          -6.825846739742389,
+          -2.075846739742383,
+          4.424153260257624
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -2.702511508243858,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 45.02615594679629,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "blocker",
+          "minimumClearanceUm": 7.870005064288674,
+          "initialClearanceUm": 9.675875456473866,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ],
+      "returnedPathDiffersFromOriginal": true
+    }
+  ],
+  "neighborChecks": [
+    {
+      "neighborDistanceMm": 0.24,
+      "neighborPositionMm": [
+        -6.749999999999999,
+        -2.1697056274847646,
+        4.669705627484786
+      ],
+      "initialNeighborClearanceUm": 13.620708917280396,
+      "neighborInitialSurfaceClearanceUm": 97.05147144591743,
+      "originalEscapePathAgainstNeighbor": {
+        "object": "neighbor",
+        "minimumClearanceUm": -34.033908365701535,
+        "initialClearanceUm": 13.620708917280396,
+        "samplesBeyondLimit": 22,
+        "withinLimit": false
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 65.68520341113691,
+        "escapePositionMm": [
+          -6.796446452755632,
+          -2.046446452755626,
+          4.500000000000014
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "neighborClassification": "Free",
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -7.786795649057838,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 79.43241235275846,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "neighbor",
+          "minimumClearanceUm": -1.977129730798029,
+          "initialClearanceUm": 13.620708917280396,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ]
+    },
+    {
+      "neighborDistanceMm": 0.2,
+      "neighborPositionMm": [
+        -6.749999999999999,
+        -1.9999999999999931,
+        4.700000000000014
+      ],
+      "initialNeighborClearanceUm": 28.09377252124216,
+      "neighborInitialSurfaceClearanceUm": 101.66015351267339,
+      "originalEscapePathAgainstNeighbor": {
+        "object": "neighbor",
+        "minimumClearanceUm": -5.007658387596491,
+        "initialClearanceUm": 28.09377252124216,
+        "samplesBeyondLimit": 0,
+        "withinLimit": true
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 65.68520341113691,
+        "escapePositionMm": [
+          -6.7984176884693905,
+          -2.032318226610536,
+          4.530427054066962
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "neighborClassification": "Free",
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -2.9151134208478227,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 80.15423309033467,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "neighbor",
+          "minimumClearanceUm": -3.570972589615203,
+          "initialClearanceUm": 28.09377252124216,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ]
+    },
+    {
+      "neighborDistanceMm": 0.22,
+      "neighborPositionMm": [
+        -6.594436508138958,
+        -2.1555634918610336,
+        4.500000000000014
+      ],
+      "initialNeighborClearanceUm": 0.28396994671136555,
+      "neighborInitialSurfaceClearanceUm": 62.657322394926354,
+      "originalEscapePathAgainstNeighbor": {
+        "object": "neighbor",
+        "minimumClearanceUm": -15.42978357885476,
+        "initialClearanceUm": 0.28396994671136555,
+        "samplesBeyondLimit": 18,
+        "withinLimit": false
+      },
+      "analyzer": {
+        "classification": "Displaceable debris",
+        "particleClassification": "Displaceable debris",
+        "penetrationUm": 65.68520341113691,
+        "escape": "escapable",
+        "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+        "displacementUm": 65.68520341113691,
+        "escapePositionMm": [
+          -6.802010065060042,
+          -2.0201437901385906,
+          4.534694766153783
+        ],
+        "admissibleFraction": 1,
+        "stallsMotor": false
+      },
+      "neighborClassification": "Displaceable debris",
+      "returnedPath": [
+        {
+          "object": "drum",
+          "minimumClearanceUm": -7.722587292481849,
+          "initialClearanceUm": 6.527965863056433,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "hopper",
+          "minimumClearanceUm": 78.91630298366204,
+          "initialClearanceUm": 133.78727505792529,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        },
+        {
+          "object": "neighbor",
+          "minimumClearanceUm": 0.28396994671136555,
+          "initialClearanceUm": 0.28396994671136555,
+          "samplesBeyondLimit": 0,
+          "withinLimit": true
+        }
+      ]
+    }
+  ],
+  "runtimeMs": 19658.402875
+}

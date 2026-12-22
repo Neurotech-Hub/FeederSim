@@ -1,0 +1,370 @@
+{
+  "passed": false,
+  "settlingPassed": true,
+  "rotationPassed": false,
+  "settlingStop": "",
+  "rotationStop": "drum reached 0.648 deg rather than 10 deg",
+  "startAudit": {
+    "timeS": 0.35,
+    "maximumPenetrationUm": 7.6310099989106845,
+    "particlesAbove10Um": 0
+  },
+  "settlingIntervals": [
+    {
+      "toS": 0.39999999999999447,
+      "steps": 400,
+      "analyzerMsPerStep": 0.9005632375000358,
+      "corrections": 0,
+      "correctionsPerStep": 0,
+      "maximumPenetrationUm": 7.682577398297535,
+      "particlesAbove10Um": 0
+    },
+    {
+      "toS": 0.44999999999998896,
+      "steps": 400,
+      "analyzerMsPerStep": 0.4151915650000001,
+      "corrections": 0,
+      "correctionsPerStep": 0,
+      "maximumPenetrationUm": 7.76155119160387,
+      "particlesAbove10Um": 0
+    },
+    {
+      "toS": 0.49999999999998346,
+      "steps": 400,
+      "analyzerMsPerStep": 0.32339687750004487,
+      "corrections": 0,
+      "correctionsPerStep": 0,
+      "maximumPenetrationUm": 7.774727663217114,
+      "particlesAbove10Um": 0
+    }
+  ],
+  "settlingAudits": [
+    {
+      "label": "restored 0.35 s state",
+      "timeS": 0.35,
+      "maximumPenetrationUm": 7.6310099989106845,
+      "particlesAbove10Um": 0
+    },
+    {
+      "label": "settling 0.400 s",
+      "timeS": 0.39999999999999447,
+      "maximumPenetrationUm": 7.682577398297535,
+      "particlesAbove10Um": 0
+    },
+    {
+      "label": "settling 0.450 s",
+      "timeS": 0.44999999999998896,
+      "maximumPenetrationUm": 7.76155119160387,
+      "particlesAbove10Um": 0
+    },
+    {
+      "label": "settling 0.500 s",
+      "timeS": 0.49999999999998346,
+      "maximumPenetrationUm": 7.774727663217114,
+      "particlesAbove10Um": 0
+    }
+  ],
+  "meanAnalyzerMs": 16.09050417041803,
+  "p99AnalyzerMs": 45.86200000000099,
+  "maxAnalyzerMs": 1179.933083,
+  "analyzerSamples": 2488,
+  "rotationSamples": [
+    {
+      "timeS": 0.5001249999999835,
+      "commandedAngleDeg": 0,
+      "actualAngleDeg": -0.0002800567240856412,
+      "lagDeg": 0.0002800567240856412,
+      "angularVelocityDegS": 2.6710250893259992,
+      "motorTorqueMicroNm": 1257.4527440853249,
+      "obstruction": false,
+      "constrainedParticleIds": [],
+      "escapeAnalyses": 0
+    },
+    {
+      "timeS": 0.5099999999999868,
+      "commandedAngleDeg": 0.8887500000002967,
+      "actualAngleDeg": 0.5830730273015642,
+      "lagDeg": 0.3056769726987325,
+      "angularVelocityDegS": 86.36231888461025,
+      "motorTorqueMicroNm": 165.00964278996858,
+      "obstruction": false,
+      "constrainedParticleIds": [],
+      "escapeAnalyses": 2
+    },
+    {
+      "timeS": 0.5199999999999901,
+      "commandedAngleDeg": 1.7887500000005971,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 1.1402972465882728,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 1654.6758895237379,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 14
+    },
+    {
+      "timeS": 0.5299999999999935,
+      "commandedAngleDeg": 2.6887500000008973,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 2.040297246588573,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 1968.8351548828223,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 23
+    },
+    {
+      "timeS": 0.5399999999999968,
+      "commandedAngleDeg": 3.5887500000011974,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 2.940297246588873,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 2282.9944202419065,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 31
+    },
+    {
+      "timeS": 0.5500000000000002,
+      "commandedAngleDeg": 4.488750000001499,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 3.8402972465891745,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 2597.1536856009907,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 39
+    },
+    {
+      "timeS": 0.5600000000000035,
+      "commandedAngleDeg": 5.388750000001799,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 4.740297246589475,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 2911.312950960075,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 48
+    },
+    {
+      "timeS": 0.5700000000000068,
+      "commandedAngleDeg": 6.288750000002099,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 5.640297246589775,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 3225.4722163191586,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 56
+    },
+    {
+      "timeS": 0.5800000000000102,
+      "commandedAngleDeg": 7.1887500000024,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 6.540297246590075,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 3539.631481678243,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 65
+    },
+    {
+      "timeS": 0.5900000000000135,
+      "commandedAngleDeg": 8.0887500000027,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 7.440297246590375,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 3853.790747037327,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 73
+    },
+    {
+      "timeS": 0.6000000000000169,
+      "commandedAngleDeg": 8.988750000003,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 8.340297246590676,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4167.950012396412,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 82
+    },
+    {
+      "timeS": 0.6100000000000202,
+      "commandedAngleDeg": 9.8887500000033,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.240297246590977,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4482.109277755495,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 90
+    },
+    {
+      "timeS": 0.6200000000000235,
+      "commandedAngleDeg": 10,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.351547246587675,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4520.942853611217,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 91
+    },
+    {
+      "timeS": 0.6300000000000269,
+      "commandedAngleDeg": 10,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.351547246587675,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4520.942853611217,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 91
+    },
+    {
+      "timeS": 0.6400000000000302,
+      "commandedAngleDeg": 10,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.351547246587675,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4520.942853611217,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 91
+    },
+    {
+      "timeS": 0.6500000000000336,
+      "commandedAngleDeg": 10,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.351547246587675,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4520.942853611217,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 91
+    },
+    {
+      "timeS": 0.6600000000000369,
+      "commandedAngleDeg": 10,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 9.351547246587675,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 4520.942853611217,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 91
+    }
+  ],
+  "firstObstruction": {
+    "sample": {
+      "timeS": 0.5108749999999871,
+      "commandedAngleDeg": 0.9675000000003229,
+      "actualAngleDeg": 0.6484527534123243,
+      "lagDeg": 0.31904724658799855,
+      "angularVelocityDegS": 0,
+      "motorTorqueMicroNm": 140.82430763004018,
+      "obstruction": true,
+      "constrainedParticleIds": [
+        310
+      ],
+      "escapeAnalyses": 3
+    },
+    "audit": {
+      "label": "first obstruction",
+      "timeS": 0.5108749999999871,
+      "drumAngleDeg": 0.6484527534123243,
+      "maximumPenetrationUm": 9.999132228187177,
+      "maximumParticle": {
+        "id": 310,
+        "kind": "debris",
+        "penetrationUm": 9.999132228187177,
+        "positionMm": [
+          -1.182628097012639,
+          -7.527951151132584,
+          -18.3387603610754
+        ]
+      },
+      "particlesAbove10Um": [],
+      "disabled": [
+        303,
+        415
+      ],
+      "classifications": {
+        "Free": 497,
+        "Displaceable debris": 1
+      },
+      "escapes": {
+        "escapable": 1
+      },
+      "escapableDebris": [
+        310
+      ],
+      "geometricObstruction": [],
+      "unresolved": []
+    },
+    "events": [
+      {
+        "type": "obstruction detected",
+        "timeS": 0.5108749999999871,
+        "commandedAngleDeg": 0.9675000000003229,
+        "actualAngleDeg": 0.6484527773535059,
+        "proposedAngleDeg": 0.659453569898549,
+        "particleIds": [
+          310
+        ],
+        "penetrationUm": 9.999131801891805
+      }
+    ]
+  },
+  "escapeAnalyses": 91,
+  "particleCorrections": 1259,
+  "clearanceQueries": 1839303,
+  "clearanceSkips": 2472802,
+  "clearanceRejects": 2664,
+  "endAudit": {
+    "timeS": 0.6611250000000373,
+    "drumAngleDeg": 0.6484527534123243,
+    "maximumPenetrationUm": 9.999132228187177,
+    "particlesAbove10Um": [],
+    "classifications": {
+      "Free": 496,
+      "Displaceable debris": 2
+    },
+    "escapes": {
+      "escapable": 1
+    }
+  },
+  "wallTimeS": 104.79694125
+}

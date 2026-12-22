@@ -1,0 +1,28 @@
+{
+  "timeS": 0.5108749999999871,
+  "previousAngleDeg": 0.6484527773535059,
+  "acceptedAngleDeg": 0.659453569898549,
+  "drumAdvanced": true,
+  "constrained": false,
+  "rapierMoveUm": 0.8553214249761768,
+  "rapierRotationDeg": 0.7131581695931547,
+  "acceptedMoveUm": 0.6402270758210167,
+  "acceptedRotationDeg": 0.2979835904802331,
+  "stlPenetrationUm": 9.99914018813518,
+  "rapierPenetrationUm": 10.699481079114662,
+  "solver": {
+    "admissible": true,
+    "penetrationUm": 9.99896119825251,
+    "contactCount": 4,
+    "drumReactionTorqueNs": -6.187271197814225e-13,
+    "drumImpulseNs": [
+      -4.153355844573304e-11,
+      2.782464700823181e-10,
+      -7.662124419218753e-11
+    ],
+    "usedEscapeOrientation": false,
+    "moveUm": 0.640167118028728,
+    "rotationDeg": 0.29800975053364837
+  },
+  "success": true
+}

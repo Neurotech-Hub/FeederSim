@@ -1,0 +1,47 @@
+{
+  "pair": "Crowned - Loose Fit",
+  "hopperConfiguration": "legacy",
+  "hopperBodyType": "fixed",
+  "heuristicDebrisResistance": false,
+  "effectiveForceN": 0.1,
+  "phase": "finished",
+  "runtime": "24.5 s",
+  "finalAngleDeg": 179.99682856545252,
+  "stalls": 0,
+  "singlePelletSuccess": "0/1",
+  "peakAppliedHeuristicResistanceMicroNm": 0,
+  "confinement": {
+    "eligibleFragments": 0,
+    "invalidCandidates": 37,
+    "peakEligibleFragments": 13,
+    "peakInvalidCandidates": 60,
+    "resistanceApplied": false,
+    "queryMs": 841.9639700000499
+  },
+  "debrisOutcomes": {
+    "debrisOutlet": 26,
+    "rewardOutlet": 12,
+    "uncertainClearance": 24,
+    "interface": 23,
+    "hopper": 5,
+    "invalid": 10
+  },
+  "debrisCleared": 38,
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 5000,
+    "durationS": 2.500000000000002,
+    "meanResistanceNm": 0.000004163653602823671,
+    "percentile95ResistanceNm": 0.0000066135842481272685,
+    "resistingWorkJ": 0.00001569911550330355,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0,
+    "confinedFragmentExposureFragmentS": 0.21900000000000017,
+    "confinedFragmentExposureDefinition": "Integral of the number of eligible confined fragments over rotation time, in fragment-seconds.",
+    "initialDebrisCount": 100,
+    "normalizedConfinedFragmentExposure": 0.0008759999999999998,
+    "normalizedConfinedFragmentExposureDefinition": "Confined-fragment exposure divided by the initial debris count and the rotation duration. It is the average fraction of the initial debris that was eligible as confined during rotation.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  }
+}

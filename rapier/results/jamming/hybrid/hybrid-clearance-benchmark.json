@@ -1,0 +1,34 @@
+{
+  "start": {
+    "timeS": 0.05000000000000004,
+    "maximumPenetrationUm": 7.635401966348151,
+    "maximumParticleId": 348,
+    "particlesAbove10Um": [],
+    "disabled": []
+  },
+  "end": {
+    "timeS": 0.10000000000000007,
+    "maximumPenetrationUm": 9.798760546011406,
+    "maximumParticleId": 255,
+    "particlesAbove10Um": [],
+    "disabled": []
+  },
+  "steps": 400,
+  "wallTimeS": 11.782074375,
+  "analyzerMsPerStep": 15.934965234999959,
+  "analyzerMsMedian": 9.573166999998648,
+  "analyzerMsMax": 1235.1572500000002,
+  "analyzerTimeS": 6.373986093999983,
+  "rapierTimeS": 4.479300671000006,
+  "clearanceQueries": 348869,
+  "clearanceSkips": 322225,
+  "localContactUpdates": 117202,
+  "escapeAnalyses": 0,
+  "particleCorrections": 494,
+  "targets": {
+    "analyzerMsPerStep": 20,
+    "particlesAbove10Um": 0,
+    "escapeAnalysesDuringSettling": 0
+  },
+  "passed": true
+}

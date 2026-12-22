@@ -1,0 +1,183 @@
+{
+  "pair": "Failure Mode",
+  "configuration": "stationary kinematic hopper, contact frequency 8 kHz",
+  "effectiveForceN": 0,
+  "peakAppliedHeuristicResistanceMicroNm": 0,
+  "singulation": {
+    "successfulDispenses": 0,
+    "attemptedCycles": 1,
+    "misses": 1,
+    "doubleDispenses": 0,
+    "dispensingEfficiency": 0
+  },
+  "stalls": 0,
+  "crossedBottomIncludingUncertain": 2,
+  "hybridJamming": false,
+  "heuristicDebrisResistance": true,
+  "pellets": 15,
+  "debris": 100,
+  "seed": 1,
+  "pelletCollider": "spheres-38",
+  "timestepS": 0.000125,
+  "hopperBodyTypeAtStart": "stationary kinematic, position-based",
+  "hopperBodyTypeAtEnd": "stationary kinematic, position-based",
+  "maximumHopperDisplacementM": 0,
+  "contactNaturalFrequencyParamHz": 8000,
+  "storedSoftness": {
+    "staticContactNaturalFrequencyHz": null
+  },
+  "phase": "finished",
+  "incomplete": false,
+  "wallSIncludingAudit": 87.60562974999999,
+  "auditS": 12.797738449,
+  "simulationWallSExcludingAudit": 74.80789130099998,
+  "runtime": "74.8 s",
+  "auditSampleIntervalS": 0.01,
+  "auditSamples": 300,
+  "penetrationDefinition": "Largest overlap of any collision sphere of a debris fragment with the drum or hopper surface. Distributions include observations with positive overlap.",
+  "allDebrisPenetration": {
+    "observations": 27529,
+    "minimumUm": 0.00003318112652044361,
+    "percentile25Um": 0.004473814400619272,
+    "medianUm": 0.008076068535521315,
+    "percentile75Um": 0.02784945635594168,
+    "percentile95Um": 0.9436647767780516,
+    "maximumUm": 87.42555253449103,
+    "sphereCentreInsideSolid": 0,
+    "penetratingDrum": 3573,
+    "penetratingHopper": 23956,
+    "bins": {
+      "0–10 µm": 26904,
+      "10–20 µm": 79,
+      "20–50 µm": 478,
+      "50–100 µm": 68,
+      "100–250 µm": 0,
+      "250–500 µm": 0,
+      "500–1000 µm": 0,
+      ">1000 µm": 0
+    }
+  },
+  "allDebrisPenetrationAtFinish": {
+    "observations": 97,
+    "minimumUm": 0.002343823700227954,
+    "percentile25Um": 0.00450948906406505,
+    "medianUm": 0.007554498787626764,
+    "percentile75Um": 0.01808786350017931,
+    "percentile95Um": 6.104523823989925,
+    "maximumUm": 48.47086513510883,
+    "sphereCentreInsideSolid": 0,
+    "penetratingDrum": 9,
+    "penetratingHopper": 88,
+    "bins": {
+      "0–10 µm": 92,
+      "10–20 µm": 0,
+      "20–50 µm": 5,
+      "50–100 µm": 0,
+      "100–250 µm": 0,
+      "250–500 µm": 0,
+      "500–1000 µm": 0,
+      ">1000 µm": 0
+    }
+  },
+  "invalidCandidatePenetration": {
+    "observations": 623,
+    "minimumUm": 10.003277645850666,
+    "percentile25Um": 26.741801265111206,
+    "medianUm": 32.70169417050408,
+    "percentile75Um": 43.5300851085029,
+    "percentile95Um": 60.04907838514401,
+    "maximumUm": 87.42555253449103,
+    "sphereCentreInsideSolid": 0,
+    "penetratingDrum": 368,
+    "penetratingHopper": 255,
+    "bins": {
+      "0–10 µm": 0,
+      "10–20 µm": 77,
+      "20–50 µm": 478,
+      "50–100 µm": 68,
+      "100–250 µm": 0,
+      "250–500 µm": 0,
+      "500–1000 µm": 0,
+      ">1000 µm": 0
+    }
+  },
+  "invalidCandidatePenetrationAtFinish": {
+    "observations": 5,
+    "minimumUm": 26.68670773108307,
+    "percentile25Um": 27.552315218879883,
+    "medianUm": 30.168406538859955,
+    "percentile75Um": 40.81196988644661,
+    "percentile95Um": 46.93908608537639,
+    "maximumUm": 48.47086513510883,
+    "sphereCentreInsideSolid": 0,
+    "penetratingDrum": 3,
+    "penetratingHopper": 2,
+    "bins": {
+      "0–10 µm": 0,
+      "10–20 µm": 0,
+      "20–50 µm": 5,
+      "50–100 µm": 0,
+      "100–250 µm": 0,
+      "250–500 µm": 0,
+      "500–1000 µm": 0,
+      ">1000 µm": 0
+    }
+  },
+  "confinement": {
+    "samples": 300,
+    "peakEligibleFragments": 15,
+    "meanEligibleFragments": 9.636666666666667,
+    "meanEligibleFragmentsDuringRotation": 10.376,
+    "eligibleFragmentsAtFinish": 10,
+    "peakInvalidCandidates": 5,
+    "meanInvalidCandidates": 2.0766666666666667,
+    "meanInvalidCandidatesDuringRotation": 2.476,
+    "invalidCandidatesAtFinish": 5,
+    "confinedFragmentExposureFragmentS": 25.946999999993917
+  },
+  "maximumPenetrationMm": 0.07850940892240033,
+  "debrisOutcomes": {
+    "debrisOutlet": 0,
+    "rewardOutlet": 2,
+    "uncertainClearance": 0,
+    "interface": 15,
+    "hopper": 83,
+    "invalid": 0
+  },
+  "debrisCleared": 2,
+  "countComparison": {
+    "finalInvalidCandidates": 5,
+    "numericallyInvalidDebrisOutcomes": 0,
+    "finalInvalidCandidatesByDebrisOutcome": {
+      "interface": 5
+    },
+    "numericallyInvalidDebrisOutcomesByReason": {},
+    "inBoth": 0,
+    "finalInvalidCandidatesOnly": [
+      41,
+      49,
+      84,
+      112,
+      113
+    ],
+    "numericallyInvalidOnly": [],
+    "finalInvalidCandidatesWithSphereCentreInsideAtFinish": 0,
+    "fragmentsThatExitedBottomAndWereEverInvalidCandidates": 0,
+    "latchedSphereCentreInsideSolid": []
+  },
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 20000,
+    "durationS": 2.5000000000001825,
+    "meanResistanceNm": 0.000003996259284146865,
+    "percentile95ResistanceNm": 0.000009827364810828706,
+    "resistingWorkJ": 0.000012348911449387189,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0.000125,
+    "confinedFragmentExposureFragmentS": 25.946999999993917,
+    "confinedFragmentExposureDefinition": "Integral of the number of eligible confined fragments over rotation time, in fragment-seconds.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  },
+  "finalAngleDeg": 179.9881017971684
+}

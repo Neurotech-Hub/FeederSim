@@ -1,0 +1,946 @@
+{
+  "generated": "2026-12-21T12:55:16.598Z",
+  "stage": 3,
+  "passed": true,
+  "description": "Frictionless quasi-static force balance of a sphere in the converging channel, compared with analytical equilibrium.",
+  "acceptance": "Floor and ceiling reactions agree with the frictionless analytical equilibrium within 5%, including the amplification of the applied load by the shallow wedge. Tangential contact forces are zero.",
+  "runtimeMs": 5.310124999999999,
+  "results": [
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.008605309609025875,
+      "analyticalCeilingForceN": 0.008605309704051167,
+      "ceilingRelativeError": 1.1042634689866195e-8,
+      "analyzerFloorForceN": 0.00854700845133507,
+      "analyticalFloorForceN": 0.008547008547008548,
+      "floorRelativeError": 1.1193796905020757e-8,
+      "ceilingAmplification": 8.605309609025875,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 0,
+      "forceResidualN": 4.9422320699677066e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.008605309609025875,
+      "analyticalCeilingForceN": 0.008605309704051167,
+      "ceilingRelativeError": 1.1042634689866195e-8,
+      "analyzerFloorForceN": 0.00854712376888609,
+      "analyticalFloorForceN": 0.008547123864559568,
+      "floorRelativeError": 1.1193645878632681e-8,
+      "ceilingAmplification": 8.605309609025875,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 0,
+      "forceResidualN": 4.9422987513220226e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.08605309609025873,
+      "analyticalCeilingForceN": 0.08605309704051166,
+      "ceilingRelativeError": 1.1042634891453766e-8,
+      "analyzerFloorForceN": 0.08547008451335068,
+      "analyticalFloorForceN": 0.08547008547008547,
+      "floorRelativeError": 1.1193797026798346e-8,
+      "ceilingAmplification": 8.605309609025872,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 1.3985787785349405e-17,
+      "forceResidualN": 4.942232069967705e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.08605309609025873,
+      "analyticalCeilingForceN": 0.08605309704051166,
+      "ceilingRelativeError": 1.1042634891453766e-8,
+      "analyzerFloorForceN": 0.0854701998309017,
+      "analyticalFloorForceN": 0.0854702007876365,
+      "floorRelativeError": 1.1193781923975985e-8,
+      "ceilingAmplification": 8.605309609025872,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 1.3985787785349405e-17,
+      "forceResidualN": 4.942238738103137e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.8605309609025874,
+      "analyticalCeilingForceN": 0.8605309704051167,
+      "ceilingRelativeError": 1.1042634891453765e-8,
+      "analyzerFloorForceN": 0.854700845133507,
+      "analyticalFloorForceN": 0.8547008547008549,
+      "floorRelativeError": 1.1193797059272367e-8,
+      "ceilingAmplification": 8.605309609025873,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 1.1188630228279524e-16,
+      "forceResidualN": 4.942232069967707e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.8605309609025874,
+      "analyticalCeilingForceN": 0.8605309704051167,
+      "ceilingRelativeError": 1.1042634891453765e-8,
+      "analyzerFloorForceN": 0.854700960451058,
+      "analyticalFloorForceN": 0.854700970018406,
+      "floorRelativeError": 1.1193795548988293e-8,
+      "ceilingAmplification": 8.605309609025873,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 1.1188630228279524e-16,
+      "forceResidualN": 4.94223273678125e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 10.150131177573378,
+      "analyticalCeilingForceN": 10.15013128965757,
+      "ceilingRelativeError": 1.1042634759621803e-8,
+      "analyzerFloorForceN": 10.081363820528447,
+      "analyticalFloorForceN": 10.081363933377189,
+      "floorRelativeError": 1.1193797054883464e-8,
+      "ceilingAmplification": 8.605309609025875,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 0,
+      "forceResidualN": 5.829459496444644e-14,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.132,
+      "wedgeAngleDeg": 6.673266453279908,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.5553573905461717,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            -5.782411586589357e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.11620732378427182,
+            -0.9932249784912265,
+            0
+          ],
+          "clearanceUm": 0.00001783409401059921,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 10.150131177573378,
+      "analyticalCeilingForceN": 10.15013128965757,
+      "ceilingRelativeError": 1.1042634759621803e-8,
+      "analyzerFloorForceN": 10.081363935845998,
+      "analyticalFloorForceN": 10.08136404869474,
+      "floorRelativeError": 1.1193796926841143e-8,
+      "ceilingAmplification": 8.605309609025875,
+      "analyticalAmplification": 8.605309704051166,
+      "maximumTangentialForceN": 0,
+      "forceResidualN": 5.829459563125999e-14,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.010049875259129473,
+      "analyticalCeilingForceN": 0.01004987562112089,
+      "ceilingRelativeError": 3.601949231919664e-8,
+      "analyzerFloorForceN": 0.00999999963620312,
+      "analyticalFloorForceN": 0.01,
+      "floorRelativeError": 3.6379687977372566e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 3.476216610979977e-18,
+      "forceResidualN": 1.45281270934686e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.010049875259129473,
+      "analyticalCeilingForceN": 0.01004987562112089,
+      "ceilingRelativeError": 3.601949231919664e-8,
+      "analyzerFloorForceN": 0.01000011495375414,
+      "analyticalFloorForceN": 0.01000011531755102,
+      "floorRelativeError": 3.637926846055788e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 3.476216610979977e-18,
+      "forceResidualN": 1.45281270934686e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.10049875259129472,
+      "analyticalCeilingForceN": 0.1004987562112089,
+      "ceilingRelativeError": 3.60194924227635e-8,
+      "analyzerFloorForceN": 0.0999999963620312,
+      "analyticalFloorForceN": 0.1,
+      "floorRelativeError": 3.6379688012067035e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 4.177767360805209e-17,
+      "forceResidualN": 1.45281270934686e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.10049875259129472,
+      "analyticalCeilingForceN": 0.1004987562112089,
+      "ceilingRelativeError": 3.60194924227635e-8,
+      "analyzerFloorForceN": 0.10000011167958223,
+      "analyticalFloorForceN": 0.10000011531755103,
+      "floorRelativeError": 3.6379646059950125e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 4.177767360805209e-17,
+      "forceResidualN": 1.45281270934686e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 1.0049875259129473,
+      "analyticalCeilingForceN": 1.0049875621120892,
+      "ceilingRelativeError": 3.6019492450381326e-8,
+      "analyzerFloorForceN": 0.9999999636203122,
+      "analyticalFloorForceN": 1.0000000000000002,
+      "floorRelativeError": 3.6379688039822604e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 4.47545209131181e-16,
+      "forceResidualN": 1.45281270934686e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 1.0049875259129473,
+      "analyticalCeilingForceN": 1.0049875621120892,
+      "ceilingRelativeError": 3.6019492450381326e-8,
+      "analyzerFloorForceN": 1.0000000789378631,
+      "analyticalFloorForceN": 1.0000001153175513,
+      "floorRelativeError": 3.6379683955628845e-8,
+      "ceilingAmplification": 10.049875259129472,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 4.47545209131181e-16,
+      "forceResidualN": 1.45281270934686e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 0,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 11.854024646762326,
+      "analyticalCeilingForceN": 11.85402507373829,
+      "ceilingRelativeError": 3.601949221994993e-8,
+      "analyzerFloorForceN": 11.795195372945766,
+      "analyticalFloorForceN": 11.795195802051309,
+      "floorRelativeError": 3.637968791798008e-8,
+      "ceilingAmplification": 10.049875259129474,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 3.580361673049448e-15,
+      "forceResidualN": 1.713621037045487e-14,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.2,
+      "wedgeAngleDeg": 5.710593137499642,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 2.9925186568318667,
+      "contacts": [
+        {
+          "normal": [
+            8.673617379884035e-15,
+            1,
+            0
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.09950372260508109,
+            -0.9950371898515807,
+            1.445602728279737e-15
+          ],
+          "clearanceUm": 0.00001034570099403033,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 11.854024646762326,
+      "analyticalCeilingForceN": 11.85402507373829,
+      "ceilingRelativeError": 3.601949221994993e-8,
+      "analyzerFloorForceN": 11.795195488263317,
+      "analyticalFloorForceN": 11.79519591736886,
+      "floorRelativeError": 3.6379687562308455e-8,
+      "ceilingAmplification": 10.049875259129474,
+      "analyticalAmplification": 10.04987562112089,
+      "maximumTangentialForceN": 3.580361673049448e-15,
+      "forceResidualN": 1.713621037045487e-14,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 0,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.011472238007378744,
+      "analyticalCeilingForceN": 0.011472238007379346,
+      "ceilingRelativeError": 5.247006257861433e-14,
+      "analyzerFloorForceN": 0.01142857142857083,
+      "analyticalFloorForceN": 0.01142857142857143,
+      "floorRelativeError": 5.251875323519783e-14,
+      "ceilingAmplification": 11.472238007378744,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 1.7482234731686756e-18,
+      "forceResidualN": 4.1334500601186035e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.001,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.011472238007378744,
+      "analyticalCeilingForceN": 0.011472238007379346,
+      "ceilingRelativeError": 5.247006257861433e-14,
+      "analyzerFloorForceN": 0.01142868674612185,
+      "analyticalFloorForceN": 0.01142868674612245,
+      "floorRelativeError": 5.251822331131941e-14,
+      "ceilingAmplification": 11.472238007378744,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 1.7482234731686756e-18,
+      "forceResidualN": 4.133483400795761e-17,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 0,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.11472238007378745,
+      "analyticalCeilingForceN": 0.11472238007379347,
+      "ceilingRelativeError": 5.250030468961065e-14,
+      "analyzerFloorForceN": 0.1142857142857083,
+      "analyticalFloorForceN": 0.11428571428571431,
+      "floorRelativeError": 5.257946855685701e-14,
+      "ceilingAmplification": 11.472238007378744,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 1.3877787807814457e-17,
+      "forceResidualN": 4.133450060118603e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.01,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 0.11472238007378745,
+      "analyticalCeilingForceN": 0.11472238007379347,
+      "ceilingRelativeError": 5.250030468961065e-14,
+      "analyzerFloorForceN": 0.11428582960325932,
+      "analyticalFloorForceN": 0.11428582960326533,
+      "floorRelativeError": 5.25794155027245e-14,
+      "ceilingAmplification": 11.472238007378744,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 1.3877787807814457e-17,
+      "forceResidualN": 4.133453394186319e-16,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 0,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 1.147223800737874,
+      "analyticalCeilingForceN": 1.1472238007379347,
+      "ceilingRelativeError": 5.2839016332769423e-14,
+      "analyzerFloorForceN": 1.1428571428570828,
+      "analyticalFloorForceN": 1.1428571428571432,
+      "floorRelativeError": 5.284661597215743e-14,
+      "ceilingAmplification": 11.47223800737874,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 4.460365043975677e-16,
+      "forceResidualN": 4.133450060118602e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 0.1,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 1.147223800737874,
+      "analyticalCeilingForceN": 1.1472238007379347,
+      "ceilingRelativeError": 5.2839016332769423e-14,
+      "analyzerFloorForceN": 1.142857258174634,
+      "analyticalFloorForceN": 1.1428572581746943,
+      "floorRelativeError": 5.284661063978343e-14,
+      "ceilingAmplification": 11.47223800737874,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 4.460365043975677e-16,
+      "forceResidualN": 4.1334503935253745e-15,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 0,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 13.53172935847672,
+      "analyticalCeilingForceN": 13.531729358477433,
+      "ceilingRelativeError": 5.264065469601214e-14,
+      "analyzerFloorForceN": 13.480223773772217,
+      "analyticalFloorForceN": 13.480223773772925,
+      "floorRelativeError": 5.257823540731373e-14,
+      "ceilingAmplification": 11.472238007378742,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 3.5596458096434965e-15,
+      "forceResidualN": 4.875485279709967e-14,
+      "passed": true
+    },
+    {
+      "minimumGapMm": 0.25,
+      "wedgeAngleDeg": 5.000644597558432,
+      "appliedLoadN": 1.1795195802051308,
+      "gravityMPerS2": 9.81,
+      "sphereXMm": 3.422021441750242,
+      "contacts": [
+        {
+          "normal": [
+            -2.8912057932946786e-15,
+            1,
+            2.8912057932946786e-15
+          ],
+          "clearanceUm": -0.000007124617708948941,
+          "friction": 0
+        },
+        {
+          "normal": [
+            -0.08716695028091155,
+            -0.9961937174961127,
+            7.228013115214868e-16
+          ],
+          "clearanceUm": 0.000021265379810796875,
+          "friction": 0
+        }
+      ],
+      "feasible": true,
+      "analyzerCeilingForceN": 13.53172935847672,
+      "analyticalCeilingForceN": 13.531729358477433,
+      "ceilingRelativeError": 5.264065469601214e-14,
+      "analyzerFloorForceN": 13.480223889089768,
+      "analyticalFloorForceN": 13.480223889090476,
+      "floorRelativeError": 5.257823495752941e-14,
+      "ceilingAmplification": 11.472238007378742,
+      "analyticalAmplification": 11.472238007379346,
+      "maximumTangentialForceN": 3.5596458096434965e-15,
+      "forceResidualN": 4.875485313050644e-14,
+      "passed": true
+    }
+  ]
+}

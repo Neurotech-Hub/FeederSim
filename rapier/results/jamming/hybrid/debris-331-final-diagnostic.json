@@ -1,0 +1,30 @@
+{
+  "firstFailedTimestep": {
+    "timeS": 0.9236250000001249,
+    "beforeTimeS": 0.9235000000001249,
+    "previousAngleDeg": 37.98055373610536,
+    "proposedAngleDeg": 37.991768559432344,
+    "acceptedAngleDeg": 37.98055272947745
+  },
+  "previousPosePenetrationUm": 9.999177800505002,
+  "heldPoseAtProposedDrumUm": 10.060380199358564,
+  "rapierPosePenetrationUm": 10.78835218769919,
+  "solverPosePenetrationUm": 10.045739240781506,
+  "solverAdmissible": false,
+  "contactCount": 10,
+  "classification": "The solver proposed a pose, and that pose was rejected because STL penetration remained 10.046 µm. The residual is small, but the opposing drum and hopper contacts did not converge to an admissible pose.",
+  "substeps": {
+    "1": 10.045739240781506,
+    "2": 10.043256404083104,
+    "3": 10.041353153029695,
+    "4": 10.040349863666364,
+    "successful": false
+  },
+  "outcome": "Unresolved classification preserved. The 45 degree rotation was not continued.",
+  "reactionUnits": {
+    "previousLabel": "N·s",
+    "angularImpulse": "N·m·s",
+    "torque": "N·m",
+    "note": "The previously reported reaction values were drum angular impulses, deltaOmega times drum inertia, not linear impulses and not torques."
+  }
+}

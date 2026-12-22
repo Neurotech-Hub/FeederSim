@@ -1,0 +1,2735 @@
+{
+  "generated": "2026-12-21T23:38:51.112Z",
+  "gate": "A",
+  "description": "Pinch solver against analytic surfaces: sphere wedge load transmission, direct compression, controls, and angular fragment tests.",
+  "settings": {
+    "timestepS": 0.000125,
+    "gravityMPerS2": 9.81,
+    "sphereRadiusMm": 0.1500000071246177,
+    "sphereMassKg": 1.1755102040816322e-8,
+    "densityKgM3": 831.5032576707133,
+    "entranceGapMm": 0.6,
+    "minimumGapMm": 0.132,
+    "channelLengthMm": 4,
+    "actuatorMassKg": 0.01,
+    "solver": {
+      "normalStiffness": 100000000,
+      "tangentialStiffness": 100000000,
+      "margin": 0.00002,
+      "maxIterations": 40,
+      "maxLinearizations": 6,
+      "relativeTolerance": 0.000001,
+      "maxPenetration": 0.00001
+    },
+    "fragmentSurfaceFriction": 0.5,
+    "fragmentBodyFriction": 0.6
+  },
+  "acceptance": {
+    "sphere": "Floor and ceiling reactions within 5% of the analytic equilibrium at 1 mN, 100 mN and 1.180 N, with and without gravity; force and moment balance recomputed from contacts within 1e-4 of the largest contact force; penetration under 10 µm; no crossing; every step converged.",
+    "controls": "Larger gaps pass; the sphere escapes laterally from a narrow ceiling; unloading and reversing release the clamp; a locked blocker reacts the full load and is not moved; empty runs have no contacts and match free kinematics.",
+    "fragments": "Only after the sphere passes. Blocked: converges, settles with the actuator held, balance within 1e-4, penetration under 10 µm, no crossing. Escapable: every fragment passes the throat. Sensitivity to contact stiffness is reported."
+  },
+  "spherePassed": true,
+  "fragmentsPassed": false,
+  "runtimeS": 445.946264291,
+  "sphere": [
+    {
+      "test": "sphere-wedge",
+      "loadN": 0.001,
+      "gravityMPerS2": 0,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.555358739370251,
+        0.1499999216544923,
+        0
+      ],
+      "ceilingN": 0.008605313727219621,
+      "analyticCeilingN": 0.008605309704051167,
+      "ceilingError": 4.675216340833164e-7,
+      "floorN": 0.008547012538906787,
+      "analyticFloorN": 0.008547008547008548,
+      "floorError": 4.670520939685507e-7,
+      "actuatorN": 0.0010000004296850662,
+      "amplification": 8.60531372721962,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 3.8048250018919125e-11,
+        "netMomentOverLeverN": 7.940930915193425e-18,
+        "staticImbalanceN": 3.8048788505303186e-11,
+        "relativeForce": 4.421483193409675e-9,
+        "relativeMoment": 9.227938883942516e-16
+      },
+      "independentPenetrationUm": 0.00008605313729930127,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.00010752094996139584,
+        "maxRelativeForceImbalance": 5.900960322607732e-9,
+        "maxRelativeMomentImbalance": 2.4242303195181577e-15,
+        "meanSolveUs": 175.907702702703,
+        "peakCeilingN": 0.010752094996139584,
+        "maxCentreXMm": 2.5553591063498895,
+        "maxStepTravelUm": 0.0007564759163071835
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 3.78360088485602e-11,
+          "torque": 7.940930915193423e-18,
+          "driver": 3.750801665786119e-11,
+          "scale": 0.008605313727219621,
+          "roundoff": 9.626992426179918e-10
+        },
+        "inertialForceN": 5.457921712062097e-16,
+        "driverContactForceN": -0.0010000004296850662,
+        "maxPenetrationUm": 0.00008605313727219621
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    },
+    {
+      "test": "sphere-wedge",
+      "loadN": 0.001,
+      "gravityMPerS2": 9.81,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.555358739380107,
+        0.14999992165333914,
+        0
+      ],
+      "ceilingN": 0.008605313727219621,
+      "analyticCeilingN": 0.008605309704051167,
+      "ceilingError": 4.675216340833164e-7,
+      "floorN": 0.008547127854649852,
+      "analyticFloorN": 0.008547123864559568,
+      "floorError": 4.668342646541879e-7,
+      "actuatorN": 0.00100000051642124,
+      "amplification": 8.60531372721962,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 4.9245425677424306e-11,
+        "netMomentOverLeverN": 7.58800082464295e-18,
+        "staticImbalanceN": 4.924488088140802e-11,
+        "relativeForce": 5.722676387922409e-9,
+        "relativeMoment": 8.817808467158158e-16
+      },
+      "independentPenetrationUm": 0.00008605313729930127,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.00010752109285924218,
+        "maxRelativeForceImbalance": 5.722676387922409e-9,
+        "maxRelativeMomentImbalance": 2.2975066949354534e-15,
+        "meanSolveUs": 70.64527027026855,
+        "peakCeilingN": 0.010752109285924218,
+        "maxCentreXMm": 2.555359106362188,
+        "maxStepTravelUm": 0.0007564810508488335
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 4.8900164950280156e-11,
+          "torque": 7.588000824642952e-18,
+          "driver": 4.9574157496082294e-11,
+          "scale": 0.008605313727219621,
+          "roundoff": 9.626992426214633e-10
+        },
+        "inertialForceN": 5.457909868639825e-16,
+        "driverContactForceN": -0.00100000051642124,
+        "maxPenetrationUm": 0.00008605313727219621
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    },
+    {
+      "test": "sphere-wedge",
+      "loadN": 0.1,
+      "gravityMPerS2": 0,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.555504371121378,
+        0.1499914601120784,
+        0
+      ],
+      "ceilingN": 0.8605313723614649,
+      "analyticCeilingN": 0.8605309704051167,
+      "ceilingError": 4.671027098732136e-7,
+      "floorN": 0.8547012539286257,
+      "analyticFloorN": 0.8547008547008549,
+      "floorError": 4.670964918851438e-7,
+      "actuatorN": 0.10000004674153018,
+      "amplification": 8.605313723614648,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 3.1762467527407636e-11,
+        "netMomentOverLeverN": 1.7279466067437412e-15,
+        "staticImbalanceN": 3.1708169748107234e-11,
+        "relativeForce": 3.6910295832963375e-11,
+        "relativeMoment": 2.00799954800244e-15
+      },
+      "independentPenetrationUm": 0.008605313723614649,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.010752094997928518,
+        "maxRelativeForceImbalance": 4.177802332629136e-11,
+        "maxRelativeMomentImbalance": 2.6121359335198905e-15,
+        "meanSolveUs": 40.43464864864868,
+        "peakCeilingN": 1.0752094997928519,
+        "maxCentreXMm": 2.5555410690852844,
+        "maxStepTravelUm": 0.07564759160700825
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 3.131415959867212e-11,
+          "torque": 1.727946606743741e-15,
+          "driver": 3.178472762765949e-11,
+          "scale": 0.8605313723614648,
+          "roundoff": 9.62750716445668e-10
+        },
+        "inertialForceN": 5.462957814841166e-14,
+        "driverContactForceN": -0.10000004674153018,
+        "maxPenetrationUm": 0.008605313723614649
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    },
+    {
+      "test": "sphere-wedge",
+      "loadN": 0.1,
+      "gravityMPerS2": 9.81,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.555504371131234,
+        0.14999146011092523,
+        0
+      ],
+      "ceilingN": 0.8605313723587544,
+      "analyticCeilingN": 0.8605309704051167,
+      "ceilingError": 4.6709956007548926e-7,
+      "floorN": 0.8547013692470793,
+      "analyticFloorN": 0.854700970018406,
+      "floorError": 4.6709748478898146e-7,
+      "actuatorN": 0.10000004669816209,
+      "amplification": 8.605313723587544,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 1.1864710198708122e-11,
+        "netMomentOverLeverN": 1.6375964854227705e-15,
+        "staticImbalanceN": 1.1918214508209025e-11,
+        "relativeForce": 1.3787655604218622e-11,
+        "relativeMoment": 1.9030061401875987e-15
+      },
+      "independentPenetrationUm": 0.008605313723587544,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.010752095140745049,
+        "maxRelativeForceImbalance": 5.635967802649672e-11,
+        "maxRelativeMomentImbalance": 2.6388404386591077e-15,
+        "meanSolveUs": 38.47524324324338,
+        "peakCeilingN": 1.0752095140745048,
+        "maxCentreXMm": 2.5555410690975826,
+        "maxStepTravelUm": 0.07564759674154968
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 1.1738915395298477e-11,
+          "torque": 1.6375964854227703e-15,
+          "driver": 1.1686415724021515e-11,
+          "scale": 0.8605313723587544,
+          "roundoff": 9.627507164491398e-10
+        },
+        "inertialForceN": 5.4629574599977165e-14,
+        "driverContactForceN": -0.10000004669816209,
+        "maxPenetrationUm": 0.008605313723587544
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    },
+    {
+      "test": "sphere-wedge",
+      "loadN": 1.1795195802051308,
+      "gravityMPerS2": 0,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.5570923744228113,
+        0.14989919343819394,
+        0
+      ],
+      "ceilingN": 10.150136030772586,
+      "analyticCeilingN": 10.15013128965757,
+      "ceilingError": 4.6709888571400174e-7,
+      "floorN": 10.081368642374331,
+      "analyticFloorN": 10.081363933377189,
+      "floorError": 4.6709921133326473e-7,
+      "actuatorN": 1.1795201311764343,
+      "amplification": 8.605313723581741,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 1.9927874437282536e-11,
+        "netMomentOverLeverN": 1.264895726531136e-15,
+        "staticImbalanceN": 1.9299791807468497e-11,
+        "relativeForce": 1.9633110705971206e-12,
+        "relativeMoment": 1.2461859847949814e-16
+      },
+      "independentPenetrationUm": 0.10150136030778008,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.12682306578306873,
+        "maxRelativeForceImbalance": 4.557631071715473e-12,
+        "maxRelativeMomentImbalance": 2.4620762559530693e-15,
+        "meanSolveUs": 43.57435135135022,
+        "peakCeilingN": 12.682306578306875,
+        "maxCentreXMm": 2.5575252340926227,
+        "maxStepTravelUm": 0.8922781549556473
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 1.9661827721506597e-11,
+          "torque": 1.264895726531141e-15,
+          "driver": 1.9340751222785002e-11,
+          "scale": 10.150136030772586,
+          "roundoff": 9.633120019184701e-10
+        },
+        "inertialForceN": 6.443616754948109e-13,
+        "driverContactForceN": -1.1795201311764343,
+        "maxPenetrationUm": 0.10150136030772586
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    },
+    {
+      "test": "sphere-wedge",
+      "loadN": 1.1795195802051308,
+      "gravityMPerS2": 9.81,
+      "normalStiffnessNPerM": 100000000,
+      "wedgeAngleDeg": 6.673266453279908,
+      "startXMm": 2.5553572683424615,
+      "finalPositionMm": [
+        2.5570923744326675,
+        0.14989919343704078,
+        0
+      ],
+      "ceilingN": 10.150136030775297,
+      "analyticCeilingN": 10.15013128965757,
+      "ceilingError": 4.670991527766101e-7,
+      "floorN": 10.081368757692784,
+      "analyticFloorN": 10.08136404869474,
+      "floorError": 4.6709929550089656e-7,
+      "actuatorN": 1.1795201311764343,
+      "amplification": 8.60531372358404,
+      "analyticAmplification": 8.605309704051166,
+      "maxCeilingTangentialN": 0,
+      "balance": {
+        "netForceN": 1.940115668792931e-11,
+        "netMomentOverLeverN": 5.420944091814739e-16,
+        "staticImbalanceN": 1.876268795014631e-11,
+        "relativeForce": 1.9114183917441937e-12,
+        "relativeMoment": 5.340760040435312e-17
+      },
+      "independentPenetrationUm": 0.10150136030775297,
+      "run": {
+        "finished": true,
+        "steps": 37,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.12682306592593948,
+        "maxRelativeForceImbalance": 4.363589303236357e-12,
+        "maxRelativeMomentImbalance": 2.2210662661894353e-15,
+        "meanSolveUs": 37.36597297297306,
+        "peakCeilingN": 12.68230659259395,
+        "maxCentreXMm": 2.557525234104921,
+        "maxStepTravelUm": 0.8922781600901889
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 3,
+        "constraintRank": 3,
+        "indeterminate": false,
+        "residual": {
+          "force": 1.9346524382513053e-11,
+          "torque": 5.420944091814739e-16,
+          "driver": 1.908340152567689e-11,
+          "scale": 10.150136030775297,
+          "roundoff": 9.63312001921942e-10
+        },
+        "inertialForceN": 6.443620023979204e-13,
+        "driverContactForceN": -1.1795201311764343,
+        "maxPenetrationUm": 0.10150136030775297
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "ceilingWithin5pct": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "amplifiesLoad": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "noCrossing": true
+      },
+      "passed": true
+    }
+  ],
+  "compression": [
+    {
+      "test": "direct-compression",
+      "loadN": 0.001,
+      "gravityMPerS2": 9.81,
+      "floorN": 0.0010001153171682736,
+      "analyticFloorN": 0.0010001153175510204,
+      "floorError": 3.827026533215587e-10,
+      "actuatorN": 0.0009999999960041972,
+      "balance": {
+        "netForceN": 3.613056034912354e-12,
+        "netMomentOverLeverN": 0,
+        "staticImbalanceN": 3.613056034912354e-12,
+        "relativeForce": 3.6126394355626513e-9,
+        "relativeMoment": 0
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.000010124348164301453,
+        "maxRelativeForceImbalance": 5.287144338051173e-9,
+        "maxRelativeMomentImbalance": 0,
+        "meanSolveUs": 37.318799999999186,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 0,
+        "maxStepTravelUm": 0.000009874763496047628
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 2,
+        "constraintRank": 2,
+        "indeterminate": false,
+        "residual": {
+          "force": 3.613056034912354e-12,
+          "torque": 0,
+          "driver": 3.99652641709658e-12,
+          "scale": 0.0010001153171682736,
+          "roundoff": 1.0658141187323701e-10
+        },
+        "inertialForceN": 0,
+        "driverContactForceN": -0.0009999999960041972,
+        "maxPenetrationUm": 0.000010001153171682736
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "test": "direct-compression",
+      "loadN": 0.1,
+      "gravityMPerS2": 9.81,
+      "floorN": 0.10000011531731759,
+      "analyticFloorN": 0.10000011531755103,
+      "floorError": 2.3343799952026275e-12,
+      "actuatorN": 0.09999999999615351,
+      "balance": {
+        "netForceN": 3.613054300188878e-12,
+        "netMomentOverLeverN": 0,
+        "staticImbalanceN": 3.613054300188878e-12,
+        "relativeForce": 3.613050133716381e-11,
+        "relativeMoment": 0
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.0010123199482728416,
+        "maxRelativeForceImbalance": 6.665476357285163e-11,
+        "maxRelativeMomentImbalance": 0,
+        "meanSolveUs": 30.218749999998806,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 0,
+        "maxStepTravelUm": 0.0009873629078509423
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 2,
+        "constraintRank": 2,
+        "indeterminate": false,
+        "residual": {
+          "force": 3.613054300188878e-12,
+          "torque": 0,
+          "driver": 3.88519771910012e-12,
+          "scale": 0.10000011531731759,
+          "roundoff": 1.065810601545828e-10
+        },
+        "inertialForceN": 0,
+        "driverContactForceN": -0.09999999999615351,
+        "maxPenetrationUm": 0.001000001153173176
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "test": "direct-compression",
+      "loadN": 1.1795195802051308,
+      "gravityMPerS2": 9.81,
+      "floorN": 1.1795196955223173,
+      "analyticFloorN": 1.1795196955226819,
+      "floorError": 3.0910653096414553e-13,
+      "actuatorN": 1.179519580206574,
+      "balance": {
+        "netForceN": 1.807887173299605e-12,
+        "netMomentOverLeverN": 0,
+        "staticImbalanceN": 1.807887173299605e-12,
+        "relativeForce": 1.532731653538886e-12,
+        "relativeMoment": 0
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.011940499478844133,
+        "maxRelativeForceImbalance": 5.05983543325254e-12,
+        "maxRelativeMomentImbalance": 0,
+        "meanSolveUs": 34.56034999999957,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 0,
+        "maxStepTravelUm": 0.011646126455789121
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 2,
+        "constraintRank": 2,
+        "indeterminate": false,
+        "residual": {
+          "force": 1.807887173299605e-12,
+          "torque": 0,
+          "driver": 1.4497292255555294e-12,
+          "scale": 1.1795196955223173,
+          "roundoff": 1.0657722493060369e-10
+        },
+        "inertialForceN": 0,
+        "driverContactForceN": -1.179519580206574,
+        "maxPenetrationUm": 0.011795196955223172
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "floorWithin5pct": true,
+        "actuatorWithin5pct": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    }
+  ],
+  "sphereSensitivity": [
+    {
+      "normalStiffnessNPerM": 10000000,
+      "ceilingN": 10.150135821068913,
+      "floorN": 10.081368549406434,
+      "ceilingChangeVsDefault": 2.066045057699096e-8,
+      "maxPenetrationUm": 1.629730912623158,
+      "stepsToRest": 215,
+      "passed": true
+    },
+    {
+      "normalStiffnessNPerM": 100000000,
+      "ceilingN": 10.150136030775297,
+      "floorN": 10.081368757692784,
+      "ceilingChangeVsDefault": 0,
+      "maxPenetrationUm": 0.12682306592593948,
+      "stepsToRest": 37,
+      "passed": true
+    },
+    {
+      "normalStiffnessNPerM": 1000000000,
+      "ceilingN": 10.150131289366751,
+      "floorN": 10.08136404846878,
+      "ceilingChangeVsDefault": 4.671275864093937e-7,
+      "maxPenetrationUm": 0.010876752613592916,
+      "stepsToRest": 20,
+      "passed": true
+    }
+  ],
+  "controls": [
+    {
+      "control": "larger-gap-passes",
+      "minGapMm": 0.31,
+      "loadN": 1.1795195802051308,
+      "finalXMm": 4.219583719709101,
+      "run": {
+        "finished": true,
+        "steps": 42,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 1.3866078424351613e-8,
+        "maxRelativeForceImbalance": 0.000052051862358199884,
+        "maxRelativeMomentImbalance": 0,
+        "meanSolveUs": 24.60714285714362,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.219583719709101,
+        "maxStepTravelUm": 77.405881459559
+      },
+      "checks": {
+        "passedThroat": true,
+        "allResolved": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "control": "larger-gap-passes",
+      "minGapMm": 0.35,
+      "loadN": 1.1795195802051308,
+      "finalXMm": 4.219583719709101,
+      "run": {
+        "finished": true,
+        "steps": 42,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 1.3866078424351613e-8,
+        "maxRelativeForceImbalance": 0.000052051862358199884,
+        "maxRelativeMomentImbalance": 0,
+        "meanSolveUs": 23.063523809523325,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.219583719709101,
+        "maxStepTravelUm": 77.405881459559
+      },
+      "checks": {
+        "passedThroat": true,
+        "allResolved": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "control": "lateral-escape",
+      "ceilingHalfWidthMm": 0.1,
+      "startPositionMm": [
+        2.5814366514731364,
+        0.1500000071246177,
+        0.13
+      ],
+      "finalPositionMm": [
+        4.168257124069839,
+        0.1500000071234645,
+        0.3104979916450205
+      ],
+      "run": {
+        "finished": true,
+        "steps": 41,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 3,
+        "maxLinearizations": 3,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 3.7578609928673457e-8,
+        "maxRelativeForceImbalance": 0.000052051862124714236,
+        "maxRelativeMomentImbalance": 1.804167107799664e-15,
+        "meanSolveUs": 48.968487804877896,
+        "peakCeilingN": 0.0000037484772230644836,
+        "maxCentreXMm": 4.168257124069839,
+        "maxStepTravelUm": 75.70853723038418
+      },
+      "checks": {
+        "escapedPastThroat": true,
+        "clearedLaterally": true,
+        "allResolved": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "control": "unload-and-reverse-release",
+      "loaded": {
+        "ceilingN": 10.150136030775297,
+        "floorN": 10.081368757692784,
+        "actuatorN": 1.1795201311764343
+      },
+      "afterUnload": {
+        "steps": 400,
+        "ceilingN": 0,
+        "floorN": 1.1531845357098947e-7,
+        "actuatorN": 0
+      },
+      "afterReverse": {
+        "steps": 400,
+        "ceilingN": 0,
+        "floorN": 1.1531845357098947e-7,
+        "actuatorN": 0,
+        "weightN": 1.1531755102040812e-7,
+        "actuatorRetractMm": -13.246969583699146
+      },
+      "finalPositionMm": [
+        1.8444702793610959,
+        0.1500000071234645,
+        0
+      ],
+      "checks": {
+        "loadedSettled": true,
+        "allResolved": true,
+        "unloadReleasesCeiling": true,
+        "reverseReleasesCeiling": true,
+        "reverseSeparatesActuator": true,
+        "floorCarriesOnlyWeight": true
+      },
+      "passed": true
+    },
+    {
+      "control": "immovable-blocker",
+      "blockerReactionN": 1.1795195801848901,
+      "floorN": 1.1532116407642068e-7,
+      "weightN": 1.1531755102040812e-7,
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 1,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 0,
+        "maxPenetrationUm": 0.011940498318395443,
+        "maxRelativeForceImbalance": 3.6775974043718955e-11,
+        "maxRelativeMomentImbalance": 9.035017674781264e-17,
+        "meanSolveUs": 57.991499999999974,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 2.0000119404983185,
+        "maxStepTravelUm": 0.011646125309787482
+      },
+      "checks": {
+        "settled": true,
+        "allResolved": true,
+        "blockerReactionWithin5pct": true,
+        "floorCarriesWeight": true,
+        "blockerNotMoved": true,
+        "forceBalance": true,
+        "penetrationUnder10um": true
+      },
+      "passed": true
+    },
+    {
+      "control": "empty",
+      "actuatorTravelMm": 3.140625000000002,
+      "expectedActuatorTravelMm": 3.140625,
+      "freeSphereYMm": 0.8045664062500202,
+      "expectedFreeSphereYMm": 0.8045664062500001,
+      "checks": {
+        "actuatorNoContacts": true,
+        "actuatorResolved": true,
+        "actuatorKinematics": true,
+        "freeSphereNoContacts": true,
+        "freeSphereResolved": true,
+        "freeSphereKinematics": true
+      },
+      "passed": true
+    }
+  ],
+  "inertia": {
+    "massKg": 1.197364691045827e-8,
+    "expectedMassKg": 1.1973646910458271e-8,
+    "inertiaDiagonal": [
+      9.738566153839396e-17,
+      1.2971450819663123e-16,
+      1.472758569986367e-16
+    ],
+    "analyticInertiaDiagonal": [
+      9.738566153839392e-17,
+      1.2971450819663123e-16,
+      1.472758569986367e-16
+    ],
+    "maxRelativeError": 3.797053318537714e-16,
+    "maxOffDiagonal": 0,
+    "passed": true
+  },
+  "fragments": [
+    {
+      "arrangement": "1-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 0.1,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3910621321746283e-16,
+            1.7673102839836405e-16,
+            1.7556122758938052e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            2.9083822924950864,
+            0.12000001159859616,
+            -0.0000019908664535843643
+          ]
+        }
+      ],
+      "initialOverlapUm": 8.131516293641283e-14,
+      "frontReachMm": 3.0769352319602805,
+      "ceilingN": 0.11649322145122658,
+      "ceilingTangentialN": 0.05650010081522292,
+      "floorN": 0.1093088035383316,
+      "sideN": 0,
+      "fragmentContactN": 0,
+      "actuatorN": 0.10000000012083676,
+      "ceilingOverLoad": 1.1649322145122658,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 1.7196980727172015e-10,
+        "netMomentOverLeverN": 4.642557356836703e-11,
+        "staticImbalanceN": 1.7196980727172015e-10,
+        "relativeForce": 1.3282420110288578e-9,
+        "relativeMoment": 3.585768814765457e-10
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 14,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.0011649337830950878,
+        "maxRelativeForceImbalance": 3.614832577778698e-7,
+        "maxRelativeMomentImbalance": 3.5559521828636146e-7,
+        "meanSolveUs": 624.9874999999975,
+        "peakCeilingN": 0.11649337830950879,
+        "maxCentreXMm": 2.9083823036804883,
+        "maxStepTravelUm": 0.014611546064064592
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9999805817791105,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 15,
+        "constraintRank": 7,
+        "indeterminate": true,
+        "residual": {
+          "force": 1.718282138752844e-10,
+          "torque": 4.117880351108543e-11,
+          "driver": 1.2116900538483577e-10,
+          "scale": 0.1294717422305534,
+          "roundoff": 1.114611292628699e-9
+        },
+        "inertialForceN": 7.188194544893015e-23,
+        "driverContactForceN": -0.10000000012083676,
+        "maxPenetrationUm": 0.0011649322145122658
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "1-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3910621321746283e-16,
+            1.7673102839836405e-16,
+            1.7556122758938052e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            2.908579658942927,
+            0.12000013746525931,
+            -0.0000250111719930265
+          ]
+        }
+      ],
+      "initialOverlapUm": 8.131516293641283e-14,
+      "frontReachMm": 3.0770666046904163,
+      "ceilingN": 1.3756675449001095,
+      "ceilingTangentialN": 0.6671631804159746,
+      "floorN": 1.2905177477961158,
+      "sideN": 0,
+      "fragmentContactN": 0,
+      "actuatorN": 1.1795195804017307,
+      "ceilingOverLoad": 1.1662947932249386,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 3.551096822416619e-10,
+        "netMomentOverLeverN": 8.643342579996455e-11,
+        "staticImbalanceN": 3.551096822416619e-10,
+        "relativeForce": 2.3226319506710184e-10,
+        "relativeMoment": 5.6532684522054916e-11
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 20,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.013756694588876404,
+        "maxRelativeForceImbalance": 5.89036296005251e-7,
+        "maxRelativeMomentImbalance": 4.684899345517069e-7,
+        "meanSolveUs": 475.6042499999964,
+        "peakCeilingN": 1.3756694588876406,
+        "maxCentreXMm": 2.9085797914542963,
+        "maxStepTravelUm": 0.17322727196933027
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9999809383726834,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 15,
+        "constraintRank": 7,
+        "indeterminate": true,
+        "residual": {
+          "force": 3.550616918535088e-10,
+          "torque": 6.697594128016791e-11,
+          "driver": 1.9684454066748458e-10,
+          "scale": 1.5289106917653015,
+          "roundoff": 1.1146813535532748e-9
+        },
+        "inertialForceN": 3.042622029584345e-23,
+        "driverContactForceN": -1.1795195804017307,
+        "maxPenetrationUm": 0.013756675449001096
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "1-fragment",
+      "channel": "escapable",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3910621321746283e-16,
+            1.7673102839836405e-16,
+            1.7556122758938052e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            4.220383700866355,
+            0.1200000000011757,
+            0.0009526234943229046
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.370383700866461,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 6.357083913097195e-8,
+      "sideN": 0,
+      "fragmentContactN": 0,
+      "actuatorN": 0.0000017272641650301068,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 5,
+      "balance": {
+        "netForceN": 7.031345912890313e-10,
+        "netMomentOverLeverN": 8.974229962410885e-11,
+        "staticImbalanceN": 0.000001695478745475246,
+        "relativeForce": 0.006498685225944196,
+        "relativeMoment": 0.00082943857966123
+      },
+      "run": {
+        "finished": true,
+        "steps": 45,
+        "unconverged": 8,
+        "unresolvedReasons": {
+          "balance not reached: Newton step rejected": 6,
+          "no balance after 6 linearizations": 8,
+          "balance not reached in 40 iterations": 2
+        },
+        "maxIterations": 211,
+        "maxLinearizations": 6,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 5.2883045165152964e-9,
+        "maxRelativeForceImbalance": 2.5351545264552393,
+        "maxRelativeMomentImbalance": 1.9316192526891816,
+        "meanSolveUs": 11464.947222222221,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.220383700866355,
+        "maxStepTravelUm": 82.934849958906
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 24,
+        "constraintRank": 6,
+        "indeterminate": true,
+        "residual": {
+          "force": 7.031089701895239e-10,
+          "torque": 8.970980377826834e-11,
+          "driver": 7.030487303438804e-10,
+          "scale": 1.4095377142991477e-7,
+          "roundoff": 1.5510024662149598e-9
+        },
+        "inertialForceN": 0.0000016947756364944313,
+        "driverContactForceN": -0.0000017272641650301068,
+        "maxPenetrationUm": 1.0156805951844206e-9
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": false,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    },
+    {
+      "arrangement": "1-fragment",
+      "channel": "escapable-rim-speed",
+      "actuatorSpeedCapMPerS": 0.04567818535042457,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3910621321746283e-16,
+            1.7673102839836405e-16,
+            1.7556122758938052e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            4.151067474019965,
+            0.11999999999992755,
+            0.005939390212549523
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.301067474019994,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 1.3766928135677814e-7,
+      "sideN": 0,
+      "fragmentContactN": 0,
+      "actuatorN": 6.930220286527344e-8,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 19,
+      "balance": {
+        "netForceN": 4.826417927905104e-10,
+        "netMomentOverLeverN": 5.0963871304384154e-11,
+        "staticImbalanceN": 4.826417827395545e-10,
+        "relativeForce": 0.040122116155416804,
+        "relativeMoment": 0.004236637594895861
+      },
+      "run": {
+        "finished": true,
+        "steps": 323,
+        "unconverged": 9,
+        "unresolvedReasons": {
+          "balance not reached: Newton step rejected": 4,
+          "no balance after 6 linearizations": 9,
+          "balance not reached in 40 iterations": 5
+        },
+        "maxIterations": 240,
+        "maxLinearizations": 6,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 1.867429821889033e-9,
+        "maxRelativeForceImbalance": 2.852440670147452,
+        "maxRelativeMomentImbalance": 1.9003589174522484,
+        "meanSolveUs": 2181.962052631585,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.151067474019965,
+        "maxStepTravelUm": 5.751178959555267
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 38,
+        "constraintRank": 6,
+        "indeterminate": true,
+        "residual": {
+          "force": 4.675621972532416e-10,
+          "torque": 5.0858116918627314e-11,
+          "driver": 5.234701561107613e-10,
+          "scale": 1.4095377142991477e-7,
+          "roundoff": 1.5538125474697401e-9
+        },
+        "inertialForceN": 1.0368897812823814e-17,
+        "driverContactForceN": -6.930220286527344e-8,
+        "maxPenetrationUm": 1.0759351309203025e-10
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": false,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    },
+    {
+      "arrangement": "2-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 0.1,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.14,
+            0.14
+          ],
+          "massKg": 1.9556956620415175e-8,
+          "inertiaDiagonal": [
+            2.5554423317342505e-16,
+            2.7444929123982634e-16,
+            2.7444929123982634e-16
+          ],
+          "analyticInertiaDiagonal": [
+            2.55544233173425e-16,
+            2.744492912398263e-16,
+            2.744492912398263e-16
+          ],
+          "finalPositionMm": [
+            2.5850451456043952,
+            0.13999995794006118,
+            3.875369941161593e-9
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.1,
+            0.1
+          ],
+          "massKg": 9.978039092048559e-9,
+          "inertiaDiagonal": [
+            6.652026061365708e-17,
+            1.0809542349719272e-16,
+            1.0809542349719272e-16
+          ],
+          "analyticInertiaDiagonal": [
+            6.652026061365705e-17,
+            1.080954234971927e-16,
+            1.080954234971927e-16
+          ],
+          "finalPositionMm": [
+            2.2850452071766174,
+            0.10000000676905256,
+            -2.9162900042391754e-9
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 2.7350452067919835,
+      "ceilingN": 0.09461788041756093,
+      "ceilingTangentialN": 0.04696942589477226,
+      "floorN": 0.08703097885377419,
+      "sideN": 0,
+      "fragmentContactN": 0.10060088517165246,
+      "actuatorN": 0.1000000003376772,
+      "ceilingOverLoad": 0.9461788041756093,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 4.309835347762252e-10,
+        "netMomentOverLeverN": 1.0379745400965018e-10,
+        "staticImbalanceN": 4.3098353477560645e-10,
+        "relativeForce": 2.0317133024328982e-8,
+        "relativeMoment": 4.8931490661138505e-9
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 16,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.00018999760922575287,
+        "maxRelativeForceImbalance": 4.057919556641116e-7,
+        "maxRelativeMomentImbalance": 7.683571435563795e-7,
+        "meanSolveUs": 1380.1207999999747,
+        "peakCeilingN": 0.09462084243586902,
+        "maxCentreXMm": 2.585045146235817,
+        "maxStepTravelUm": 0.002398141095546955
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9989209842254979,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 64,
+        "constraintRank": 13,
+        "indeterminate": true,
+        "residual": {
+          "force": 4.2988076136234025e-10,
+          "torque": 1.032008980109055e-10,
+          "driver": 3.3807283361664275e-10,
+          "scale": 0.021212812568591196,
+          "roundoff": 1.0079859616659012e-9
+        },
+        "inertialForceN": 8.483956528332494e-20,
+        "driverContactForceN": -0.1000000003376772,
+        "maxPenetrationUm": 0.00018998732181919686
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "2-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.14,
+            0.14
+          ],
+          "massKg": 1.9556956620415175e-8,
+          "inertiaDiagonal": [
+            2.5554423317342505e-16,
+            2.7444929123982634e-16,
+            2.7444929123982634e-16
+          ],
+          "analyticInertiaDiagonal": [
+            2.55544233173425e-16,
+            2.744492912398263e-16,
+            2.744492912398263e-16
+          ],
+          "finalPositionMm": [
+            2.5850711681944203,
+            0.13999950389868743,
+            4.571436727706295e-8
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.1,
+            0.1
+          ],
+          "massKg": 9.978039092048559e-9,
+          "inertiaDiagonal": [
+            6.652026061365708e-17,
+            1.0809542349719272e-16,
+            1.0809542349719272e-16
+          ],
+          "analyticInertiaDiagonal": [
+            6.652026061365705e-17,
+            1.080954234971927e-16,
+            1.080954234971927e-16
+          ],
+          "finalPositionMm": [
+            2.2850718944529462,
+            0.10000007985140638,
+            -3.439858232860657e-8
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 2.7350718899327475,
+      "ceilingN": 1.1160363326934506,
+      "ceilingTangentialN": 0.5540132384580656,
+      "floorN": 1.0265477468887534,
+      "sideN": 0,
+      "fragmentContactN": 1.186607027894526,
+      "actuatorN": 1.1795195800114175,
+      "ceilingOverLoad": 0.9461787251546602,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 3.6793372449984506e-11,
+        "netMomentOverLeverN": 9.886321936091884e-11,
+        "staticImbalanceN": 3.679337245798419e-11,
+        "relativeForce": 1.470503995365308e-10,
+        "relativeMoment": 3.9512213582087463e-10
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 16,
+        "maxLinearizations": 1,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.0022410591533360185,
+        "maxRelativeForceImbalance": 4.0524416116995796e-7,
+        "maxRelativeMomentImbalance": 7.73090866458268e-7,
+        "meanSolveUs": 1180.6270500000437,
+        "peakCeilingN": 1.1160712963239736,
+        "maxCentreXMm": 2.585071175642616,
+        "maxStepTravelUm": 0.028286643859436862
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9989204448546786,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 64,
+        "constraintRank": 13,
+        "indeterminate": true,
+        "residual": {
+          "force": 3.628738477236271e-11,
+          "torque": 8.058871737429894e-11,
+          "driver": 1.9344326140924295e-10,
+          "scale": 0.2502092654351759,
+          "roundoff": 1.0079951844956274e-9
+        },
+        "inertialForceN": 8.421032078052886e-20,
+        "driverContactForceN": -1.1795195800114175,
+        "maxPenetrationUm": 0.0022409377455551876
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "2-fragment",
+      "channel": "escapable",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.14,
+            0.14
+          ],
+          "massKg": 1.9556956620415175e-8,
+          "inertiaDiagonal": [
+            2.5554423317342505e-16,
+            2.7444929123982634e-16,
+            2.7444929123982634e-16
+          ],
+          "analyticInertiaDiagonal": [
+            2.55544233173425e-16,
+            2.744492912398263e-16,
+            2.744492912398263e-16
+          ],
+          "finalPositionMm": [
+            4.517360729849118,
+            0.13999999999998083,
+            1.6132881657468978e-13
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.1,
+            0.1
+          ],
+          "massKg": 9.978039092048559e-9,
+          "inertiaDiagonal": [
+            6.652026061365708e-17,
+            1.0809542349719272e-16,
+            1.0809542349719272e-16
+          ],
+          "analyticInertiaDiagonal": [
+            6.652026061365705e-17,
+            1.080954234971927e-16,
+            1.080954234971927e-16
+          ],
+          "finalPositionMm": [
+            4.217360729850579,
+            0.09999999999998471,
+            -3.260278330345766e-15
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.667360729849285,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 1.0615152420262453e-7,
+      "sideN": 0,
+      "fragmentContactN": 0.000002339537526381552,
+      "actuatorN": 0.0000035367542228215143,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 30,
+      "balance": {
+        "netForceN": 6.100392030275658e-10,
+        "netMomentOverLeverN": 2.194587583005032e-10,
+        "staticImbalanceN": 0.0000023061667882161415,
+        "relativeForce": 0.003176996648122756,
+        "relativeMoment": 0.0011429097278693669
+      },
+      "run": {
+        "finished": true,
+        "steps": 48,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 3,
+        "maxLinearizations": 3,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 1.9181704835613544e-9,
+        "maxRelativeForceImbalance": 0.006625243346663611,
+        "maxRelativeMomentImbalance": 0.0011429097278693669,
+        "meanSolveUs": 1014.0365625000337,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.517360729849118,
+        "maxStepTravelUm": 88.46370325921258
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1,
+          "reasons": []
+        },
+        "iterations": 3,
+        "linearizations": 1,
+        "activeContacts": 70,
+        "constraintRank": 12,
+        "indeterminate": true,
+        "residual": {
+          "force": 6.07621879977141e-10,
+          "torque": 2.1803775677971652e-10,
+          "driver": 1.3322676295501878e-11,
+          "scale": 2.897383079392692e-7,
+          "roundoff": 1.662493808970323e-9
+        },
+        "inertialForceN": 0.0000023067744094579436,
+        "driverContactForceN": -0.0000035367542228215143,
+        "maxPenetrationUm": 1.9177368026923602e-9
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    },
+    {
+      "arrangement": "2-fragment",
+      "channel": "escapable-rim-speed",
+      "actuatorSpeedCapMPerS": 0.04567818535042457,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.14,
+            0.14
+          ],
+          "massKg": 1.9556956620415175e-8,
+          "inertiaDiagonal": [
+            2.5554423317342505e-16,
+            2.7444929123982634e-16,
+            2.7444929123982634e-16
+          ],
+          "analyticInertiaDiagonal": [
+            2.55544233173425e-16,
+            2.744492912398263e-16,
+            2.744492912398263e-16
+          ],
+          "finalPositionMm": [
+            4.450834869609476,
+            0.13999999999989765,
+            -0.0003865506413824578
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.1,
+            0.1
+          ],
+          "massKg": 9.978039092048559e-9,
+          "inertiaDiagonal": [
+            6.652026061365708e-17,
+            1.0809542349719272e-16,
+            1.0809542349719272e-16
+          ],
+          "analyticInertiaDiagonal": [
+            6.652026061365705e-17,
+            1.080954234971927e-16,
+            1.080954234971927e-16
+          ],
+          "finalPositionMm": [
+            4.15083486960953,
+            0.09999999999994998,
+            -0.001466281085059749
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.600834869609549,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 2.89505019349795e-7,
+      "sideN": 0,
+      "fragmentContactN": 1.0145015253218426e-7,
+      "actuatorN": 1.4502288259166107e-7,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 38,
+      "balance": {
+        "netForceN": 1.337873150912571e-9,
+        "netMomentOverLeverN": 2.4064525212586676e-10,
+        "staticImbalanceN": 1.3378731354039008e-9,
+        "relativeForce": 0.07111446409012721,
+        "relativeMoment": 0.012791465415903924
+      },
+      "run": {
+        "finished": true,
+        "steps": 369,
+        "unconverged": 198,
+        "unresolvedReasons": {
+          "balance not reached: Newton step rejected": 155,
+          "no balance after 6 linearizations": 198,
+          "balance not reached in 40 iterations": 43
+        },
+        "maxIterations": 240,
+        "maxLinearizations": 6,
+        "maxFrictionRatio": 1.0000000000000004,
+        "maxPenetrationUm": 0.00007067302385671991,
+        "maxRelativeForceImbalance": 16.497637103341017,
+        "maxRelativeMomentImbalance": 10.122541825737725,
+        "meanSolveUs": 117466.24704065034,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.450834869609476,
+        "maxStepTravelUm": 5.736374737263898
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 76,
+        "constraintRank": 12,
+        "indeterminate": true,
+        "residual": {
+          "force": 1.3378498726154135e-9,
+          "torque": 2.3234338716352954e-10,
+          "driver": 2.753353101070388e-10,
+          "scale": 2.897383079392692e-7,
+          "roundoff": 1.6682563157889012e-9
+        },
+        "inertialForceN": 2.823226641140702e-17,
+        "driverContactForceN": -1.4502288259166107e-7,
+        "maxPenetrationUm": 1.682681771697503e-10
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": false,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    },
+    {
+      "arrangement": "3-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 0.1,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "massKg": 2.245058795710925e-8,
+          "inertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.3675881935663866e-16
+          ],
+          "analyticInertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.367588193566387e-16
+          ],
+          "finalPositionMm": [
+            2.414105025183049,
+            0.14999996279296335,
+            2.2751437141370543e-9
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3793641240847932e-16,
+            1.7673102839836405e-16,
+            1.7673102839836405e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            2.1141050886602066,
+            0.12000003056347341,
+            -8.95122803492322e-9
+          ]
+        },
+        {
+          "id": 2,
+          "halfExtentsMm": [
+            0.15,
+            0.09,
+            0.09
+          ],
+          "massKg": 8.082211664559331e-9,
+          "inertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850516e-17,
+            8.243855897850516e-17
+          ],
+          "analyticInertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850517e-17,
+            8.243855897850517e-17
+          ],
+          "finalPositionMm": [
+            1.814105154332618,
+            0.09000001526831952,
+            -5.158231465029656e-9
+          ]
+        }
+      ],
+      "initialOverlapUm": 1.3552527156068805e-14,
+      "frontReachMm": 2.5641051014157314,
+      "ceilingN": 0.09558020561520744,
+      "ceilingTangentialN": 0.04752716415309397,
+      "floorN": 0.08598854865724936,
+      "sideN": 0,
+      "fragmentContactN": 0.20170850644061136,
+      "actuatorN": 0.09999999990399633,
+      "ceilingOverLoad": 0.9558020561520744,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 1.169566921171592e-9,
+        "netMomentOverLeverN": 1.8631683473702687e-10,
+        "staticImbalanceN": 1.169566921171592e-9,
+        "relativeForce": 5.4396054657417174e-8,
+        "relativeMoment": 8.665515878133615e-9
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 47,
+        "maxLinearizations": 4,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.00019254042701936564,
+        "maxRelativeForceImbalance": 7.142918987970635e-8,
+        "maxRelativeMomentImbalance": 9.016237424547186e-9,
+        "meanSolveUs": 20160.87290000105,
+        "peakCeilingN": 0.09559034969890205,
+        "maxCentreXMm": 2.4141050256933414,
+        "maxStepTravelUm": 0.002509408243309719
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9983529335437314,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 87,
+        "constraintRank": 19,
+        "indeterminate": true,
+        "residual": {
+          "force": 1.1693335344605503e-9,
+          "torque": 1.863100734509822e-10,
+          "driver": 9.612743934184209e-11,
+          "scale": 0.021500951282909186,
+          "roundoff": 9.51618612138135e-10
+        },
+        "inertialForceN": 1.4126571399658083e-20,
+        "driverContactForceN": -0.09999999990399633,
+        "maxPenetrationUm": 0.0001925196461811722
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "3-fragment",
+      "channel": "blocked",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.132,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "massKg": 2.245058795710925e-8,
+          "inertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.3675881935663866e-16
+          ],
+          "analyticInertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.367588193566387e-16
+          ],
+          "finalPositionMm": [
+            2.4141315931887815,
+            0.14999956114280302,
+            2.6838910410579628e-8
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3793641240847932e-16,
+            1.7673102839836405e-16,
+            1.7673102839836405e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            2.114132341916936,
+            0.12000036053339415,
+            -1.0558558658401403e-7
+          ]
+        },
+        {
+          "id": 2,
+          "halfExtentsMm": [
+            0.15,
+            0.09,
+            0.09
+          ],
+          "massKg": 8.082211664559331e-9,
+          "inertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850516e-17,
+            8.243855897850516e-17
+          ],
+          "analyticInertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850517e-17,
+            8.243855897850517e-17
+          ],
+          "finalPositionMm": [
+            1.8141331165396122,
+            0.0900001801103274,
+            -6.084513773548824e-8
+          ]
+        }
+      ],
+      "initialOverlapUm": 1.3552527156068805e-14,
+      "frontReachMm": 2.5641324923972615,
+      "ceilingN": 1.1273881761084663,
+      "ceilingTangentialN": 0.5605925932296113,
+      "floorN": 1.0142508241991124,
+      "sideN": 0,
+      "fragmentContactN": 2.379191868303663,
+      "actuatorN": 1.1795195804017304,
+      "ceilingOverLoad": 0.9558028497605794,
+      "slidingContacts": 0,
+      "balance": {
+        "netForceN": 5.559678930469608e-10,
+        "netMomentOverLeverN": 4.59512416711502e-11,
+        "staticImbalanceN": 5.559678930469608e-10,
+        "relativeForce": 2.1922316704231382e-9,
+        "relativeMoment": 1.8118990061581502e-10
+      },
+      "run": {
+        "finished": true,
+        "steps": 20,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 45,
+        "maxLinearizations": 4,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 0.002271054358164964,
+        "maxRelativeForceImbalance": 1.8286796060952575e-8,
+        "maxRelativeMomentImbalance": 4.7641587938134426e-8,
+        "meanSolveUs": 13501.833349998924,
+        "peakCeilingN": 1.1275078259073283,
+        "maxCentreXMm": 2.4141315992078844,
+        "maxStepTravelUm": 0.02959911524937253
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 0.9983531293499882,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 87,
+        "constraintRank": 19,
+        "indeterminate": true,
+        "residual": {
+          "force": 5.556793716571945e-10,
+          "torque": 4.594968086092434e-11,
+          "driver": 1.96701099852703e-10,
+          "scale": 0.2536081840929018,
+          "roundoff": 9.516280239730693e-10
+        },
+        "inertialForceN": 8.723722798309961e-20,
+        "driverContactForceN": -1.1795195804017304,
+        "maxPenetrationUm": 0.0022708092438567325
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": true,
+        "momentBalance": true,
+        "penetrationUnder10um": true,
+        "settled": true,
+        "noCrossing": true,
+        "actuatorHeld": true
+      },
+      "passed": true
+    },
+    {
+      "arrangement": "3-fragment",
+      "channel": "escapable",
+      "actuatorSpeedCapMPerS": null,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "massKg": 2.245058795710925e-8,
+          "inertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.3675881935663866e-16
+          ],
+          "analyticInertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.367588193566387e-16
+          ],
+          "finalPositionMm": [
+            4.793806008345343,
+            0.1500000000003876,
+            9.54138211122423e-13
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3793641240847932e-16,
+            1.7673102839836405e-16,
+            1.7673102839836405e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            4.493806008347039,
+            0.12000000000060891,
+            2.642301507952558e-13
+          ]
+        },
+        {
+          "id": 2,
+          "halfExtentsMm": [
+            0.15,
+            0.09,
+            0.09
+          ],
+          "massKg": 8.082211664559331e-9,
+          "inertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850516e-17,
+            8.243855897850516e-17
+          ],
+          "analyticInertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850517e-17,
+            8.243855897850517e-17
+          ],
+          "finalPositionMm": [
+            4.193806008349804,
+            0.09000000000011563,
+            -1.2081181791189783e-14
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.943806008346251,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 1.4377333958787153e-7,
+      "sideN": 0,
+      "fragmentContactN": 0.0000070991850635929166,
+      "actuatorN": 0.000005369142630495816,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 13,
+      "balance": {
+        "netForceN": 9.982021826503397e-10,
+        "netMomentOverLeverN": 5.195009319547202e-10,
+        "staticImbalanceN": 0.0000026488671824624126,
+        "relativeForce": 0.003327430475666153,
+        "relativeMoment": 0.0017317165431691077
+      },
+      "run": {
+        "finished": true,
+        "steps": 51,
+        "unconverged": 0,
+        "unresolvedReasons": {},
+        "maxIterations": 4,
+        "maxLinearizations": 2,
+        "maxFrictionRatio": 1.0000000000000002,
+        "maxPenetrationUm": 2.99630112388094e-9,
+        "maxRelativeForceImbalance": 0.00486439753734894,
+        "maxRelativeMomentImbalance": 0.0018638949877497692,
+        "meanSolveUs": 1001.5833725486243,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.793806008345343,
+        "maxStepTravelUm": 93.99253878281026
+      },
+      "solve": {
+        "status": "resolved",
+        "validation": {
+          "equilibrium": true,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1,
+          "reasons": []
+        },
+        "iterations": 1,
+        "linearizations": 1,
+        "activeContacts": 76,
+        "constraintRank": 18,
+        "indeterminate": true,
+        "residual": {
+          "force": 9.981327867593127e-10,
+          "torque": 4.981436767127308e-10,
+          "driver": 1.1060596882828122e-9,
+          "scale": 4.4048053571848354e-7,
+          "roundoff": 1.7628615699457798e-9
+        },
+        "inertialForceN": 0.0000026480787566910642,
+        "driverContactForceN": -0.000005369142630495816,
+        "maxPenetrationUm": 2.995867443011946e-9
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": true,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    },
+    {
+      "arrangement": "3-fragment",
+      "channel": "escapable-rim-speed",
+      "actuatorSpeedCapMPerS": 0.04567818535042457,
+      "minGapMm": 0.4,
+      "loadN": 1.1795195802051308,
+      "normalStiffnessNPerM": 100000000,
+      "tangentialStiffnessNPerM": 100000000,
+      "fragments": [
+        {
+          "id": 0,
+          "halfExtentsMm": [
+            0.15,
+            0.15,
+            0.15
+          ],
+          "massKg": 2.245058795710925e-8,
+          "inertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.3675881935663866e-16
+          ],
+          "analyticInertiaDiagonal": [
+            3.367588193566387e-16,
+            3.367588193566387e-16,
+            3.367588193566387e-16
+          ],
+          "finalPositionMm": [
+            4.753452820991749,
+            0.14999999999987815,
+            -0.005502869847512569
+          ]
+        },
+        {
+          "id": 1,
+          "halfExtentsMm": [
+            0.15,
+            0.12,
+            0.12
+          ],
+          "massKg": 1.4368376292549926e-8,
+          "inertiaDiagonal": [
+            1.3793641240847932e-16,
+            1.7673102839836405e-16,
+            1.7673102839836405e-16
+          ],
+          "analyticInertiaDiagonal": [
+            1.3793641240847928e-16,
+            1.7673102839836407e-16,
+            1.7673102839836407e-16
+          ],
+          "finalPositionMm": [
+            4.453452821272079,
+            0.11999999999993169,
+            0.00005997742476862002
+          ]
+        },
+        {
+          "id": 2,
+          "halfExtentsMm": [
+            0.15,
+            0.09,
+            0.09
+          ],
+          "massKg": 8.082211664559331e-9,
+          "inertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850516e-17,
+            8.243855897850516e-17
+          ],
+          "analyticInertiaDiagonal": [
+            4.364394298862038e-17,
+            8.243855897850517e-17,
+            8.243855897850517e-17
+          ],
+          "finalPositionMm": [
+            4.1534528214428255,
+            0.08999999999995827,
+            -0.00095755543582255
+          ]
+        }
+      ],
+      "initialOverlapUm": 0,
+      "frontReachMm": 4.903452820993068,
+      "ceilingN": 0,
+      "ceilingTangentialN": 0,
+      "floorN": 4.405791053166408e-7,
+      "sideN": 0,
+      "fragmentContactN": 0.000749727057237741,
+      "actuatorN": 0.000751483857780455,
+      "ceilingOverLoad": 0,
+      "slidingContacts": 119,
+      "balance": {
+        "netForceN": 0.0005555530322578753,
+        "netMomentOverLeverN": 0.0004089333096898816,
+        "staticImbalanceN": 0.0005555530322578753,
+        "relativeForce": 12.558006013340227,
+        "relativeMoment": 9.243738516320297
+      },
+      "run": {
+        "finished": true,
+        "steps": 422,
+        "unconverged": 415,
+        "unresolvedReasons": {
+          "balance not reached: Newton step rejected": 308,
+          "no balance after 6 linearizations": 415,
+          "balance not reached in 40 iterations": 107
+        },
+        "maxIterations": 240,
+        "maxLinearizations": 6,
+        "maxFrictionRatio": 1.0000000000000004,
+        "maxPenetrationUm": 0.0032704478803921577,
+        "maxRelativeForceImbalance": 18.99422022959983,
+        "maxRelativeMomentImbalance": 12.250387560524006,
+        "meanSolveUs": 622650.7625687203,
+        "peakCeilingN": 0,
+        "maxCentreXMm": 4.753452820991749,
+        "maxStepTravelUm": 5.7792012427832455
+      },
+      "solve": {
+        "status": "unresolved",
+        "validation": {
+          "equilibrium": false,
+          "friction": true,
+          "noTension": true,
+          "penetration": true,
+          "maxFrictionRatio": 1.0000000000000002,
+          "reasons": [
+            "balance not reached: Newton step rejected",
+            "no balance after 6 linearizations"
+          ]
+        },
+        "iterations": 6,
+        "linearizations": 6,
+        "activeContacts": 119,
+        "constraintRank": 15,
+        "indeterminate": true,
+        "residual": {
+          "force": 0.0004782101761736387,
+          "torque": 0.0004063909242573093,
+          "driver": 0.000751483857780455,
+          "scale": 0.00004423895255884713,
+          "roundoff": 1.7798821393031509e-9
+        },
+        "inertialForceN": 6.08524405916869e-24,
+        "driverContactForceN": -0.000751483857780455,
+        "maxPenetrationUm": 3.9568522069988177e-7
+      },
+      "checks": {
+        "noInitialOverlap": true,
+        "allResolved": false,
+        "forceBalance": false,
+        "momentBalance": false,
+        "penetrationUnder10um": true,
+        "allPassedThroat": true
+      },
+      "passed": false
+    }
+  ],
+  "fragmentSensitivity": [
+    {
+      "arrangement": "1-fragment",
+      "base": {
+        "ceilingN": 1.3756675449001095,
+        "floorN": 1.2905177477961158,
+        "actuatorN": 1.1795195804017307,
+        "maxPenetrationUm": 0.013756694588876404,
+        "indeterminate": true
+      },
+      "variants": [
+        {
+          "normalStiffnessNPerM": 10000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 1.2823655290889668,
+          "floorN": 1.0768094399645194,
+          "actuatorN": 1.1795187495776056,
+          "ceilingChange": 0.0678230842597348,
+          "floorChange": 0.1655988909850773,
+          "maxPenetrationUm": 5.548808586241551,
+          "settled": true,
+          "unconverged": 84,
+          "passed": false
+        },
+        {
+          "normalStiffnessNPerM": 1000000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 1.2697727013122468,
+          "floorN": 1.2130295288338224,
+          "actuatorN": 1.1795195809655157,
+          "ceilingChange": 0.07697706032277725,
+          "floorChange": 0.060044287724538514,
+          "maxPenetrationUm": 0.0012702724911724714,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 10000000,
+          "ceilingN": 1.3691264374315313,
+          "floorN": 1.2957875298989394,
+          "actuatorN": 1.1795195802282583,
+          "ceilingChange": 0.0047548606440759875,
+          "floorChange": 0.004083463487288775,
+          "maxPenetrationUm": 0.013723848562097091,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 1000000000,
+          "ceilingN": 0,
+          "floorN": 0,
+          "actuatorN": 0,
+          "ceilingChange": 1,
+          "floorChange": 1,
+          "maxPenetrationUm": 263.1045337833173,
+          "settled": false,
+          "unconverged": 32,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "arrangement": "2-fragment",
+      "base": {
+        "ceilingN": 1.1160363326934506,
+        "floorN": 1.0265477468887534,
+        "actuatorN": 1.1795195800114175,
+        "maxPenetrationUm": 0.0022410591533360185,
+        "indeterminate": true
+      },
+      "variants": [
+        {
+          "normalStiffnessNPerM": 10000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 1.5727196925584128,
+          "floorN": 1.6505421306677088,
+          "actuatorN": 1.1795195802672895,
+          "ceilingChange": 0.40920115814043356,
+          "floorChange": 0.6078571461192613,
+          "maxPenetrationUm": 1060.550099337193,
+          "settled": false,
+          "unconverged": 122,
+          "passed": false
+        },
+        {
+          "normalStiffnessNPerM": 1000000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 1.0954107757990634,
+          "floorN": 1.0197378364488379,
+          "actuatorN": 1.179519583567601,
+          "ceilingChange": 0.01848108013169185,
+          "floorChange": 0.006633798048415093,
+          "maxPenetrationUm": 0.00022062636050794516,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 10000000,
+          "ceilingN": 1.108362625393348,
+          "floorN": 1.0318349907329936,
+          "actuatorN": 1.1795195798813136,
+          "ceilingChange": 0.006875857958479492,
+          "floorChange": 0.0051505094237113466,
+          "maxPenetrationUm": 0.0022360567109744895,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 1000000000,
+          "ceilingN": 1.1184568589174644,
+          "floorN": 1.0249898733401652,
+          "actuatorN": 1.1795195795343687,
+          "ceilingChange": 0.002168859698476007,
+          "floorChange": 0.0015175850838986728,
+          "maxPenetrationUm": 0.0022448835920159823,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "arrangement": "3-fragment",
+      "base": {
+        "ceilingN": 1.1273881761084663,
+        "floorN": 1.0142508241991124,
+        "actuatorN": 1.1795195804017304,
+        "maxPenetrationUm": 0.002271054358164964,
+        "indeterminate": true
+      },
+      "variants": [
+        {
+          "normalStiffnessNPerM": 10000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 2.041376212304942,
+          "floorN": 1.359781222295578,
+          "actuatorN": 1.1795195801718799,
+          "ceilingChange": 0.810712809984749,
+          "floorChange": 0.3406754915573359,
+          "maxPenetrationUm": 640.3416069743411,
+          "settled": false,
+          "unconverged": 12,
+          "passed": false
+        },
+        {
+          "normalStiffnessNPerM": 1000000000,
+          "tangentialStiffnessNPerM": 100000000,
+          "ceilingN": 1.0989546224482045,
+          "floorN": 1.0155521419467908,
+          "actuatorN": 1.1795195790139519,
+          "ceilingChange": 0.025220730767648383,
+          "floorChange": 0.0012830334633506,
+          "maxPenetrationUm": 0.00022180691065145372,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 10000000,
+          "ceilingN": 1.1124648432095856,
+          "floorN": 1.0282938645475819,
+          "actuatorN": 1.1795195802499423,
+          "ceilingChange": 0.013237084808174293,
+          "floorChange": 0.01384572732248786,
+          "maxPenetrationUm": 0.0022490446526553733,
+          "settled": true,
+          "unconverged": 0,
+          "passed": true
+        },
+        {
+          "normalStiffnessNPerM": 100000000,
+          "tangentialStiffnessNPerM": 1000000000,
+          "ceilingN": 10.314907893542214,
+          "floorN": 10.245754327470479,
+          "actuatorN": 1.1671283699481867,
+          "ceilingChange": 8.149384490750428,
+          "floorChange": 9.101795416888994,
+          "maxPenetrationUm": 101.76381883670736,
+          "settled": false,
+          "unconverged": 5997,
+          "passed": false
+        }
+      ]
+    }
+  ]
+}

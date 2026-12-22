@@ -1,0 +1,290 @@
+{
+  "first": {
+    "step": 255,
+    "timeS": 0.03187500000000002,
+    "drumAngleDeg": 0,
+    "offenders": [
+      {
+        "id": 310,
+        "kind": "debris",
+        "sphereCount": 4,
+        "positionMm": [
+          1.8670775461941957,
+          7.230689283460379,
+          -18.63081008195877
+        ],
+        "rotation": [
+          0.137888565659523,
+          -0.02684750035405159,
+          0.05972203239798546,
+          -0.9882809519767761
+        ],
+        "analyzerPenetrationUm": 11.10205472517062,
+        "independent": {
+          "penetrationUm": 11.10205472517062,
+          "clearanceUm": -11.10205472517062,
+          "insideCenters": 0,
+          "offending": {
+            "sphere": 0,
+            "centerMm": [
+              1.806951365131295,
+              7.238297244299588,
+              -18.628590686367154
+            ],
+            "radiusMm": 0.07178627129178494,
+            "surface": "hopper",
+            "surfaceDistanceUm": 60.684216566614325,
+            "penetrationUm": 11.10205472517062,
+            "centerInside": false,
+            "votes": [
+              false,
+              false,
+              false,
+              false
+            ],
+            "nearestPointMm": [
+              1.8069511435425947,
+              7.179680844308337,
+              -18.644297111559425
+            ],
+            "triangle": 3140
+          }
+        }
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "step": 235,
+      "timeS": 0.029375000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 236,
+      "timeS": 0.029500000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 237,
+      "timeS": 0.029625000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 238,
+      "timeS": 0.029750000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 239,
+      "timeS": 0.029875000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 240,
+      "timeS": 0.030000000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 241,
+      "timeS": 0.030125000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 242,
+      "timeS": 0.030250000000000023,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 243,
+      "timeS": 0.030375000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 244,
+      "timeS": 0.030500000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 245,
+      "timeS": 0.030625000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 246,
+      "timeS": 0.030750000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 247,
+      "timeS": 0.030875000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 248,
+      "timeS": 0.031000000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 249,
+      "timeS": 0.031125000000000024,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 250,
+      "timeS": 0.03125000000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 251,
+      "timeS": 0.03137500000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 252,
+      "timeS": 0.03150000000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 253,
+      "timeS": 0.03162500000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 254,
+      "timeS": 0.03175000000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 255,
+      "timeS": 0.03187500000000002,
+      "drumAngleDeg": 0,
+      "invalid": [
+        {
+          "id": 310,
+          "kind": "debris",
+          "analyzerPenetrationUm": 11.10205472517062,
+          "positionMm": [
+            1.8670775461941957,
+            7.230689283460379,
+            -18.63081008195877
+          ]
+        }
+      ]
+    },
+    {
+      "step": 256,
+      "timeS": 0.03200000000000002,
+      "drumAngleDeg": 0,
+      "invalid": [
+        {
+          "id": 310,
+          "kind": "debris",
+          "analyzerPenetrationUm": 10.239650619194949,
+          "positionMm": [
+            1.8733771285042167,
+            7.231197785586119,
+            -18.630079925060272
+          ]
+        }
+      ]
+    },
+    {
+      "step": 257,
+      "timeS": 0.03212500000000002,
+      "drumAngleDeg": 0,
+      "invalid": []
+    },
+    {
+      "step": 258,
+      "timeS": 0.03225000000000002,
+      "drumAngleDeg": 0,
+      "invalid": [
+        {
+          "id": 414,
+          "kind": "debris",
+          "analyzerPenetrationUm": 10.193675377313838,
+          "positionMm": [
+            16.03168249130249,
+            8.721518330276012,
+            1.7657403368502855
+          ]
+        }
+      ]
+    },
+    {
+      "step": 259,
+      "timeS": 0.03237500000000002,
+      "drumAngleDeg": 0,
+      "invalid": [
+        {
+          "id": 414,
+          "kind": "debris",
+          "analyzerPenetrationUm": 22.324327663146992,
+          "positionMm": [
+            16.030119732022285,
+            8.703713305294514,
+            1.7794105224311352
+          ]
+        },
+        {
+          "id": 486,
+          "kind": "debris",
+          "analyzerPenetrationUm": 15.02506761320491,
+          "positionMm": [
+            15.731019899249077,
+            9.997198358178139,
+            -27.52748318016529
+          ]
+        }
+      ]
+    },
+    {
+      "step": 260,
+      "timeS": 0.03250000000000002,
+      "drumAngleDeg": 0,
+      "invalid": [
+        {
+          "id": 414,
+          "kind": "debris",
+          "analyzerPenetrationUm": 31.3489538902411,
+          "positionMm": [
+            16.025656834244728,
+            8.685263805091381,
+            1.7958272946998477
+          ]
+        },
+        {
+          "id": 486,
+          "kind": "debris",
+          "analyzerPenetrationUm": 18.2639144927404,
+          "positionMm": [
+            15.735629945993423,
+            9.986750781536102,
+            -27.516279369592667
+          ]
+        }
+      ]
+    }
+  ],
+  "replayDifferenceAtStep260Um": 0
+}

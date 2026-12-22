@@ -1,0 +1,1260 @@
+{
+  "generated": "2026-12-21T20:07:54.018Z",
+  "rapierPackage": "@dimforge/rapier3d-compat@0.21.0",
+  "description": "0.3 mm debris-density sphere loaded with addForce against a trimesh blocker (fixed, stationary kinematic, locked dynamic), Failure Mode production integration settings, gravity off, no joints.",
+  "settings": {
+    "timestepS": 0.000125,
+    "solverIterations": 8,
+    "internalPgsIterations": 2,
+    "lengthUnitM": 0.01,
+    "allowedLinearErrorUm": 10,
+    "rampS": 0.2,
+    "holdS": 0.3
+  },
+  "production": [
+    {
+      "pair": "Failure Mode",
+      "hybridJamming": false,
+      "timestepS": 0.000125,
+      "contactNaturalFrequencyParam": 120,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 120,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "hopperBodyType": "fixed",
+      "drumBodyType": "dynamic"
+    },
+    {
+      "pair": "Failure Mode",
+      "hybridJamming": true,
+      "timestepS": 0.000125,
+      "contactNaturalFrequencyParam": 120,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 120,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "hopperBodyType": "kinematic",
+      "drumBodyType": "dynamic"
+    },
+    {
+      "pair": "Crowned - Loose Fit",
+      "hybridJamming": false,
+      "timestepS": 0.0005,
+      "contactNaturalFrequencyParam": 120,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 120,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "hopperBodyType": "fixed",
+      "drumBodyType": "dynamic"
+    }
+  ],
+  "results": [
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 29.743841847812305,
+      "maximumOverlapUm": 32.63244449626653,
+      "reactionN": 1.00000000982091e-7,
+      "reactionFraction": 1.00000000982091
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 297.51899253496924,
+      "maximumOverlapUm": 326.39853467699135,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1247863.4466171265,
+      "maximumOverlapUm": 1447503.720664978,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1630200.0631332393,
+      "maximumOverlapUm": 1829840.3371810913,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1746591.9603347774,
+      "maximumOverlapUm": 1946232.2343826294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794565.5931472774,
+      "maximumOverlapUm": 1994205.8671951294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1798063.6705398555,
+      "maximumOverlapUm": 1997703.9445877075,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 40.01817977623424,
+      "maximumOverlapUm": 45.1934539945796,
+      "reactionN": 1.0000000001397689e-7,
+      "reactionFraction": 1.0000000001397689
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 400.3367400822752,
+      "maximumOverlapUm": 452.0853037014603,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1278143.321418762,
+      "maximumOverlapUm": 1477783.5954666138,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1636107.9563140864,
+      "maximumOverlapUm": 1835748.2303619385,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1748091.1363601678,
+      "maximumOverlapUm": 1947731.41040802,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794565.5931472774,
+      "maximumOverlapUm": 1994205.8671951294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1798063.6705398555,
+      "maximumOverlapUm": 1997703.9445877075,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 40.01817977623424,
+      "maximumOverlapUm": 45.1934539945796,
+      "reactionN": 1.0000000001397689e-7,
+      "reactionFraction": 1.0000000001397689
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 400.3367400822752,
+      "maximumOverlapUm": 452.0853037014603,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1278143.321418762,
+      "maximumOverlapUm": 1477783.5954666138,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1636107.9563140864,
+      "maximumOverlapUm": 1835748.2303619385,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1748091.1363601678,
+      "maximumOverlapUm": 1947731.41040802,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794565.5931472774,
+      "maximumOverlapUm": 1994205.8671951294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1798063.6705398555,
+      "maximumOverlapUm": 1997703.9445877075,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 29.743847495774347,
+      "maximumOverlapUm": 32.632451772224144,
+      "reactionN": 1.0000000098209101e-7,
+      "reactionFraction": 1.00000000982091
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 297.51906468518405,
+      "maximumOverlapUm": 326.3986074365675,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1247863.4466171265,
+      "maximumOverlapUm": 1447503.720664978,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1630200.0631332393,
+      "maximumOverlapUm": 1829840.3371810913,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1746591.9603347774,
+      "maximumOverlapUm": 1946232.2343826294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794565.5931472774,
+      "maximumOverlapUm": 1994205.8671951294,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1798063.6705398555,
+      "maximumOverlapUm": 1997703.9445877075,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.003165192902075065,
+      "maximumOverlapUm": 0.0031651929020750248,
+      "reactionN": 9.999999406318297e-8,
+      "reactionFraction": 0.9999999406318297
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.03346228040753433,
+      "maximumOverlapUm": 0.03346228040753481,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.3364913631230476,
+      "maximumOverlapUm": 0.3364913631230461,
+      "reactionN": 0.000009999999747378555,
+      "reactionFraction": 0.9999999747378554
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 3.3667239826172777,
+      "maximumOverlapUm": 3.3667239826172457,
+      "reactionN": 0.00009999997564591576,
+      "reactionFraction": 0.9999997564591575
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1304335.0328445432,
+      "maximumOverlapUm": 1503975.306892395,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1776575.4808425899,
+      "maximumOverlapUm": 1976215.754890442,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794065.8678054805,
+      "maximumOverlapUm": 1993706.1418533325,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1e-7,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.003165192902075065,
+      "maximumOverlapUm": 0.0031651929020750248,
+      "reactionN": 9.999999406318297e-8,
+      "reactionFraction": 0.9999999406318297
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.000001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.03346228040753433,
+      "maximumOverlapUm": 0.03346228040753481,
+      "reactionN": 9.999999974752436e-7,
+      "reactionFraction": 0.9999999974752436
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.00001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.3364913631230476,
+      "maximumOverlapUm": 0.3364913631230461,
+      "reactionN": 0.000009999999747378555,
+      "reactionFraction": 0.9999999747378554
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.0001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 3.3667239826172777,
+      "maximumOverlapUm": 3.3667239826172457,
+      "reactionN": 0.00009999997564591576,
+      "reactionFraction": 0.9999997564591575
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1304335.0328445432,
+      "maximumOverlapUm": 1503975.306892395,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1776575.4808425899,
+      "maximumOverlapUm": 1976215.754890442,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "debris-sphere",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 1.1755102040816322e-8,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1794065.8678054805,
+      "maximumOverlapUm": 1993706.1418533325,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 1.1419868096709496,
+      "maximumOverlapUm": 1.141986809670946,
+      "reactionN": 0.0010000000474974617,
+      "reactionFraction": 1.0000000474974617
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 152.99699598108407,
+      "maximumOverlapUm": 159.2126898467541,
+      "reactionN": 0.09999999732710411,
+      "reactionFraction": 0.9999999732710411
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1880.8665924880193,
+      "maximumOverlapUm": 2026.7153847962618,
+      "reactionN": 1.1799999475479024,
+      "reactionFraction": 0.9999999555490698
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 2.9145264998078555,
+      "maximumOverlapUm": 3.286589868366739,
+      "reactionN": 0.0010000000527361499,
+      "reactionFraction": 1.00000005273615
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 326.0383030428785,
+      "maximumOverlapUm": 358.91281347721815,
+      "reactionN": 0.09999999662861206,
+      "reactionFraction": 0.9999999662861205
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 588016.5724307299,
+      "maximumOverlapUm": 787839.7235870361,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 2.9145264998078555,
+      "maximumOverlapUm": 3.286589868366739,
+      "reactionN": 0.0010000000527361499,
+      "reactionFraction": 1.00000005273615
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 326.0383030428785,
+      "maximumOverlapUm": 358.91281347721815,
+      "reactionN": 0.09999999662861206,
+      "reactionFraction": 0.9999999662861205
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 30,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 30,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 588016.5724307299,
+      "maximumOverlapUm": 787839.7235870361,
+      "reactionN": 0,
+      "reactionFraction": 0
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 1.1419868096709496,
+      "maximumOverlapUm": 1.141986809670946,
+      "reactionN": 0.0010000000474974617,
+      "reactionFraction": 1.0000000474974617
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 152.99705418874507,
+      "maximumOverlapUm": 159.21274805441502,
+      "reactionN": 0.09999999725259831,
+      "reactionFraction": 0.999999972525983
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "fixed",
+      "blockerBodyType": 1,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": true,
+      "equilibriumOverlapUm": 1880.867475643755,
+      "maximumOverlapUm": 2026.7163161188364,
+      "reactionN": 1.1799999475479024,
+      "reactionFraction": 0.9999999555490698
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0,
+      "maximumOverlapUm": 0,
+      "reactionN": 0.00099999993108215,
+      "reactionFraction": 0.99999993108215
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.008334405720254855,
+      "maximumOverlapUm": 0.008334405720254734,
+      "reactionN": 0.10000000149011662,
+      "reactionFraction": 1.000000014901166
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "kinematic",
+      "blockerBodyType": 2,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.1152036711573805,
+      "maximumOverlapUm": 0.1152036711573809,
+      "reactionN": 1.1799998283386364,
+      "reactionFraction": 0.9999998545242682
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.001,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0,
+      "maximumOverlapUm": 0,
+      "reactionN": 0.00099999993108215,
+      "reactionFraction": 0.99999993108215
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 0.1,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.008334405720254855,
+      "maximumOverlapUm": 0.008334405720254734,
+      "reactionN": 0.10000000149011662,
+      "reactionFraction": 1.000000014901166
+    },
+    {
+      "primitive": "cuboid-1g",
+      "blocker": "locked-dynamic",
+      "blockerBodyType": 0,
+      "frequencyHz": 8000,
+      "storedSoftness": {
+        "contactNaturalFrequencyHz": 8000,
+        "contactDampingRatio": 10,
+        "staticContactNaturalFrequencyHz": 60,
+        "staticContactDampingRatio": 10
+      },
+      "loadN": 1.18,
+      "massKg": 0.001,
+      "unstable": false,
+      "passedThrough": false,
+      "equilibriumOverlapUm": 0.1152036711573805,
+      "maximumOverlapUm": 0.1152036711573809,
+      "reactionN": 1.1799998283386364,
+      "reactionFraction": 0.9999998545242682
+    }
+  ]
+}

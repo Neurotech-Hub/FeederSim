@@ -1,0 +1,166 @@
+{
+  "generated": "2026-12-21T14:40:23.437Z",
+  "configuration": {
+    "pelletCollider": "spheres-8",
+    "housingBodies": [
+      {
+        "kinematic": true,
+        "fixed": false,
+        "colliders": 1
+      }
+    ],
+    "hopperColliders": 1,
+    "closeAxialEnds": false,
+    "timestepS": 0.000125,
+    "solverIterations": 8,
+    "internalPgsIterations": 2,
+    "seed": 1,
+    "pelletCount": 200,
+    "debrisCount": 300
+  },
+  "checkpoints": [
+    {
+      "step": 400,
+      "timeS": 0.05000000000000004,
+      "drumAngleDeg": 0.0005098055760286112,
+      "activeParticles": 500,
+      "disabledParticles": 0,
+      "exceeding10Um": 0,
+      "exceeding50Um": 0,
+      "exceeding100Um": 0,
+      "sphereCentersInsideSolid": 0,
+      "particlesWithSphereCenterInsideSolid": 0,
+      "maximumIndependentPenetrationUm": 7.635401966348151,
+      "deepestParticle": {
+        "id": 348,
+        "kind": "debris",
+        "positionMm": [
+          14.183243736624718,
+          7.242986001074314,
+          -17.207596451044083
+        ],
+        "sphere": 2,
+        "surface": "hopper",
+        "centerInside": false,
+        "centerMm": [
+          14.112765744464879,
+          7.075631189083843,
+          -17.25770346490825
+        ],
+        "radiusMm": 0.26600828277878463
+      },
+      "maximumAnalyzerPenetrationUm": 7.635401966348151,
+      "maximumAnalyzerIndependentDifferenceUm": 0,
+      "simulationWallS": 0.977388917,
+      "auditWallS": 4.539792708,
+      "invalid": []
+    },
+    {
+      "step": 800,
+      "timeS": 0.10000000000000007,
+      "drumAngleDeg": -0.006532880416539525,
+      "activeParticles": 500,
+      "disabledParticles": 0,
+      "exceeding10Um": 1,
+      "exceeding50Um": 1,
+      "exceeding100Um": 1,
+      "sphereCentersInsideSolid": 0,
+      "particlesWithSphereCenterInsideSolid": 0,
+      "maximumIndependentPenetrationUm": 100.76184418281527,
+      "deepestParticle": {
+        "id": 384,
+        "kind": "debris",
+        "positionMm": [
+          -6.833220832049847,
+          1.572893699631095,
+          13.136917725205421
+        ],
+        "sphere": 1,
+        "surface": "hopper",
+        "centerInside": false,
+        "centerMm": [
+          -6.859875665749961,
+          1.4791462088643714,
+          13.181878224942876
+        ],
+        "radiusMm": 0.15295014600269496
+      },
+      "maximumAnalyzerPenetrationUm": 100.76184418281527,
+      "maximumAnalyzerIndependentDifferenceUm": 0.0003138090718269454,
+      "simulationWallS": 5.540988708999999,
+      "auditWallS": 4.105934207999999,
+      "invalid": [
+        {
+          "id": 384,
+          "kind": "debris",
+          "penetrationUm": 100.76184418281527,
+          "insideCenters": 0
+        }
+      ]
+    }
+  ],
+  "previousEightSphereBaseline": [
+    {
+      "step": 400,
+      "exceeding10Um": 3,
+      "exceeding50Um": 3,
+      "exceeding100Um": 1,
+      "sphereCentersInsideSolid": 0,
+      "particlesWithSphereCenterInsideSolid": 0,
+      "maximumIndependentPenetrationUm": 103.61825670924974
+    },
+    {
+      "step": 800,
+      "exceeding10Um": 47,
+      "exceeding50Um": 33,
+      "exceeding100Um": 19,
+      "sphereCentersInsideSolid": 11,
+      "particlesWithSphereCenterInsideSolid": 5,
+      "maximumIndependentPenetrationUm": 2089.242090853331
+    }
+  ],
+  "continuedToHalfSecond": true,
+  "halfSecond": {
+    "step": 4000,
+    "timeS": 0.4999999999999588,
+    "drumAngleDeg": -0.007135120588399137,
+    "activeParticles": 498,
+    "disabledParticles": 2,
+    "exceeding10Um": 1,
+    "exceeding50Um": 1,
+    "exceeding100Um": 0,
+    "sphereCentersInsideSolid": 0,
+    "particlesWithSphereCenterInsideSolid": 0,
+    "maximumIndependentPenetrationUm": 99.2388115611923,
+    "deepestParticle": {
+      "id": 384,
+      "kind": "debris",
+      "positionMm": [
+        -6.834428757429123,
+        1.5749152516946197,
+        13.135354034602642
+      ],
+      "sphere": 1,
+      "surface": "hopper",
+      "centerInside": false,
+      "centerMm": [
+        -6.857773308556648,
+        1.4811601055867867,
+        13.18210360469814
+      ],
+      "radiusMm": 0.15295014600269496
+    },
+    "maximumAnalyzerPenetrationUm": 99.2388115611923,
+    "maximumAnalyzerIndependentDifferenceUm": 0.0002831911354180504,
+    "simulationWallS": 60.56637099999999,
+    "auditWallS": 4.066825916999995,
+    "invalid": [
+      {
+        "id": 384,
+        "kind": "debris",
+        "penetrationUm": 99.2388115611923,
+        "insideCenters": 0
+      }
+    ]
+  }
+}

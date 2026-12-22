@@ -1,0 +1,1084 @@
+{
+  "browserPathway": {
+    "hybridJamming": false,
+    "hybridConstructed": false,
+    "contactNaturalFrequencyHz": 120,
+    "predictedLimitDeg": 0.219573974609375,
+    "commandedAngleDeg": 1,
+    "actualAngleDeg": 1.0402570340030535,
+    "timeDrumReachedPredictedLimitS": 0.02612500000000002,
+    "peakContactResistanceMicroNm": 17914.258085571862,
+    "peakContactResistanceTimeS": 0.003250000000000002,
+    "finalContactResistanceMicroNm": 1217.3824742912964,
+    "stallEvents": [],
+    "maxPenetrationUm": 68.49203067988363,
+    "hybridEvents": [],
+    "localSolveAttempts": null,
+    "localReactionTorquePeakMicroNm": null,
+    "samples": [
+      {
+        "timeS": 0.000125,
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 0.00019356784872632486,
+        "resistanceMicroNm": 0.003675922150871147,
+        "motorMicroNm": 1256.6370614359173,
+        "clearanceUm": 6.513476606350262,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.010125000000000007,
+        "commandedAngleDeg": 0.9000000000000005,
+        "actualAngleDeg": 0.12437079315047239,
+        "resistanceMicroNm": 1440.6503389973072,
+        "motorMicroNm": 1445.8445023934862,
+        "clearanceUm": -2.825890178298398,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.020125000000000014,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.18569911736366065,
+        "resistanceMicroNm": 1462.1158544226557,
+        "motorMicroNm": 1459.706227150854,
+        "clearanceUm": -7.44547208166996,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.02612500000000002,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21960431267523464,
+        "resistanceMicroNm": 1455.560925955742,
+        "motorMicroNm": 1456.359263569568,
+        "clearanceUm": -10.001401882320852,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.030125000000000023,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.24102470427432912,
+        "resistanceMicroNm": 1451.2824463838608,
+        "motorMicroNm": 1450.1865589686404,
+        "clearanceUm": -11.616905636595005,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.04012500000000003,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.29284720035381234,
+        "resistanceMicroNm": 1436.5106607225039,
+        "motorMicroNm": 1435.4075635216573,
+        "clearanceUm": -15.52766022918407,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.05012500000000004,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.34228651074325905,
+        "resistanceMicroNm": 1423.6200177957667,
+        "motorMicroNm": 1421.2421525525353,
+        "clearanceUm": -19.261673702973873,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.060125000000000046,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.38945510057028915,
+        "resistanceMicroNm": 1410.066162721938,
+        "motorMicroNm": 1407.7812452555668,
+        "clearanceUm": -22.827009262695153,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.07012500000000005,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.434461461468002,
+        "resistanceMicroNm": 1396.7587805077062,
+        "motorMicroNm": 1394.9565289601649,
+        "clearanceUm": -26.228765384867856,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.08012500000000006,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.47740301403180524,
+        "resistanceMicroNm": 1385.078915073853,
+        "motorMicroNm": 1382.6554528080114,
+        "clearanceUm": -29.3916978269177,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.09012500000000007,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5183708128973513,
+        "resistanceMicroNm": 1370.448377549288,
+        "motorMicroNm": 1370.8815492640879,
+        "clearanceUm": -32.28027375263405,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.10012500000000008,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5574671736189021,
+        "resistanceMicroNm": 1363.3214491673061,
+        "motorMicroNm": 1359.7132437498751,
+        "clearanceUm": -34.979743131274475,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.11012500000000008,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5947783719135433,
+        "resistanceMicroNm": 1350.4167431311935,
+        "motorMicroNm": 1349.0235982031854,
+        "clearanceUm": -37.557963805270894,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.12012500000000009,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.6329807033150207,
+        "resistanceMicroNm": 1336.7842332150713,
+        "motorMicroNm": 1333.2116870076304,
+        "clearanceUm": -40.19979558098957,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.13012499999999952,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.6701290652072394,
+        "resistanceMicroNm": 1323.0048501652898,
+        "motorMicroNm": 1322.7918692007029,
+        "clearanceUm": -42.77071341750016,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.14012499999999842,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.7055463502399794,
+        "resistanceMicroNm": 1310.5285771525414,
+        "motorMicroNm": 1312.772769073077,
+        "clearanceUm": -45.22363858158956,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.15012499999999732,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.7393095555895927,
+        "resistanceMicroNm": 1304.0799228839342,
+        "motorMicroNm": 1303.0845827493422,
+        "clearanceUm": -47.56364943125406,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.16012499999999621,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.7714879041570012,
+        "resistanceMicroNm": 1296.965290167192,
+        "motorMicroNm": 1293.8936292017186,
+        "clearanceUm": -49.795311784810025,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.1701249999999951,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8021775336354351,
+        "resistanceMicroNm": 1285.4839170372948,
+        "motorMicroNm": 1285.2239750366005,
+        "clearanceUm": -51.925083516947595,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.180124999999994,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8314239984240847,
+        "resistanceMicroNm": 1273.251672393697,
+        "motorMicroNm": 1276.9081054311966,
+        "clearanceUm": -53.95593554058939,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.1901249999999929,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8593206239275981,
+        "resistanceMicroNm": 1271.7082213616318,
+        "motorMicroNm": 1268.9098502432148,
+        "clearanceUm": -55.89417542481591,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.2001249999999918,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8859091539108196,
+        "resistanceMicroNm": 1261.442993067215,
+        "motorMicroNm": 1261.4114258977154,
+        "clearanceUm": -57.74254675535409,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.2101249999999907,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.911265349522471,
+        "resistanceMicroNm": 1252.5451458403504,
+        "motorMicroNm": 1254.1705627809727,
+        "clearanceUm": -59.506173491176924,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.2201249999999896,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9354440137496604,
+        "resistanceMicroNm": 1247.7842940057078,
+        "motorMicroNm": 1247.3308569475255,
+        "clearanceUm": -61.18873833780851,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.2301249999999885,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9584902911375066,
+        "resistanceMicroNm": 1240.9672941210033,
+        "motorMicroNm": 1240.7432061893703,
+        "clearanceUm": -62.79326495541176,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.2401249999999874,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9804826230197575,
+        "resistanceMicroNm": 1232.1612554447036,
+        "motorMicroNm": 1234.4860215910915,
+        "clearanceUm": -64.32510821412436,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.25012499999998633,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0014341263702233,
+        "resistanceMicroNm": 1230.5735097773274,
+        "motorMicroNm": 1228.4787747642376,
+        "clearanceUm": -65.78508464057586,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.26012499999998523,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0214196213017532,
+        "resistanceMicroNm": 1221.4424125267235,
+        "motorMicroNm": 1222.8067183122257,
+        "clearanceUm": -67.1783192851898,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      },
+      {
+        "timeS": 0.26999999999998414,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0402570340030535,
+        "resistanceMicroNm": 1217.3824742912964,
+        "motorMicroNm": 1217.4446343349405,
+        "clearanceUm": -68.49203067988363,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": -38.092228351160884,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": null,
+        "hybridPenetrationUm": null
+      }
+    ]
+  },
+  "hybridEnabledSamePathway": {
+    "hybridJamming": true,
+    "hybridConstructed": true,
+    "contactNaturalFrequencyHz": 120,
+    "predictedLimitDeg": 0.219573974609375,
+    "commandedAngleDeg": 1,
+    "actualAngleDeg": 1.1687179890754753,
+    "timeDrumReachedPredictedLimitS": 0.02612500000000002,
+    "peakContactResistanceMicroNm": 17914.258085571862,
+    "peakContactResistanceTimeS": 0.003250000000000002,
+    "finalContactResistanceMicroNm": 1167.0305004091247,
+    "stallEvents": [],
+    "maxPenetrationUm": 9.998977816073358,
+    "hybridEvents": [],
+    "localSolveAttempts": 618,
+    "localReactionTorquePeakMicroNm": 0,
+    "samples": [
+      {
+        "timeS": 0.000125,
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 0.00019356784872632486,
+        "resistanceMicroNm": 0.003675922150871147,
+        "motorMicroNm": 1256.6370614359173,
+        "clearanceUm": 6.513476606350262,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 0
+      },
+      {
+        "timeS": 0.010125000000000007,
+        "commandedAngleDeg": 0.9000000000000005,
+        "actualAngleDeg": 0.12437079315047239,
+        "resistanceMicroNm": 1440.6503389973072,
+        "motorMicroNm": 1445.8445023934862,
+        "clearanceUm": -2.825890178298398,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 8.783077339632865
+      },
+      {
+        "timeS": 0.020125000000000014,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.18569911736366065,
+        "resistanceMicroNm": 1462.1158544226557,
+        "motorMicroNm": 1459.706227150854,
+        "clearanceUm": -7.44547208166996,
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 7.916255727605575
+      },
+      {
+        "timeS": 0.02612500000000002,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21960431267523464,
+        "resistanceMicroNm": 1455.560925955742,
+        "motorMicroNm": 1456.359263569568,
+        "clearanceUm": -9.887651148881513,
+        "fragmentDisplacementUm": 0.15329778081670883,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.8875927252879
+      },
+      {
+        "timeS": 0.030125000000000023,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.24102470427432912,
+        "resistanceMicroNm": 1451.2824463838608,
+        "motorMicroNm": 1450.1865589686404,
+        "clearanceUm": -9.910257053383724,
+        "fragmentDisplacementUm": 2.2981334626073218,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.910198616519097
+      },
+      {
+        "timeS": 0.04012500000000003,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.29284720035381234,
+        "resistanceMicroNm": 1436.5106607225039,
+        "motorMicroNm": 1435.4075635216573,
+        "clearanceUm": -9.949548329954936,
+        "fragmentDisplacementUm": 7.50702061213876,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.949548329954936
+      },
+      {
+        "timeS": 0.05012500000000004,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.34228651074325905,
+        "resistanceMicroNm": 1423.6200177957667,
+        "motorMicroNm": 1421.2421525525353,
+        "clearanceUm": -9.921996215325635,
+        "fragmentDisplacementUm": 12.562705206611348,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.921937715834305
+      },
+      {
+        "timeS": 0.060125000000000046,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.38945510057028915,
+        "resistanceMicroNm": 1410.066162721938,
+        "motorMicroNm": 1407.7812452555668,
+        "clearanceUm": -9.950073667437735,
+        "fragmentDisplacementUm": 17.311984675118534,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.950073667437735
+      },
+      {
+        "timeS": 0.07012500000000005,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.434461461468002,
+        "resistanceMicroNm": 1396.7587805077062,
+        "motorMicroNm": 1394.9565289601649,
+        "clearanceUm": -9.928162316768116,
+        "fragmentDisplacementUm": 21.908061580432797,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.928162316768116
+      },
+      {
+        "timeS": 0.08012500000000006,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.47740301403180524,
+        "resistanceMicroNm": 1385.078915073853,
+        "motorMicroNm": 1382.6554528080114,
+        "clearanceUm": -9.977717117620903,
+        "fragmentDisplacementUm": 26.197733358856894,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.977717117620903
+      },
+      {
+        "timeS": 0.09012500000000007,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5183708128973513,
+        "resistanceMicroNm": 1370.448377549288,
+        "motorMicroNm": 1370.8815492640879,
+        "clearanceUm": -9.991696504341933,
+        "fragmentDisplacementUm": 30.334202573834098,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.991696504341933
+      },
+      {
+        "timeS": 0.10012500000000008,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5574671736189021,
+        "resistanceMicroNm": 1363.3214491673061,
+        "motorMicroNm": 1359.7132437498751,
+        "clearanceUm": -9.977871413116066,
+        "fragmentDisplacementUm": 34.31746922533405,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.977871413116066
+      },
+      {
+        "timeS": 0.11012500000000008,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.5947783719135433,
+        "resistanceMicroNm": 1350.4167431311935,
+        "motorMicroNm": 1349.0235982031854,
+        "clearanceUm": -9.942806859336025,
+        "fragmentDisplacementUm": 38.147533313340475,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.942806859336025
+      },
+      {
+        "timeS": 0.12012500000000009,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.6303814603455152,
+        "resistanceMicroNm": 1334.1971233539175,
+        "motorMicroNm": 1338.8928372465164,
+        "clearanceUm": -9.892374967595053,
+        "fragmentDisplacementUm": 41.82439483784381,
+        "rapier": {
+          "contacts": 3,
+          "solverContacts": 0,
+          "minDistUm": 6.527945515699685,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.89231629092778
+      },
+      {
+        "timeS": 0.13012499999999952,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.6696111002787426,
+        "resistanceMicroNm": 1311.0416097622547,
+        "motorMicroNm": 1306.7634788587768,
+        "clearanceUm": -9.88658331563453,
+        "fragmentDisplacementUm": 45.807661489403344,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.886524705541161
+      },
+      {
+        "timeS": 0.14012499999999842,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.7168583099537181,
+        "resistanceMicroNm": 1298.3457554353436,
+        "motorMicroNm": 1293.1712728053342,
+        "clearanceUm": -9.898078931255458,
+        "fragmentDisplacementUm": 50.556940958585066,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.898020750789941
+      },
+      {
+        "timeS": 0.15012499999999732,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.7619818512008384,
+        "resistanceMicroNm": 1283.7374789238088,
+        "motorMicroNm": 1280.2487221168915,
+        "clearanceUm": -9.953442322760116,
+        "fragmentDisplacementUm": 54.99981530073373,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.953442322760116
+      },
+      {
+        "timeS": 0.16012499999999621,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8050718399050378,
+        "resistanceMicroNm": 1265.5309320912108,
+        "motorMicroNm": 1267.9855718084102,
+        "clearanceUm": -9.949215687809202,
+        "fragmentDisplacementUm": 59.28948707936779,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.949215687809202
+      },
+      {
+        "timeS": 0.1701249999999951,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8462301160517237,
+        "resistanceMicroNm": 1256.5735906373259,
+        "motorMicroNm": 1256.1330142778286,
+        "clearanceUm": -9.896421519879116,
+        "fragmentDisplacementUm": 63.42595629448493,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.896364634331045
+      },
+      {
+        "timeS": 0.180124999999994,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.8855507931530971,
+        "resistanceMicroNm": 1245.8997566997361,
+        "motorMicroNm": 1244.8504406024815,
+        "clearanceUm": -9.91494435703822,
+        "fragmentDisplacementUm": 67.25602038256048,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.914887906660903
+      },
+      {
+        "timeS": 0.1901249999999929,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9231034137313273,
+        "resistanceMicroNm": 1232.1742384950055,
+        "motorMicroNm": 1234.066904651484,
+        "clearanceUm": -9.901012831540367,
+        "fragmentDisplacementUm": 70.93288190711611,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.900956807468267
+      },
+      {
+        "timeS": 0.2001249999999918,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9589736167922437,
+        "resistanceMicroNm": 1226.1917630310588,
+        "motorMicroNm": 1223.7449176766988,
+        "clearanceUm": -9.977199411839434,
+        "fragmentDisplacementUm": 74.30333830462772,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.977199411839434
+      },
+      {
+        "timeS": 0.2101249999999907,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.9932489276289655,
+        "resistanceMicroNm": 1213.6839765917914,
+        "motorMicroNm": 1213.918294624651,
+        "clearanceUm": -9.942685796449245,
+        "fragmentDisplacementUm": 77.67379470214124,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.942685796449245
+      },
+      {
+        "timeS": 0.2201249999999896,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0259805573819412,
+        "resistanceMicroNm": 1208.3462468980163,
+        "motorMicroNm": 1204.3314680289745,
+        "clearanceUm": -9.910263912695658,
+        "fragmentDisplacementUm": 80.89104853613296,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.91020789597167
+      },
+      {
+        "timeS": 0.2301249999999885,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0572656326264305,
+        "resistanceMicroNm": 1191.9200983053051,
+        "motorMicroNm": 1195.5396055488532,
+        "clearanceUm": -9.995810686527486,
+        "fragmentDisplacementUm": 83.801897243079,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.995810686527486
+      },
+      {
+        "timeS": 0.2401249999999874,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.0871406336638076,
+        "resistanceMicroNm": 1187.4157387720973,
+        "motorMicroNm": 1186.8932241732507,
+        "clearanceUm": -9.983735001581682,
+        "fragmentDisplacementUm": 86.712745950026,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.983735001581682
+      },
+      {
+        "timeS": 0.25012499999998633,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.1156951178208725,
+        "resistanceMicroNm": 1179.4216951909193,
+        "motorMicroNm": 1178.685225332131,
+        "clearanceUm": -9.98934812965599,
+        "fragmentDisplacementUm": 89.47039209345031,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.98934812965599
+      },
+      {
+        "timeS": 0.26012499999998523,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.1429648410637572,
+        "resistanceMicroNm": 1171.9538440529868,
+        "motorMicroNm": 1170.7548761892156,
+        "clearanceUm": -9.905951695760333,
+        "fragmentDisplacementUm": 92.22803823687535,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.905895593087383
+      },
+      {
+        "timeS": 0.26999999999998414,
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 1.1687179890754753,
+        "resistanceMicroNm": 1167.0305004091247,
+        "motorMicroNm": 1163.3562377666294,
+        "clearanceUm": -9.936027879533745,
+        "fragmentDisplacementUm": 94.67927925325374,
+        "rapier": {
+          "contacts": 2,
+          "solverContacts": 0,
+          "minDistUm": -9.978517482522875,
+          "minSolverUm": null
+        },
+        "stalls": 0,
+        "hybridObstruction": false,
+        "hybridPenetrationUm": 9.936027879533745
+      }
+    ]
+  }
+}

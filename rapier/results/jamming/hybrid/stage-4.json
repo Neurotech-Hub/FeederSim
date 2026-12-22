@@ -1,0 +1,2973 @@
+{
+  "generated": "2026-12-21T12:26:25.196Z",
+  "stage": 4,
+  "passed": false,
+  "geometry": "3d/Failure Mode/Drum.stl and Hopper.stl",
+  "fragment": "one compound fragment of four overlapping spheres, longest extent 0.3 mm",
+  "proposedRotationDeg": 1,
+  "acceptance": "At least one fragment placement close to both STL surfaces is classified as geometric obstruction for a proposed drum rotation, and a fragment in the open hopper remains free. Initial placements have no overlap.",
+  "placementsNearBothSurfaces": 194,
+  "trappedPlacements": 0,
+  "movablePlacements": 194,
+  "unresolvedPlacements": 0,
+  "scanMs": 110484.966833,
+  "runtimeMs": 119947.080917,
+  "open": [
+    {
+      "position": [
+        0.01,
+        0.02,
+        0
+      ],
+      "drumClearance": null,
+      "hopperClearance": null,
+      "classification": "Free",
+      "candidates": 0
+    },
+    {
+      "position": [
+        0.008,
+        0.024,
+        0.005
+      ],
+      "drumClearance": null,
+      "hopperClearance": null,
+      "classification": "Free",
+      "candidates": 0
+    },
+    {
+      "position": [
+        -0.008,
+        0.024,
+        -0.005
+      ],
+      "drumClearance": null,
+      "hopperClearance": null,
+      "classification": "Free",
+      "candidates": 0
+    },
+    {
+      "position": [
+        0,
+        0.028,
+        0
+      ],
+      "drumClearance": null,
+      "hopperClearance": null,
+      "classification": "Free",
+      "candidates": 0
+    }
+  ],
+  "evaluated": [
+    {
+      "positionMm": [
+        -3.249999999999996,
+        5.75000000000001,
+        -20
+      ],
+      "drumClearanceUm": 6.645919194594559,
+      "hopperClearanceUm": 8.192034261504867,
+      "proposedClearanceUm": 5.564132161401793,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.999999999999995,
+        6.250000000000011,
+        -20
+      ],
+      "drumClearanceUm": 4.690405286213617,
+      "hopperClearanceUm": 13.671929089330277,
+      "proposedClearanceUm": 3.7690619190710777,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.249999999999995,
+        -7.499999999999998,
+        -20
+      ],
+      "drumClearanceUm": 30.646539836789437,
+      "hopperClearanceUm": 14.456217086384255,
+      "proposedClearanceUm": 29.450221379552655,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.9999999999999948,
+        -7.499999999999998,
+        -20
+      ],
+      "drumClearanceUm": 2.0028544598919598,
+      "hopperClearanceUm": 56.83247570652104,
+      "proposedClearanceUm": 3.1992170801656186,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.7499999999999948,
+        6.500000000000011,
+        -20
+      ],
+      "drumClearanceUm": 5.441696496577986,
+      "hopperClearanceUm": 7.706398945064291,
+      "proposedClearanceUm": 4.619259909267412,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.7500000000000052,
+        6.500000000000011,
+        -20
+      ],
+      "drumClearanceUm": 4.593952123946703,
+      "hopperClearanceUm": 9.77268950213994,
+      "proposedClearanceUm": 5.782930681563493,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.000000000000005,
+        -7.499999999999998,
+        -20
+      ],
+      "drumClearanceUm": 4.069818490533939,
+      "hopperClearanceUm": 56.20979410642602,
+      "proposedClearanceUm": 2.568719640788861,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.250000000000005,
+        -7.499999999999998,
+        -20
+      ],
+      "drumClearanceUm": 32.011196072547534,
+      "hopperClearanceUm": 19.321724047529383,
+      "proposedClearanceUm": 30.9717503227844,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.0000000000000053,
+        6.250000000000011,
+        -20
+      ],
+      "drumClearanceUm": 5.705525852259144,
+      "hopperClearanceUm": 9.86048986429647,
+      "proposedClearanceUm": 6.433631980504059,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.2500000000000053,
+        -7.249999999999997,
+        -20
+      ],
+      "drumClearanceUm": 33.76361739607749,
+      "hopperClearanceUm": 15.718002541102964,
+      "proposedClearanceUm": 32.93086213883039,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.250000000000006,
+        5.75000000000001,
+        -20
+      ],
+      "drumClearanceUm": 10.95610826296746,
+      "hopperClearanceUm": 7.9998206053106475,
+      "proposedClearanceUm": 9.086558836131735,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        -20
+      ],
+      "drumClearanceUm": 15.047159612385585,
+      "hopperClearanceUm": 4.1651411285888615,
+      "proposedClearanceUm": 13.401685104171463,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.2499999999999948,
+        6.750000000000011,
+        -16.499999999999996
+      ],
+      "drumClearanceUm": 189.6987262126784,
+      "hopperClearanceUm": 147.85045329074438,
+      "proposedClearanceUm": 187.13851135924136,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.204170427930421e-15,
+        6.750000000000011,
+        -16.499999999999996
+      ],
+      "drumClearanceUm": 185.34936333294866,
+      "hopperClearanceUm": 171.71483006579118,
+      "proposedClearanceUm": 183.18491408423807,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.2500000000000052,
+        6.750000000000011,
+        -16.499999999999996
+      ],
+      "drumClearanceUm": 189.0893498061585,
+      "hopperClearanceUm": 164.82447365353846,
+      "proposedClearanceUm": 188.88286075841808,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.249999999999995,
+        6.500000000000011,
+        -15.999999999999996
+      ],
+      "drumClearanceUm": 45.27456072795654,
+      "hopperClearanceUm": 149.89650548957414,
+      "proposedClearanceUm": 42.87001896052308,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.250000000000005,
+        6.500000000000011,
+        -15.999999999999996
+      ],
+      "drumClearanceUm": 41.15319790801882,
+      "hopperClearanceUm": 164.4773884918552,
+      "proposedClearanceUm": 43.174774204757966,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.500000000000005,
+        6.500000000000011,
+        -15.999999999999996
+      ],
+      "drumClearanceUm": 89.46725862730764,
+      "hopperClearanceUm": 9.590136163339414,
+      "proposedClearanceUm": 87.6961937597313,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.749999999999995,
+        6.500000000000011,
+        -15.499999999999996
+      ],
+      "drumClearanceUm": 148.64067889556063,
+      "hopperClearanceUm": 198.86291989385185,
+      "proposedClearanceUm": 148.37598751634349,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.249999999999995,
+        6.250000000000011,
+        -14.999999999999996
+      ],
+      "drumClearanceUm": 47.46743950742068,
+      "hopperClearanceUm": 104.23180800967812,
+      "proposedClearanceUm": 47.8609525722544,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.2500000000000053,
+        6.250000000000011,
+        -14.999999999999996
+      ],
+      "drumClearanceUm": 37.49387734692616,
+      "hopperClearanceUm": 120.92024582917367,
+      "proposedClearanceUm": 35.86117433479127,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.9999999999999956,
+        6.000000000000011,
+        -13.999999999999995
+      ],
+      "drumClearanceUm": 89.86282392175589,
+      "hopperClearanceUm": 15.573008623195848,
+      "proposedClearanceUm": 91.64157556502842,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.000000000000006,
+        6.000000000000011,
+        -13.999999999999995
+      ],
+      "drumClearanceUm": 72.43752813461009,
+      "hopperClearanceUm": 36.21331206979042,
+      "proposedClearanceUm": 69.62722121995694,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.249999999999996,
+        6.000000000000011,
+        -13.499999999999995
+      ],
+      "drumClearanceUm": 199.08756513706342,
+      "hopperClearanceUm": 120.61161321866935,
+      "proposedClearanceUm": 196.39729131752523,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.250000000000006,
+        6.000000000000011,
+        -13.499999999999995
+      ],
+      "drumClearanceUm": 177.53208018747299,
+      "hopperClearanceUm": 142.52066293773797,
+      "proposedClearanceUm": 177.24806564524215,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.499999999999996,
+        5.75000000000001,
+        -12.999999999999995
+      ],
+      "drumClearanceUm": 90.02467170971781,
+      "hopperClearanceUm": 26.530598449028144,
+      "proposedClearanceUm": 90.51971259122809,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        5.75000000000001,
+        -12.999999999999995
+      ],
+      "drumClearanceUm": 71.29471398950633,
+      "hopperClearanceUm": 47.807594526660864,
+      "proposedClearanceUm": 69.67200976325597,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.7500000000000067,
+        5.75000000000001,
+        -12.499999999999993
+      ],
+      "drumClearanceUm": 192.6172120277353,
+      "hopperClearanceUm": 148.27105106720992,
+      "proposedClearanceUm": 193.020885292022,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.9999999999999964,
+        5.50000000000001,
+        -11.499999999999993
+      ],
+      "drumClearanceUm": 133.85813729035493,
+      "hopperClearanceUm": 197.62145188223408,
+      "proposedClearanceUm": 131.70359830972012,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.2499999999999964,
+        5.25000000000001,
+        -10.999999999999993
+      ],
+      "drumClearanceUm": 68.30894315290392,
+      "hopperClearanceUm": 74.21400060670413,
+      "proposedClearanceUm": 66.84051004716824,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.250000000000007,
+        5.25000000000001,
+        -10.999999999999993
+      ],
+      "drumClearanceUm": 48.37739153455535,
+      "hopperClearanceUm": 95.47378978585331,
+      "proposedClearanceUm": 46.20612233979893,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        5.25000000000001,
+        -10.499999999999991
+      ],
+      "drumClearanceUm": 196.98023184937057,
+      "hopperClearanceUm": 180.02830849565825,
+      "proposedClearanceUm": 196.02378558577746,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.499999999999997,
+        5.00000000000001,
+        -9.999999999999991
+      ],
+      "drumClearanceUm": 19.044690862780534,
+      "hopperClearanceUm": 139.39939718328378,
+      "proposedClearanceUm": 20.75939767033638,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        5.00000000000001,
+        -9.999999999999991
+      ],
+      "drumClearanceUm": 1.5223429311397738,
+      "hopperClearanceUm": 159.6533222903342,
+      "proposedClearanceUm": 0.3852047841757048,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.749999999999997,
+        5.00000000000001,
+        -9.499999999999991
+      ],
+      "drumClearanceUm": 180.69449421806445,
+      "hopperClearanceUm": 185.74401830782435,
+      "proposedClearanceUm": 179.0889748774578,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.999999999999997,
+        4.750000000000009,
+        -8.999999999999991
+      ],
+      "drumClearanceUm": 159.29090004944038,
+      "hopperClearanceUm": 63.283653372572104,
+      "proposedClearanceUm": 156.33077470366408,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.000000000000008,
+        4.750000000000009,
+        -8.999999999999991
+      ],
+      "drumClearanceUm": 138.61195865309733,
+      "hopperClearanceUm": 74.983930101132,
+      "proposedClearanceUm": 138.09617805820332,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.249999999999997,
+        4.500000000000009,
+        -7.999999999999989
+      ],
+      "drumClearanceUm": 154.26270932795975,
+      "hopperClearanceUm": 80.62116161694638,
+      "proposedClearanceUm": 154.49599647887274,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.250000000000008,
+        4.500000000000009,
+        -7.999999999999989
+      ],
+      "drumClearanceUm": 136.20817472792842,
+      "hopperClearanceUm": 93.6018821066931,
+      "proposedClearanceUm": 134.57012727208686,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.499999999999998,
+        4.250000000000009,
+        -6.9999999999999885
+      ],
+      "drumClearanceUm": 167.4823477858804,
+      "hopperClearanceUm": 97.95886933512405,
+      "proposedClearanceUm": 169.20889481239118,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.500000000000008,
+        4.250000000000009,
+        -6.9999999999999885
+      ],
+      "drumClearanceUm": 150.24893082627025,
+      "hopperClearanceUm": 105.17003763709452,
+      "proposedClearanceUm": 148.27688046067104,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.499999999999998,
+        4.000000000000009,
+        -6.4999999999999885
+      ],
+      "drumClearanceUm": 6.8295593480170265,
+      "hopperClearanceUm": 21.218948417989637,
+      "proposedClearanceUm": 4.362652982750347,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.749999999999998,
+        4.000000000000009,
+        -5.999999999999988
+      ],
+      "drumClearanceUm": 199.93386875548666,
+      "hopperClearanceUm": 115.29645297713294,
+      "proposedClearanceUm": 198.23978576912518,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.499999999999998,
+        4.000000000000009,
+        -5.999999999999988
+      ],
+      "drumClearanceUm": 6.8295593480170265,
+      "hopperClearanceUm": 181.3967170899341,
+      "proposedClearanceUm": 4.362652982750347,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.750000000000009,
+        4.000000000000009,
+        -5.999999999999988
+      ],
+      "drumClearanceUm": 180.58927775109814,
+      "hopperClearanceUm": 117.55184676545414,
+      "proposedClearanceUm": 178.2129482419366,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.749999999999998,
+        3.7500000000000084,
+        -5.499999999999988
+      ],
+      "drumClearanceUm": 46.17152079568429,
+      "hopperClearanceUm": 8.577500102289248,
+      "proposedClearanceUm": 44.824084697875996,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.750000000000009,
+        3.7500000000000084,
+        -5.499999999999988
+      ],
+      "drumClearanceUm": 27.658095953622933,
+      "hopperClearanceUm": 30.36708546423042,
+      "proposedClearanceUm": 25.550691560756196,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.749999999999998,
+        3.7500000000000084,
+        -4.999999999999987
+      ],
+      "drumClearanceUm": 46.17152079568429,
+      "hopperClearanceUm": 162.6427942574311,
+      "proposedClearanceUm": 44.824084697876565,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.750000000000009,
+        3.7500000000000084,
+        -4.999999999999987
+      ],
+      "drumClearanceUm": 27.658095953622663,
+      "hopperClearanceUm": 184.493859176173,
+      "proposedClearanceUm": 25.550691560756196,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.999999999999998,
+        3.5000000000000084,
+        -4.499999999999987
+      ],
+      "drumClearanceUm": 101.78348197839357,
+      "hopperClearanceUm": 20.56198336349371,
+      "proposedClearanceUm": 103.7754416470736,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.000000000000009,
+        3.5000000000000084,
+        -4.499999999999987
+      ],
+      "drumClearanceUm": 86.04465591436312,
+      "hopperClearanceUm": 29.939980848283113,
+      "proposedClearanceUm": 84.70476314079768,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.999999999999998,
+        3.5000000000000084,
+        -3.9999999999999862
+      ],
+      "drumClearanceUm": 101.78348197839357,
+      "hopperClearanceUm": 153.9150943894883,
+      "proposedClearanceUm": 103.7754416470736,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.000000000000009,
+        3.5000000000000084,
+        -3.9999999999999862
+      ],
+      "drumClearanceUm": 86.04465591436315,
+      "hopperClearanceUm": 175.24946771885246,
+      "proposedClearanceUm": 84.70476314079701,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        3.250000000000008,
+        -3.4999999999999862
+      ],
+      "drumClearanceUm": 177.87596272726014,
+      "hopperClearanceUm": 37.89949573950273,
+      "proposedClearanceUm": 177.58152615792002,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        3.250000000000008,
+        -3.4999999999999862
+      ],
+      "drumClearanceUm": 160.3193268940479,
+      "hopperClearanceUm": 39.49287166179853,
+      "proposedClearanceUm": 157.4511276973006,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        3.250000000000008,
+        -2.9999999999999862
+      ],
+      "drumClearanceUm": 177.87596272726014,
+      "hopperClearanceUm": 167.30902808971408,
+      "proposedClearanceUm": 177.58152615792002,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        3.250000000000008,
+        -2.9999999999999862
+      ],
+      "drumClearanceUm": 160.31932689404755,
+      "hopperClearanceUm": 170.58821299727802,
+      "proposedClearanceUm": 157.4511276973006,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        3.000000000000008,
+        -2.4999999999999862
+      ],
+      "drumClearanceUm": 51.24895357819999,
+      "hopperClearanceUm": 58.37740912791921,
+      "proposedClearanceUm": 48.280031566821144,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        3.000000000000008,
+        -2.4999999999999862
+      ],
+      "drumClearanceUm": 32.09456903559479,
+      "hopperClearanceUm": 79.82247374272619,
+      "proposedClearanceUm": 32.15361268916539,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.499999999999999,
+        2.7500000000000075,
+        -1.4999999999999862
+      ],
+      "drumClearanceUm": 150.46544080041193,
+      "hopperClearanceUm": 72.5747698881151,
+      "proposedClearanceUm": 150.8056064443745,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        2.7500000000000075,
+        -1.4999999999999862
+      ],
+      "drumClearanceUm": 134.5110348386463,
+      "hopperClearanceUm": 74.82032460160893,
+      "proposedClearanceUm": 132.99057231216278,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.499999999999999,
+        2.5000000000000075,
+        -0.4999999999999861
+      ],
+      "drumClearanceUm": 41.99446215362321,
+      "hopperClearanceUm": 93.88692690879977,
+      "proposedClearanceUm": 40.48614590128463,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        2.5000000000000075,
+        -0.4999999999999861
+      ],
+      "drumClearanceUm": 23.01984392014612,
+      "hopperClearanceUm": 115.31818379204624,
+      "proposedClearanceUm": 22.558046294243976,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        2.250000000000007,
+        0.5000000000000139
+      ],
+      "drumClearanceUm": 168.91992159277672,
+      "hopperClearanceUm": 107.24991554367631,
+      "proposedClearanceUm": 166.48368350133387,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        2.250000000000007,
+        0.5000000000000139
+      ],
+      "drumClearanceUm": 149.7222077871303,
+      "hopperClearanceUm": 109.49548741045653,
+      "proposedClearanceUm": 151.23516476583757,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.7499999999999948,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 142.84132045783045,
+      "hopperClearanceUm": 51.59138243499125,
+      "proposedClearanceUm": 141.74216644517767,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.4999999999999948,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 118.93872442910198,
+      "hopperClearanceUm": 100.54052032487905,
+      "proposedClearanceUm": 119.96523809297956,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.2499999999999948,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 107.72237788502098,
+      "hopperClearanceUm": 132.2022531188577,
+      "proposedClearanceUm": 105.4032067745513,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.204170427930421e-15,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 102.92400116720168,
+      "hopperClearanceUm": 146.32147226427966,
+      "proposedClearanceUm": 101.00976375261355,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.2500000000000052,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 106.66370974003658,
+      "hopperClearanceUm": 142.58829535228486,
+      "proposedClearanceUm": 106.23106091287964,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.5000000000000052,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 121.040643630072,
+      "hopperClearanceUm": 118.10250845222336,
+      "proposedClearanceUm": 119.34162166592075,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.7500000000000052,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 139.73958965158252,
+      "hopperClearanceUm": 70.59808358405887,
+      "proposedClearanceUm": 142.1661180857412,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.000000000000005,
+        -7.749999999999998,
+        1.0000000000000138
+      ],
+      "drumClearanceUm": 173.0634949135862,
+      "hopperClearanceUm": 4.129832044673815,
+      "proposedClearanceUm": 171.39581179267847,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        2.000000000000007,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 74.11351224004332,
+      "hopperClearanceUm": 124.58750123425864,
+      "proposedClearanceUm": 75.72890999396282,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.999999999999995,
+        -7.499999999999998,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 136.89247892039518,
+      "hopperClearanceUm": 34.289667288066056,
+      "proposedClearanceUm": 135.58818370060905,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.749999999999995,
+        -7.499999999999998,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 69.62326540108161,
+      "hopperClearanceUm": 168.9391125969157,
+      "proposedClearanceUm": 70.10351201940017,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.750000000000005,
+        -7.499999999999998,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 71.3993140843502,
+      "hopperClearanceUm": 188.1850138639761,
+      "proposedClearanceUm": 69.62769825136681,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.0000000000000053,
+        -7.499999999999998,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 134.29587319029562,
+      "hopperClearanceUm": 55.03760688163427,
+      "proposedClearanceUm": 135.9053499656234,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        2.000000000000007,
+        1.5000000000000138
+      ],
+      "drumClearanceUm": 59.62358922756051,
+      "hopperClearanceUm": 136.56973891616062,
+      "proposedClearanceUm": 57.66870769052614,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.499999999999995,
+        -7.249999999999997,
+        2.0000000000000138
+      ],
+      "drumClearanceUm": 56.062109108845796,
+      "hopperClearanceUm": 134.14760477114356,
+      "proposedClearanceUm": 53.82801004882287,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.5000000000000058,
+        -7.249999999999997,
+        2.0000000000000138
+      ],
+      "drumClearanceUm": 55.96341520426164,
+      "hopperClearanceUm": 153.81534580609025,
+      "proposedClearanceUm": 54.39616070189319,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.9999999999999956,
+        -6.999999999999997,
+        2.5000000000000138
+      ],
+      "drumClearanceUm": 16.67265819892045,
+      "hopperClearanceUm": 98.55824947705973,
+      "proposedClearanceUm": 16.905352353502064,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.000000000000006,
+        -6.999999999999997,
+        2.5000000000000138
+      ],
+      "drumClearanceUm": 19.9829257976956,
+      "hopperClearanceUm": 118.51389184309156,
+      "proposedClearanceUm": 18.272885364437123,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.249999999999996,
+        -6.999999999999997,
+        3.0000000000000138
+      ],
+      "drumClearanceUm": 125.46670009082732,
+      "hopperClearanceUm": 84.05887442234942,
+      "proposedClearanceUm": 123.93414056155049,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.250000000000006,
+        -6.999999999999997,
+        3.0000000000000138
+      ],
+      "drumClearanceUm": 125.9313785446072,
+      "hopperClearanceUm": 103.04693590706867,
+      "proposedClearanceUm": 126.19145980309257,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.499999999999996,
+        -6.749999999999997,
+        3.5000000000000138
+      ],
+      "drumClearanceUm": 18.717046668896263,
+      "hopperClearanceUm": 77.93815702409498,
+      "proposedClearanceUm": 18.03863612994419,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        -6.749999999999997,
+        3.5000000000000138
+      ],
+      "drumClearanceUm": 21.214430809410096,
+      "hopperClearanceUm": 96.00256398988977,
+      "proposedClearanceUm": 18.615403921106765,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -2.4999999999999933,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 58.16116578602869,
+      "hopperClearanceUm": 10.559132281301341,
+      "proposedClearanceUm": 14.049739167404097,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.499999999999999,
+        -2.749999999999994,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 81.9372769676097,
+      "hopperClearanceUm": 174.15977237881185,
+      "proposedClearanceUm": 32.84242714738763,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.249999999999997,
+        -4.999999999999996,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 115.17531639516169,
+      "hopperClearanceUm": 160.6549018786085,
+      "proposedClearanceUm": 68.91429277716698,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.999999999999997,
+        -5.4999999999999964,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 19.475950996583958,
+      "hopperClearanceUm": 9.38300440971981,
+      "proposedClearanceUm": -17.708904117620033,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.499999999999996,
+        -6.749999999999997,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 18.717046668896575,
+      "hopperClearanceUm": 176.8906331784292,
+      "proposedClearanceUm": 18.03863612994419,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        -6.749999999999997,
+        4.000000000000014
+      ],
+      "drumClearanceUm": 21.214430809410096,
+      "hopperClearanceUm": 193.22743838273973,
+      "proposedClearanceUm": 18.615403921106846,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -2.2499999999999933,
+        4.500000000000014
+      ],
+      "drumClearanceUm": 191.80025426212512,
+      "hopperClearanceUm": 76.0252334034361,
+      "proposedClearanceUm": 117.91674871440559,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.9999999999999931,
+        4.500000000000014
+      ],
+      "drumClearanceUm": 6.527965863056433,
+      "hopperClearanceUm": 133.78727505792529,
+      "proposedClearanceUm": -65.68520341113691,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        -4.749999999999997,
+        -5.7499999999999964,
+        4.500000000000014
+      ],
+      "drumClearanceUm": 96.82323585549413,
+      "hopperClearanceUm": 6.037640896831804,
+      "proposedClearanceUm": 39.422115970814616,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.749999999999997,
+        -5.4999999999999964,
+        4.500000000000014
+      ],
+      "drumClearanceUm": 78.41705408885065,
+      "hopperClearanceUm": 184.47910421761668,
+      "proposedClearanceUm": 0.2894101048889149,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        5.000000000000015
+      ],
+      "drumClearanceUm": 12.328608336276151,
+      "hopperClearanceUm": 180.81831269673876,
+      "proposedClearanceUm": -78.37140270994539,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        -4.499999999999997,
+        -5.7499999999999964,
+        5.000000000000015
+      ],
+      "drumClearanceUm": 54.4635250273535,
+      "hopperClearanceUm": 171.0887222213079,
+      "proposedClearanceUm": -32.48927480211053,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        5.500000000000015
+      ],
+      "drumClearanceUm": 115.00518167396618,
+      "hopperClearanceUm": 180.81831269673876,
+      "proposedClearanceUm": 18.163527314469647,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.499999999999997,
+        -5.7499999999999964,
+        5.500000000000015
+      ],
+      "drumClearanceUm": 162.02122788498767,
+      "hopperClearanceUm": 171.0887222213079,
+      "proposedClearanceUm": 62.44339786538164,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        6.000000000000016
+      ],
+      "drumClearanceUm": 127.49349473854379,
+      "hopperClearanceUm": 180.81831269673913,
+      "proposedClearanceUm": 27.77461839661222,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.499999999999997,
+        -5.7499999999999964,
+        6.000000000000016
+      ],
+      "drumClearanceUm": 171.1715822099213,
+      "hopperClearanceUm": 171.0887222213079,
+      "proposedClearanceUm": 71.81951727358981,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        6.500000000000016
+      ],
+      "drumClearanceUm": 65.90052799088686,
+      "hopperClearanceUm": 180.81831269673853,
+      "proposedClearanceUm": -30.944017334350765,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        -4.499999999999997,
+        -5.7499999999999964,
+        6.500000000000016
+      ],
+      "drumClearanceUm": 106.6705053454705,
+      "hopperClearanceUm": 171.0887222213079,
+      "proposedClearanceUm": 13.383999049496671,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.000000000000009,
+        -4.249999999999995,
+        6.500000000000016
+      ],
+      "drumClearanceUm": 0.3101403901555169,
+      "hopperClearanceUm": 8.555464122678957,
+      "proposedClearanceUm": -1.1295514178537291,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -1.9999999999999931,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 97.23616685092045,
+      "hopperClearanceUm": 133.78727505792574,
+      "proposedClearanceUm": 14.283631715995607,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.749999999999997,
+        -5.7499999999999964,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 172.08318907800754,
+      "hopperClearanceUm": 6.037640896831831,
+      "proposedClearanceUm": 102.47947987875486,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.749999999999997,
+        -5.4999999999999964,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 179.35737178857437,
+      "hopperClearanceUm": 184.4791042176167,
+      "proposedClearanceUm": 93.08284752101089,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.000000000000008,
+        -5.4999999999999964,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 9.945105251013539,
+      "hopperClearanceUm": 29.030519358865646,
+      "proposedClearanceUm": -25.931494013088187,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        5.250000000000008,
+        -5.249999999999996,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 136.04916835719334,
+      "hopperClearanceUm": 18.995275422805186,
+      "proposedClearanceUm": 94.38280168070371,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.250000000000008,
+        -4.999999999999996,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 100.34646439913207,
+      "hopperClearanceUm": 179.65221432458122,
+      "proposedClearanceUm": 55.37148711794027,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        -2.999999999999994,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 196.3174086340162,
+      "hopperClearanceUm": 107.56088470070685,
+      "proposedClearanceUm": 158.86533186260087,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        -2.749999999999994,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 75.72896041378215,
+      "hopperClearanceUm": 191.53940765777577,
+      "proposedClearanceUm": 26.695902538555043,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -2.4999999999999933,
+        7.000000000000017
+      ],
+      "drumClearanceUm": 51.12727657406873,
+      "hopperClearanceUm": 27.46271238688119,
+      "proposedClearanceUm": 6.548607973768191,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -2.4999999999999933,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 170.08166826838098,
+      "hopperClearanceUm": 10.559132281300963,
+      "proposedClearanceUm": 115.14938964733848,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        -2.2499999999999933,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 13.900528360018212,
+      "hopperClearanceUm": 76.02523340343666,
+      "proposedClearanceUm": -41.071552996513745,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        -4.999999999999997,
+        -5.4999999999999964,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 111.78347664501885,
+      "hopperClearanceUm": 9.383004409720447,
+      "proposedClearanceUm": 60.5842559566004,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.999999999999997,
+        -5.249999999999996,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 89.05793451881841,
+      "hopperClearanceUm": 184.0566782468571,
+      "proposedClearanceUm": 27.9787519353154,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.750000000000008,
+        -5.7499999999999964,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 84.72870558799488,
+      "hopperClearanceUm": 22.994747478460127,
+      "proposedClearanceUm": 28.697527182472086,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -2.2499999999999933,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 188.7443140475045,
+      "hopperClearanceUm": 91.79062070206275,
+      "proposedClearanceUm": 115.78640198615534,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.9999999999999931,
+        7.500000000000017
+      ],
+      "drumClearanceUm": 5.5888960610619,
+      "hopperClearanceUm": 148.07967445024127,
+      "proposedClearanceUm": -68.36258895988396,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        -3.7499999999999947,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 104.04668044009213,
+      "hopperClearanceUm": 16.649332136119046,
+      "proposedClearanceUm": 101.27961497912762,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        -3.4999999999999942,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 25.33627870624591,
+      "hopperClearanceUm": 126.99151515945033,
+      "proposedClearanceUm": 16.25540631239386,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.999999999999998,
+        -3.9999999999999947,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 39.558900518870715,
+      "hopperClearanceUm": 118.88027967595725,
+      "proposedClearanceUm": 39.98033494293776,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.749999999999998,
+        -4.499999999999996,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 67.41701662453187,
+      "hopperClearanceUm": 66.28544738654224,
+      "proposedClearanceUm": 57.687205301073426,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 75.51459467057315,
+      "hopperClearanceUm": 4.1651411285888615,
+      "proposedClearanceUm": 18.865617485851626,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.7499999999999964,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 39.66277423402278,
+      "hopperClearanceUm": 191.21299211151714,
+      "proposedClearanceUm": -45.992494280566895,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        8.000000000000018
+      ],
+      "drumClearanceUm": 12.12543298791322,
+      "hopperClearanceUm": 197.21112967606462,
+      "proposedClearanceUm": -78.5758468458758,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        8.500000000000018
+      ],
+      "drumClearanceUm": 149.98165285847125,
+      "hopperClearanceUm": 4.165141128589011,
+      "proposedClearanceUm": 75.94375520971822,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.7499999999999964,
+        8.500000000000018
+      ],
+      "drumClearanceUm": 146.481705199929,
+      "hopperClearanceUm": 191.21299211151702,
+      "proposedClearanceUm": 48.08647912905552,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        8.500000000000018
+      ],
+      "drumClearanceUm": 115.0427832069597,
+      "hopperClearanceUm": 197.21112967606413,
+      "proposedClearanceUm": 18.665594842187616,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        9.000000000000018
+      ],
+      "drumClearanceUm": 157.14936024654432,
+      "hopperClearanceUm": 4.1651411285888615,
+      "proposedClearanceUm": 81.83107133556585,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.7499999999999964,
+        9.000000000000018
+      ],
+      "drumClearanceUm": 156.51697964685988,
+      "hopperClearanceUm": 191.21299211151697,
+      "proposedClearanceUm": 57.87787611955198,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        9.000000000000018
+      ],
+      "drumClearanceUm": 127.49349473854801,
+      "hopperClearanceUm": 197.21112967606436,
+      "proposedClearanceUm": 28.10056677502076,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        9.500000000000018
+      ],
+      "drumClearanceUm": 112.89659201123753,
+      "hopperClearanceUm": 4.1651411285888615,
+      "proposedClearanceUm": 47.43981685333552,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.7499999999999964,
+        9.500000000000018
+      ],
+      "drumClearanceUm": 94.03761693415555,
+      "hopperClearanceUm": 191.21299211151697,
+      "proposedClearanceUm": 1.5168254952419231,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        9.500000000000018
+      ],
+      "drumClearanceUm": 70.04875009209462,
+      "hopperClearanceUm": 197.2111296760643,
+      "proposedClearanceUm": -27.41222205685644,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        10.00000000000002
+      ],
+      "drumClearanceUm": 12.685406948635656,
+      "hopperClearanceUm": 4.165141128588482,
+      "proposedClearanceUm": -24.212255486774847,
+      "forward": "Displaceable debris",
+      "backward": "Free",
+      "forwardEscape": "escapable",
+      "backwardEscape": null,
+      "forwardReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+    },
+    {
+      "positionMm": [
+        4.750000000000008,
+        -5.7499999999999964,
+        10.00000000000002
+      ],
+      "drumClearanceUm": 164.02992367608647,
+      "hopperClearanceUm": 22.994747478460358,
+      "proposedClearanceUm": 95.17714120280084,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -1.9999999999999931,
+        10.00000000000002
+      ],
+      "drumClearanceUm": 101.70451642032535,
+      "hopperClearanceUm": 148.07967445024153,
+      "proposedClearanceUm": 17.785096606066375,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.000000000000008,
+        -5.4999999999999964,
+        10.50000000000002
+      ],
+      "drumClearanceUm": 105.02802941558188,
+      "hopperClearanceUm": 29.030519358866282,
+      "proposedClearanceUm": 54.662210131151305,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -2.4999999999999933,
+        10.50000000000002
+      ],
+      "drumClearanceUm": 173.64484258318674,
+      "hopperClearanceUm": 27.46271238688119,
+      "proposedClearanceUm": 117.49256879164949,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        -2.2499999999999933,
+        10.50000000000002
+      ],
+      "drumClearanceUm": 16.849664688153137,
+      "hopperClearanceUm": 91.7906207020623,
+      "proposedClearanceUm": -40.39623243119409,
+      "forward": "Free",
+      "backward": "Displaceable debris",
+      "forwardEscape": null,
+      "backwardEscape": "escapable",
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.750000000000009,
+        -4.499999999999996,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 66.25799046707887,
+      "hopperClearanceUm": 81.90111338557375,
+      "proposedClearanceUm": 55.723575947064084,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.000000000000009,
+        -4.249999999999995,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 125.37640864015357,
+      "hopperClearanceUm": 8.555464122678957,
+      "proposedClearanceUm": 124.12855949869703,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.000000000000009,
+        -3.9999999999999947,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 39.119287654692926,
+      "hopperClearanceUm": 134.9187559156845,
+      "proposedClearanceUm": 39.2373594332165,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        -3.7499999999999947,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 102.50970714515884,
+      "hopperClearanceUm": 33.861773588513636,
+      "proposedClearanceUm": 99.93602213807841,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        -3.4999999999999942,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 24.723874686512076,
+      "hopperClearanceUm": 143.54909980595065,
+      "proposedClearanceUm": 15.960641903321827,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        -3.2499999999999942,
+        11.00000000000002
+      ],
+      "drumClearanceUm": 75.32706527816352,
+      "hopperClearanceUm": 15.177991913847181,
+      "proposedClearanceUm": 56.889316494363044,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.499999999999996,
+        -6.749999999999997,
+        14.000000000000023
+      ],
+      "drumClearanceUm": 18.717046668896575,
+      "hopperClearanceUm": 123.7217672294645,
+      "proposedClearanceUm": 18.03863612994419,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        -6.749999999999997,
+        14.000000000000023
+      ],
+      "drumClearanceUm": 21.214430809410096,
+      "hopperClearanceUm": 137.84192911559444,
+      "proposedClearanceUm": 18.615403921106697,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.249999999999996,
+        -6.999999999999997,
+        14.500000000000023
+      ],
+      "drumClearanceUm": 125.46670009082732,
+      "hopperClearanceUm": 153.63944296632147,
+      "proposedClearanceUm": 123.93414056155049,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.250000000000006,
+        -6.999999999999997,
+        14.500000000000023
+      ],
+      "drumClearanceUm": 125.93137854460701,
+      "hopperClearanceUm": 166.36955126869353,
+      "proposedClearanceUm": 126.19145980309257,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        -6.749999999999997,
+        14.500000000000023
+      ],
+      "drumClearanceUm": 21.214430809410096,
+      "hopperClearanceUm": 12.87793766508939,
+      "proposedClearanceUm": 18.615403921106697,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.749999999999999,
+        2.250000000000007,
+        15.000000000000023
+      ],
+      "drumClearanceUm": 168.9199215927772,
+      "hopperClearanceUm": 61.33392141966572,
+      "proposedClearanceUm": 166.48368350133407,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.9999999999999956,
+        -6.999999999999997,
+        15.000000000000023
+      ],
+      "drumClearanceUm": 16.67265819892045,
+      "hopperClearanceUm": 183.7857242712382,
+      "proposedClearanceUm": 16.90535235350205,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.000000000000006,
+        -6.999999999999997,
+        15.000000000000023
+      ],
+      "drumClearanceUm": 19.9829257976956,
+      "hopperClearanceUm": 196.7121765478752,
+      "proposedClearanceUm": 18.272885364437407,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.750000000000009,
+        2.250000000000007,
+        15.000000000000023
+      ],
+      "drumClearanceUm": 149.72220778712997,
+      "hopperClearanceUm": 61.33392145651507,
+      "proposedClearanceUm": 151.2351647658374,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.499999999999999,
+        2.7500000000000075,
+        15.500000000000023
+      ],
+      "drumClearanceUm": 150.46544080041187,
+      "hopperClearanceUm": 61.33366542357063,
+      "proposedClearanceUm": 150.8056064443745,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.7499999999999956,
+        -7.249999999999997,
+        15.500000000000023
+      ],
+      "drumClearanceUm": 147.74480929392598,
+      "hopperClearanceUm": 55.09815726662771,
+      "proposedClearanceUm": 145.43178150568113,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.7500000000000058,
+        -7.249999999999997,
+        15.500000000000023
+      ],
+      "drumClearanceUm": 147.29887149026396,
+      "hopperClearanceUm": 67.43818328629577,
+      "proposedClearanceUm": 145.79767748619523,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.500000000000009,
+        2.7500000000000075,
+        15.500000000000023
+      ],
+      "drumClearanceUm": 134.5110348386463,
+      "hopperClearanceUm": 61.33366101481141,
+      "proposedClearanceUm": 132.9905723121625,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -6.249999999999998,
+        3.250000000000008,
+        16.000000000000025
+      ],
+      "drumClearanceUm": 177.87596272726014,
+      "hopperClearanceUm": 61.33409529157104,
+      "proposedClearanceUm": 177.58152615792025,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.999999999999995,
+        -7.499999999999998,
+        16.000000000000025
+      ],
+      "drumClearanceUm": 136.89247892039512,
+      "hopperClearanceUm": 153.66371906951775,
+      "proposedClearanceUm": 135.58818370060902,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.0000000000000053,
+        -7.499999999999998,
+        16.000000000000025
+      ],
+      "drumClearanceUm": 134.29587319029596,
+      "hopperClearanceUm": 169.26994041777652,
+      "proposedClearanceUm": 135.9053499656234,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        6.250000000000009,
+        3.250000000000008,
+        16.000000000000025
+      ],
+      "drumClearanceUm": 160.31932689404778,
+      "hopperClearanceUm": 61.33407996241185,
+      "proposedClearanceUm": 157.4511276973006,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.749999999999998,
+        3.7500000000000084,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 46.17152079568467,
+      "hopperClearanceUm": 98.72860291890875,
+      "proposedClearanceUm": 44.824084697876565,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -1.499999999999995,
+        -7.499999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 13.992949995779604,
+      "hopperClearanceUm": 97.14179035438494,
+      "proposedClearanceUm": 11.687537183715856,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.9999999999999948,
+        -7.749999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 170.67314782113536,
+      "hopperClearanceUm": 114.64423403482489,
+      "proposedClearanceUm": 172.20920831948408,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.7499999999999948,
+        -7.749999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 142.8413204578306,
+      "hopperClearanceUm": 176.64829409615092,
+      "proposedClearanceUm": 141.7421664451776,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.7500000000000052,
+        -7.749999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 139.73958965158252,
+      "hopperClearanceUm": 175.83118314177196,
+      "proposedClearanceUm": 142.1661180857416,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.000000000000005,
+        -7.749999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 173.06349491358637,
+      "hopperClearanceUm": 113.37897689050732,
+      "proposedClearanceUm": 171.39581179267896,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.500000000000005,
+        -7.499999999999998,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 13.145149816488097,
+      "hopperClearanceUm": 100.82920498782669,
+      "proposedClearanceUm": 12.341621736352963,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.750000000000009,
+        3.7500000000000084,
+        16.500000000000025
+      ],
+      "drumClearanceUm": 27.6580959536225,
+      "hopperClearanceUm": 100.90156913427128,
+      "proposedClearanceUm": 25.550691560756196,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -5.499999999999998,
+        4.250000000000009,
+        17.000000000000025
+      ],
+      "drumClearanceUm": 167.4823477858807,
+      "hopperClearanceUm": 61.33400043988762,
+      "proposedClearanceUm": 169.20889481239118,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.500000000000008,
+        4.250000000000009,
+        17.000000000000025
+      ],
+      "drumClearanceUm": 150.24893082627025,
+      "hopperClearanceUm": 61.3340541799752,
+      "proposedClearanceUm": 148.27688046067104,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.999999999999997,
+        4.750000000000009,
+        17.500000000000025
+      ],
+      "drumClearanceUm": 159.29090004944038,
+      "hopperClearanceUm": 63.423768283377676,
+      "proposedClearanceUm": 156.33077470366408,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.000000000000008,
+        4.750000000000009,
+        17.500000000000025
+      ],
+      "drumClearanceUm": 138.61195865309753,
+      "hopperClearanceUm": 61.96396926568131,
+      "proposedClearanceUm": 138.09617805820332,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -4.2499999999999964,
+        5.25000000000001,
+        18.000000000000025
+      ],
+      "drumClearanceUm": 68.3089431529036,
+      "hopperClearanceUm": 117.64731039703895,
+      "proposedClearanceUm": 66.84051004716824,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.250000000000007,
+        5.25000000000001,
+        18.000000000000025
+      ],
+      "drumClearanceUm": 48.37739153455513,
+      "hopperClearanceUm": 125.85267748835177,
+      "proposedClearanceUm": 46.20612233979893,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        4.500000000000007,
+        5.25000000000001,
+        18.000000000000025
+      ],
+      "drumClearanceUm": 196.98023184937057,
+      "hopperClearanceUm": 61.33428302669512,
+      "proposedClearanceUm": 196.02378558577746,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -3.499999999999996,
+        5.75000000000001,
+        18.500000000000025
+      ],
+      "drumClearanceUm": 90.02467170971784,
+      "hopperClearanceUm": 120.88644248333921,
+      "proposedClearanceUm": 89.43492268064158,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.5000000000000067,
+        5.75000000000001,
+        18.500000000000025
+      ],
+      "drumClearanceUm": 71.2947139895071,
+      "hopperClearanceUm": 126.67071413984942,
+      "proposedClearanceUm": 69.67200976325675,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        3.7500000000000067,
+        5.75000000000001,
+        18.500000000000025
+      ],
+      "drumClearanceUm": 192.6172120277349,
+      "hopperClearanceUm": 61.33403489341996,
+      "proposedClearanceUm": 193.02088529202223,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.499999999999995,
+        6.250000000000011,
+        19.00000000000003
+      ],
+      "drumClearanceUm": 130.67212749776985,
+      "hopperClearanceUm": 109.67002202833928,
+      "proposedClearanceUm": 129.3706893574214,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -2.249999999999995,
+        6.250000000000011,
+        19.00000000000003
+      ],
+      "drumClearanceUm": 46.562602591516836,
+      "hopperClearanceUm": 184.2065757804535,
+      "proposedClearanceUm": 47.37302570216926,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.2500000000000053,
+        6.250000000000011,
+        19.00000000000003
+      ],
+      "drumClearanceUm": 36.49176569582379,
+      "hopperClearanceUm": 186.72190770905607,
+      "proposedClearanceUm": 34.90110663495939,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        2.5000000000000058,
+        6.250000000000011,
+        19.00000000000003
+      ],
+      "drumClearanceUm": 114.87627033064715,
+      "hopperClearanceUm": 105.37733501295415,
+      "proposedClearanceUm": 116.25130605285045,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.9999999999999948,
+        6.500000000000011,
+        19.50000000000003
+      ],
+      "drumClearanceUm": 3.487606399931085,
+      "hopperClearanceUm": 39.421781165386484,
+      "proposedClearanceUm": 3.8230893772650094,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        -0.2499999999999948,
+        6.750000000000011,
+        19.50000000000003
+      ],
+      "drumClearanceUm": 188.6426598229698,
+      "hopperClearanceUm": 71.77966748291682,
+      "proposedClearanceUm": 187.02280320274338,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        5.204170427930421e-15,
+        6.750000000000011,
+        19.50000000000003
+      ],
+      "drumClearanceUm": 184.18041627555286,
+      "hopperClearanceUm": 74.51336267900332,
+      "proposedClearanceUm": 182.96944418746855,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        0.2500000000000052,
+        6.750000000000011,
+        19.50000000000003
+      ],
+      "drumClearanceUm": 188.0549821166923,
+      "hopperClearanceUm": 71.64087423034351,
+      "proposedClearanceUm": 187.95931053728205,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    },
+    {
+      "positionMm": [
+        1.000000000000005,
+        6.500000000000011,
+        19.50000000000003
+      ],
+      "drumClearanceUm": 5.676722768405542,
+      "hopperClearanceUm": 33.883736631314946,
+      "proposedClearanceUm": 4.181857254262035,
+      "forward": "Free",
+      "backward": "Free",
+      "forwardEscape": null,
+      "backwardEscape": null,
+      "forwardReason": "Continue normal Rapier simulation."
+    }
+  ]
+}

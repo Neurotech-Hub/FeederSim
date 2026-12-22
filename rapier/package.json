@@ -1,0 +1,35 @@
+{
+  "name": "fed4-rapier-pellet-simulator",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Local-first Rapier 3D simulator for the FED4 rotary pellet dispenser",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && npm run check:clearance",
+    "check:clearance": "tsx src/cli/clearance.ts",
+    "test:regression": "npm run check:clearance && tsx src/cli/regression.ts",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "simulate": "tsx src/cli/run.ts",
+    "benchmark": "tsx src/cli/run.ts --no-replay",
+    "validate": "tsx src/cli/validate.ts",
+    "compare:designs": "tsx src/cli/design-comparison.ts",
+    "compare:designs": "tsx src/cli/design-comparison.ts"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "fflate": "0.8.4",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/three": "0.182.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

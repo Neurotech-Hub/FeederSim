@@ -1,0 +1,42 @@
+{
+  "reachedTwoDegrees": true,
+  "stop": "",
+  "actualAngleDeg": 2.6056211616437257,
+  "commandedAngleDeg": 2,
+  "obstruction": false,
+  "unresolvedIds": [],
+  "unresolvedSteps": 0,
+  "escapeAnalyses": 0,
+  "firstUnresolved": null,
+  "endAudit": {
+    "label": "end of 2 deg rotation",
+    "timeS": 0.5322499999999942,
+    "drumAngleDeg": 2.6056211616437257,
+    "maximumPenetrationUm": 9.998788878871599,
+    "maximumParticleId": 310,
+    "particlesAbove10Um": [],
+    "classifications": {
+      "Free": 497,
+      "Displaceable debris": 1
+    },
+    "escapes": {},
+    "unresolvedIds": [],
+    "debris310": {
+      "id": 310,
+      "kind": "debris",
+      "positionMm": [
+        -1.0745715117082,
+        -7.5466507114470005,
+        -18.344692885875702
+      ],
+      "penetrationUm": 9.998788878871599,
+      "drumPenetrationUm": 9.05011905280554,
+      "hopperPenetrationUm": 9.998788878871599,
+      "classification": "Displaceable debris",
+      "escape": null,
+      "contact": "ordinary surface contact"
+    }
+  },
+  "classification": "Mechanically feasible escape",
+  "wallTimeS": 18.062633833
+}

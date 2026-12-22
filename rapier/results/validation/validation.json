@@ -1,0 +1,204 @@
+{
+  "generated": "2026-12-21T11:34:51.989Z",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Gravity: free fall toward -X",
+      "passed": true,
+      "details": {
+        "timeS": 0.10000000474974513,
+        "velocity": -0.9809973239898682,
+        "expectedVelocity": -0.9810000465949997,
+        "position": 0.05088881403207779,
+        "continuousPosition": 0.050949995340499925,
+        "positionDifferenceMm": -0.06118130842213548,
+        "note": "Velocity matches g t. Position differs from the continuous solution by the integration scheme's timestep error."
+      }
+    },
+    {
+      "name": "Friction: block stays on a 20° incline and slides on a 40° incline when friction is 0.5",
+      "passed": true,
+      "details": [
+        {
+          "angleDeg": 20,
+          "friction": 0.5,
+          "criticalAngleDeg": 26.56505117707799,
+          "displacementMm": 0.17066274416094354,
+          "slidesExpected": false,
+          "slid": false
+        },
+        {
+          "angleDeg": 40,
+          "friction": 0.5,
+          "criticalAngleDeg": 26.56505117707799,
+          "displacementMm": 2038.6127018615734,
+          "slidesExpected": true,
+          "slid": true
+        }
+      ]
+    },
+    {
+      "name": "Collision fidelity: default rotor collider reproduces the CAD pocket floor at z = 0",
+      "passed": true,
+      "details": {
+        "cadPocketFloorMm": 2.8000000000000065,
+        "modes": {
+          "trimesh": {
+            "transitionsFromAxisMm": [
+              2.8,
+              -1000
+            ],
+            "occupancy": "##",
+            "parts": 13050,
+            "note": "Rotor collision uses the original triangle mesh. Rapier's built-in convex decomposition moved the pocket floor, so the exact surface mesh is used as the collision mesh. The rotor remains a dynamic body.",
+            "colliderRayHitAlongPositiveXmm": -1000
+          },
+          "prism-compound": {
+            "transitionsFromAxisMm": [
+              2.4,
+              2.81
+            ],
+            "occupancy": "..",
+            "parts": 13050,
+            "note": "Rotor collision is a compound of convex triangular prisms whose outer faces are the original CAD triangles."
+          },
+          "vhacd": {
+            "transitionsFromAxisMm": [
+              3.17
+            ],
+            "occupancy": "##",
+            "parts": 68,
+            "note": "Rotor collision uses Rapier VHACD convex decomposition. Inspect the section view: this decomposition can change the pocket floor."
+          }
+        }
+      }
+    },
+    {
+      "name": "Closed walls: no particle leaves through a closed wall during settling",
+      "passed": true,
+      "details": {
+        "outletCounts": {
+          "reward_outlet": {
+            "pellets": 0,
+            "debris": 2
+          },
+          "lower_slot": {
+            "pellets": 0,
+            "debris": 2
+          },
+          "upper_slot": {
+            "pellets": 0,
+            "debris": 2
+          },
+          "outside_outlet_openings": {
+            "pellets": 0,
+            "debris": 0
+          }
+        },
+        "massBalance": {
+          "initialMassMg": 303.34269577941603,
+          "countedMassMg": 0.30449240551697543,
+          "retainedMassMg": 303.038203373899,
+          "outsideWithoutCountedCrossingMg": 0,
+          "particlesOutsideWithoutCountedCrossing": [],
+          "balanceErrorMg": 0,
+          "uniqueCountedParticles": 6,
+          "crossingRecords": 6
+        },
+        "maxPenetrationMm": 0.21448498591780663
+      }
+    },
+    {
+      "name": "Clearance: a 3.5 mm pellet does not pass through a 2 mm gap",
+      "passed": true,
+      "details": {
+        "gapMm": 2,
+        "lowestCenterMm": 3.0908649787306786
+      }
+    },
+    {
+      "name": "Torque limit: a blocked rotor stalls instead of being forced through the obstacle",
+      "passed": true,
+      "details": {
+        "torqueLimitNm": 0.0005,
+        "commandedAngleDeg": 180,
+        "actualAngleDeg": 5.9273311826517086,
+        "maximumAngleReachedDeg": 6.008971130037265,
+        "stallEvents": [
+          {
+            "startS": 0.23350000000000018,
+            "endS": 2.500000000000002,
+            "commandedAngleDeg": 43.47000000000003,
+            "actualAngleDeg": 5.930140699549542,
+            "cycle": 1
+          }
+        ],
+        "peakMotorTorqueNm": 0.0005
+      }
+    },
+    {
+      "name": "Counting and mass balance: each exiting particle is counted once and mass balances",
+      "passed": true,
+      "details": {
+        "crossings": 8,
+        "unique": 8,
+        "massBalance": {
+          "initialMassMg": 303.34269577941603,
+          "countedMassMg": 0.6976641807058429,
+          "retainedMassMg": 302.6450315987102,
+          "outsideWithoutCountedCrossingMg": 0,
+          "particlesOutsideWithoutCountedCrossing": [],
+          "balanceErrorMg": 0,
+          "uniqueCountedParticles": 8,
+          "crossingRecords": 8
+        },
+        "outletCounts": {
+          "reward_outlet": {
+            "pellets": 0,
+            "debris": 3
+          },
+          "lower_slot": {
+            "pellets": 0,
+            "debris": 2
+          },
+          "upper_slot": {
+            "pellets": 0,
+            "debris": 3
+          },
+          "outside_outlet_openings": {
+            "pellets": 0,
+            "debris": 0
+          }
+        },
+        "cycles": [
+          {
+            "cycle": 1,
+            "rewardPellets": 0,
+            "rewardPelletIds": [],
+            "debrisOutletPellets": 0,
+            "rewardDebris": 1,
+            "debrisOutletDebris": 1,
+            "classification": "missed reward",
+            "stalled": false,
+            "peakMotorTorqueNm": 0.00045444308869148695,
+            "peakContactResistanceTorqueNm": 0.000006088909863673536,
+            "achievedAngleDeg": 360.00037389227896
+          },
+          {
+            "cycle": 2,
+            "rewardPellets": 0,
+            "rewardPelletIds": [],
+            "debrisOutletPellets": 0,
+            "rewardDebris": 0,
+            "debrisOutletDebris": 0,
+            "classification": "missed reward",
+            "stalled": false,
+            "peakMotorTorqueNm": 0.00044704228942462693,
+            "peakContactResistanceTorqueNm": 0.000006441739065050944,
+            "achievedAngleDeg": 360.00037389227896
+          }
+        ]
+      }
+    }
+  ]
+}

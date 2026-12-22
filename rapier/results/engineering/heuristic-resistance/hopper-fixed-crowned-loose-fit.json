@@ -1,0 +1,502 @@
+{
+  "pair": "Crowned - Loose Fit",
+  "configuration": "fixed hopper, existing contact frequency",
+  "hybridJamming": false,
+  "heuristicDebrisResistance": true,
+  "pellets": 15,
+  "debris": 100,
+  "seed": 1,
+  "pelletCollider": "spheres-38",
+  "timestepS": 0.0005,
+  "hopperBodyTypeAtStart": "fixed",
+  "hopperBodyTypeAtEnd": "fixed",
+  "maximumHopperDisplacementM": 0,
+  "contactNaturalFrequencyParamHz": 120,
+  "storedSoftness": {
+    "staticContactNaturalFrequencyHz": null
+  },
+  "phase": "finished",
+  "incomplete": false,
+  "wallSIncludingAudit": 41.883801333,
+  "auditS": 19.716547571000042,
+  "simulationWallSExcludingAudit": 22.16725376199996,
+  "runtime": "22.2 s",
+  "auditSampleIntervalS": 0.01,
+  "auditSamples": 300,
+  "penetrationDefinition": "Largest overlap of any collision sphere of a debris fragment with the drum or hopper surface. Distributions include observations with positive overlap.",
+  "allDebrisPenetration": {
+    "observations": 13726,
+    "minimumUm": 0.0006018254901184574,
+    "percentile25Um": 50.834923465737766,
+    "medianUm": 72.87428398527965,
+    "percentile75Um": 147.54140422762396,
+    "percentile95Um": 430.1319878611158,
+    "maximumUm": 6113.427565482058,
+    "sphereCentreInsideSolid": 2047,
+    "penetratingDrum": 486,
+    "penetratingHopper": 13240,
+    "bins": {
+      "0–10 µm": 453,
+      "10–20 µm": 366,
+      "20–50 µm": 2495,
+      "50–100 µm": 5299,
+      "100–250 µm": 3541,
+      "250–500 µm": 1138,
+      "500–1000 µm": 400,
+      ">1000 µm": 34
+    }
+  },
+  "allDebrisPenetrationAtFinish": {
+    "observations": 38,
+    "minimumUm": 18.102269581770248,
+    "percentile25Um": 61.79766061259761,
+    "medianUm": 87.4414973371359,
+    "percentile75Um": 191.8585010034825,
+    "percentile95Um": 423.8658361816553,
+    "maximumUm": 686.2580089420085,
+    "sphereCentreInsideSolid": 7,
+    "penetratingDrum": 1,
+    "penetratingHopper": 37,
+    "bins": {
+      "0–10 µm": 0,
+      "10–20 µm": 1,
+      "20–50 µm": 4,
+      "50–100 µm": 15,
+      "100–250 µm": 15,
+      "250–500 µm": 2,
+      "500–1000 µm": 1,
+      ">1000 µm": 0
+    }
+  },
+  "invalidCandidatePenetration": {
+    "observations": 13262,
+    "minimumUm": 0,
+    "percentile25Um": 51.831323761952255,
+    "medianUm": 75.79533644583583,
+    "percentile75Um": 159.76755538419985,
+    "percentile95Um": 430.991745207173,
+    "maximumUm": 6113.427565482058,
+    "sphereCentreInsideSolid": 2038,
+    "penetratingDrum": 393,
+    "penetratingHopper": 12859,
+    "bins": {
+      "0–10 µm": 15,
+      "10–20 µm": 351,
+      "20–50 µm": 2494,
+      "50–100 µm": 5298,
+      "100–250 µm": 3541,
+      "250–500 µm": 1138,
+      "500–1000 µm": 396,
+      ">1000 µm": 29
+    }
+  },
+  "invalidCandidatePenetrationAtFinish": {
+    "observations": 38,
+    "minimumUm": 18.102269581770248,
+    "percentile25Um": 61.79766061259761,
+    "medianUm": 87.4414973371359,
+    "percentile75Um": 191.8585010034825,
+    "percentile95Um": 423.8658361816553,
+    "maximumUm": 686.2580089420085,
+    "sphereCentreInsideSolid": 7,
+    "penetratingDrum": 1,
+    "penetratingHopper": 37,
+    "bins": {
+      "0–10 µm": 0,
+      "10–20 µm": 1,
+      "20–50 µm": 4,
+      "50–100 µm": 15,
+      "100–250 µm": 15,
+      "250–500 µm": 2,
+      "500–1000 µm": 1,
+      ">1000 µm": 0
+    }
+  },
+  "confinement": {
+    "samples": 300,
+    "peakEligibleFragments": 16,
+    "meanEligibleFragments": 0.5133333333333333,
+    "meanEligibleFragmentsDuringRotation": 0.168,
+    "eligibleFragmentsAtFinish": 0,
+    "peakInvalidCandidates": 60,
+    "meanInvalidCandidates": 44.20666666666666,
+    "meanInvalidCandidatesDuringRotation": 45.296,
+    "invalidCandidatesAtFinish": 38,
+    "confinedFragmentExposureFragmentS": 0.43700000000000033
+  },
+  "maximumPenetrationMm": 0.39497215766459703,
+  "debrisOutcomes": {
+    "debrisOutlet": 25,
+    "rewardOutlet": 14,
+    "uncertainClearance": 23,
+    "interface": 17,
+    "hopper": 6,
+    "invalid": 15
+  },
+  "debrisCleared": 39,
+  "countComparison": {
+    "finalInvalidCandidates": 38,
+    "numericallyInvalidDebrisOutcomes": 15,
+    "finalInvalidCandidatesByDebrisOutcome": {
+      "invalid": 15,
+      "interface": 17,
+      "hopper": 6
+    },
+    "numericallyInvalidDebrisOutcomesByReason": {
+      "sphere centre inside hopper": 15
+    },
+    "inBoth": 15,
+    "finalInvalidCandidatesOnly": [
+      20,
+      23,
+      25,
+      28,
+      30,
+      40,
+      43,
+      47,
+      62,
+      67,
+      69,
+      74,
+      78,
+      81,
+      88,
+      94,
+      96,
+      99,
+      100,
+      101,
+      103,
+      106,
+      107
+    ],
+    "numericallyInvalidOnly": [],
+    "finalInvalidCandidatesWithSphereCentreInsideAtFinish": 7,
+    "fragmentsThatExitedBottomAndWereEverInvalidCandidates": 1,
+    "latchedSphereCentreInsideSolid": [
+      {
+        "id": 48,
+        "timeS": 0.10050000000000008,
+        "surface": "hopper",
+        "depthMm": 0.23172556550770473,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 49,
+        "timeS": 0.10050000000000008,
+        "surface": "drum",
+        "depthMm": 0.10323560854885727,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 57,
+        "timeS": 0.10050000000000008,
+        "surface": "hopper",
+        "depthMm": 0.1369593956042081,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 59,
+        "timeS": 0.10050000000000008,
+        "surface": "hopper",
+        "depthMm": 0.06751275213900954,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 33,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.20908471196889877,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 35,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.25364107568748295,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 45,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.27942436281591654,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 60,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.0144882998236747,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 79,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.0458268013407529,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 84,
+        "timeS": 0.1505000000000001,
+        "surface": "hopper",
+        "depthMm": 0.23018268984742463,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 16,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.40332620847038925,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 27,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.07054193946798197,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 46,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.33928288030438125,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 73,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.0586142237011032,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 92,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.38103325641714036,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 111,
+        "timeS": 0.20050000000000015,
+        "surface": "hopper",
+        "depthMm": 0.0292925342722146,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 26,
+        "timeS": 0.25050000000000017,
+        "surface": "hopper",
+        "depthMm": 0.057170178076074434,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 42,
+        "timeS": 0.8504999999999617,
+        "surface": "drum",
+        "depthMm": 0.04512860248372398,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 80,
+        "timeS": 1.0504999999999398,
+        "surface": "hopper",
+        "depthMm": 0.0005651340538468369,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 109,
+        "timeS": 1.0504999999999398,
+        "surface": "hopper",
+        "depthMm": 0.004175574432109302,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 113,
+        "timeS": 1.0504999999999398,
+        "surface": "hopper",
+        "depthMm": 0.005801143416186794,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 114,
+        "timeS": 1.0504999999999398,
+        "surface": "hopper",
+        "depthMm": 0.05527142396937742,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 37,
+        "timeS": 1.1004999999999343,
+        "surface": "hopper",
+        "depthMm": 0.0807951692057583,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 97,
+        "timeS": 1.1004999999999343,
+        "surface": "hopper",
+        "depthMm": 0.05728239901970193,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 98,
+        "timeS": 1.1004999999999343,
+        "surface": "hopper",
+        "depthMm": 0.028671469922675732,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 15,
+        "timeS": 1.1504999999999288,
+        "surface": "hopper",
+        "depthMm": 0.03760022855913893,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 102,
+        "timeS": 1.2004999999999233,
+        "surface": "hopper",
+        "depthMm": 0.04868218913871284,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 64,
+        "timeS": 1.2504999999999178,
+        "surface": "hopper",
+        "depthMm": 0.002609476001565823,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 89,
+        "timeS": 1.2504999999999178,
+        "surface": "hopper",
+        "depthMm": 0.00224447460114878,
+        "outcome": "uncertainClearance",
+        "finalInvalidCandidate": false
+      },
+      {
+        "id": 104,
+        "timeS": 1.2504999999999178,
+        "surface": "hopper",
+        "depthMm": 0.12879082530497615,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 108,
+        "timeS": 1.2504999999999178,
+        "surface": "hopper",
+        "depthMm": 0.034579561226851546,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 31,
+        "timeS": 1.3504999999999068,
+        "surface": "hopper",
+        "depthMm": 0.008887129004287295,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 65,
+        "timeS": 1.4504999999998958,
+        "surface": "hopper",
+        "depthMm": 0.12254025458153765,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 34,
+        "timeS": 1.5004999999998903,
+        "surface": "hopper",
+        "depthMm": 0.16719308627372928,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 39,
+        "timeS": 1.5004999999998903,
+        "surface": "hopper",
+        "depthMm": 0.008918174579128052,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 91,
+        "timeS": 1.6004999999998792,
+        "surface": "hopper",
+        "depthMm": 0.06545602460009431,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 36,
+        "timeS": 1.6504999999998737,
+        "surface": "hopper",
+        "depthMm": 0.047884621346496674,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      },
+      {
+        "id": 86,
+        "timeS": 1.6504999999998737,
+        "surface": "hopper",
+        "depthMm": 0.0165793600023812,
+        "outcome": "invalid",
+        "finalInvalidCandidate": true
+      }
+    ]
+  },
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 5000,
+    "durationS": 2.500000000000002,
+    "meanResistanceNm": 0.00010589343915999899,
+    "percentile95ResistanceNm": 0.0007241585825582454,
+    "resistingWorkJ": 0.000286537331202167,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0.2930000000000002,
+    "confinedFragmentExposureFragmentS": 0.43700000000000033,
+    "confinedFragmentExposureDefinition": "Integral of the number of eligible confined fragments over rotation time, in fragment-seconds.",
+    "initialDebrisCount": 100,
+    "normalizedConfinedFragmentExposure": 0.0017479999999999998,
+    "normalizedConfinedFragmentExposureDefinition": "Confined-fragment exposure divided by the initial debris count and the rotation duration. It is the average fraction of the initial debris that was eligible as confined during rotation.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  },
+  "finalAngleDeg": 179.99783776133683
+}

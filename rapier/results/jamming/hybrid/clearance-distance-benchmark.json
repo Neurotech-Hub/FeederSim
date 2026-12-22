@@ -1,0 +1,97 @@
+{
+  "rows": [
+    {
+      "distanceMm": 1,
+      "surface": "drum",
+      "repeats": 200,
+      "meanQueryMs": 0.0049272899999999705,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 0.700000000000001
+    },
+    {
+      "distanceMm": 1,
+      "surface": "hopper",
+      "repeats": 200,
+      "meanQueryMs": 0.0003672950000000697,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 0.700000000000001
+    },
+    {
+      "distanceMm": 10,
+      "surface": "drum",
+      "repeats": 200,
+      "meanQueryMs": 0.0015725000000000478,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 9.700000000000003
+    },
+    {
+      "distanceMm": 10,
+      "surface": "hopper",
+      "repeats": 200,
+      "meanQueryMs": 0.00023499999999998522,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 9.700000000000003
+    },
+    {
+      "distanceMm": 100,
+      "surface": "drum",
+      "repeats": 200,
+      "meanQueryMs": 0.0012468750000000739,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 99.70000000000002
+    },
+    {
+      "distanceMm": 100,
+      "surface": "hopper",
+      "repeats": 200,
+      "meanQueryMs": 0.00020416499999996064,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 99.70000000000002
+    },
+    {
+      "distanceMm": 200,
+      "surface": "drum",
+      "repeats": 200,
+      "meanQueryMs": 0.0008887500000000159,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 199.70000000000002
+    },
+    {
+      "distanceMm": 200,
+      "surface": "hopper",
+      "repeats": 200,
+      "meanQueryMs": 0.00009603999999995949,
+      "triangleQueries": 0,
+      "boxRejects": 200,
+      "clearanceMm": 199.70000000000002
+    }
+  ],
+  "meanByDistance": [
+    {
+      "distanceMm": 1,
+      "meanQueryMs": 0.00264729250000002
+    },
+    {
+      "distanceMm": 10,
+      "meanQueryMs": 0.0009037500000000165
+    },
+    {
+      "distanceMm": 100,
+      "meanQueryMs": 0.0007255200000000172
+    },
+    {
+      "distanceMm": 200,
+      "meanQueryMs": 0.0004923949999999877
+    }
+  ],
+  "triangleQueries": 0,
+  "costIncreasedWithDistance": false,
+  "passed": true
+}

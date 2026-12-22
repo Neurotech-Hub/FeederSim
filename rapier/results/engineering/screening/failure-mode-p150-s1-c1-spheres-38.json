@@ -1,0 +1,1198 @@
+{
+  "generated": "2026-12-22T13:07:29.960Z",
+  "row": {
+    "design": "Failure Mode",
+    "pellets": 150,
+    "debris": 100,
+    "seed": 1,
+    "cycles": 1,
+    "pelletCollider": "spheres-38",
+    "timestepS": 0.000125,
+    "wallTimeS": 1257.931256333,
+    "singlePelletSuccess": "1/1",
+    "dispensingEfficiency": 1,
+    "misses": 0,
+    "doubleDispenses": 0,
+    "pocketOccupancy": [
+      2
+    ],
+    "motorTravelDegPerSuccessfulReward": 179.98547915630704,
+    "debrisRecovery": "0/100",
+    "debrisRecoveryMassMg": 0,
+    "rewardContamination": 3,
+    "rewardContaminationMassMg": 0.02959444230119466,
+    "interfaceRetention": 10,
+    "interfaceRetentionMassMg": 1.1268785100408096,
+    "retainedInHopper": 71,
+    "invalidDebris": 16,
+    "invalidDebrisMassMg": 1.445040164699394,
+    "debrisBySize": [
+      {
+        "rangeMm": [
+          0,
+          0.6
+        ],
+        "total": 30,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 3,
+            "massMg": 0.02959444230119466
+          },
+          "interface": {
+            "count": 3,
+            "massMg": 0.050837646956500476
+          },
+          "hopper": {
+            "count": 16,
+            "massMg": 0.30493003223900594
+          },
+          "invalid": {
+            "count": 8,
+            "massMg": 0.1288006003140462
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          0.6,
+          1
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 5,
+            "massMg": 0.32283648470662807
+          },
+          "hopper": {
+            "count": 24,
+            "massMg": 3.477656797931709
+          },
+          "invalid": {
+            "count": 6,
+            "massMg": 0.49436212148380576
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          1,
+          1.5
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 2,
+            "massMg": 0.7532043783776812
+          },
+          "hopper": {
+            "count": 31,
+            "massMg": 11.434540062889955
+          },
+          "invalid": {
+            "count": 2,
+            "massMg": 0.8218774429015417
+          }
+        }
+      }
+    ]
+  },
+  "singulation": {
+    "attemptedCycles": 1,
+    "successfulDispenses": 1,
+    "misses": 0,
+    "doubleDispenses": 0,
+    "dispensingEfficiency": 1,
+    "actualTravelDeg": 179.98547915630704,
+    "motorTravelDegPerSuccessfulReward": 179.98547915630704,
+    "cycles": [
+      {
+        "cycle": 1,
+        "outcome": "successful dispense",
+        "rewardPellets": 1,
+        "pocketOccupancy": 2,
+        "pocketOccupancyMaximum": 2,
+        "pocketSampleTimeS": 2.150124999999755,
+        "actualTravelDeg": 179.9784523007199
+      }
+    ]
+  },
+  "debrisOutcomes": {
+    "interfaceBandMm": 1,
+    "total": {
+      "count": 100,
+      "massMg": 17.81864001010207
+    },
+    "outcomes": {
+      "debrisOutlet": {
+        "count": 0,
+        "massMg": 0
+      },
+      "rewardOutlet": {
+        "count": 3,
+        "massMg": 0.02959444230119466
+      },
+      "interface": {
+        "count": 10,
+        "massMg": 1.1268785100408096
+      },
+      "hopper": {
+        "count": 71,
+        "massMg": 15.217126893060671
+      },
+      "invalid": {
+        "count": 16,
+        "massMg": 1.445040164699394
+      }
+    },
+    "bySize": [
+      {
+        "rangeMm": [
+          0,
+          0.6
+        ],
+        "total": 30,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 3,
+            "massMg": 0.02959444230119466
+          },
+          "interface": {
+            "count": 3,
+            "massMg": 0.050837646956500476
+          },
+          "hopper": {
+            "count": 16,
+            "massMg": 0.30493003223900594
+          },
+          "invalid": {
+            "count": 8,
+            "massMg": 0.1288006003140462
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          0.6,
+          1
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 5,
+            "massMg": 0.32283648470662807
+          },
+          "hopper": {
+            "count": 24,
+            "massMg": 3.477656797931709
+          },
+          "invalid": {
+            "count": 6,
+            "massMg": 0.49436212148380576
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          1,
+          1.5
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 2,
+            "massMg": 0.7532043783776812
+          },
+          "hopper": {
+            "count": 31,
+            "massMg": 11.434540062889955
+          },
+          "invalid": {
+            "count": 2,
+            "massMg": 0.8218774429015417
+          }
+        }
+      }
+    ],
+    "recoveryFraction": 0,
+    "fragments": [
+      {
+        "id": 150,
+        "sizeMm": 0.40006032548844817,
+        "massMg": 0.009980178990108687,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.15812766063880793,
+        "hopperClearanceMm": -0.05311525193875074
+      },
+      {
+        "id": 151,
+        "sizeMm": 1.471474113734439,
+        "massMg": 0.6452183376393388,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.10610904055003542
+      },
+      {
+        "id": 152,
+        "sizeMm": 1.0857956138439477,
+        "massMg": 0.2375494001791546,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04770471173739469
+      },
+      {
+        "id": 153,
+        "sizeMm": 1.168431505211629,
+        "massMg": 0.3254181342217234,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07995361117732352
+      },
+      {
+        "id": 154,
+        "sizeMm": 1.3026438703527674,
+        "massMg": 0.37293514641668146,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.20355678529081342,
+        "hopperClearanceMm": -0.05104565228949027
+      },
+      {
+        "id": 155,
+        "sizeMm": 1.1141772843664512,
+        "massMg": 0.2553765797297042,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.34291473967109165,
+        "hopperClearanceMm": -0.04232154283859667
+      },
+      {
+        "id": 156,
+        "sizeMm": 0.46867916265036913,
+        "massMg": 0.020671813037174462,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.056249409855191626
+      },
+      {
+        "id": 157,
+        "sizeMm": 0.25474302819930017,
+        "massMg": 0.0031473191981255806,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 0.500 s, depth 0.004 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 158,
+        "sizeMm": 0.923726534890011,
+        "massMg": 0.14865107312196202,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.0626310807605224
+      },
+      {
+        "id": 159,
+        "sizeMm": 0.3985324436798692,
+        "massMg": 0.012793678693000396,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.057805880370753404
+      },
+      {
+        "id": 160,
+        "sizeMm": 0.3854893002891913,
+        "massMg": 0.010850260199841283,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04472475219463227
+      },
+      {
+        "id": 161,
+        "sizeMm": 1.0993102052947508,
+        "massMg": 0.25872942648133673,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07583261070866017
+      },
+      {
+        "id": 162,
+        "sizeMm": 0.6162260674173012,
+        "massMg": 0.04865282978593233,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.052074560161180616
+      },
+      {
+        "id": 163,
+        "sizeMm": 1.1834893028484659,
+        "massMg": 0.36178896886335243,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": -0.04558525057840563,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 164,
+        "sizeMm": 0.9286212752573193,
+        "massMg": 0.1704908008633069,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07773745966565412
+      },
+      {
+        "id": 165,
+        "sizeMm": 0.8261214106110857,
+        "massMg": 0.10152271748921637,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04365345622894652
+      },
+      {
+        "id": 166,
+        "sizeMm": 1.0211897319881247,
+        "massMg": 0.23215007744275906,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07724816590893487
+      },
+      {
+        "id": 167,
+        "sizeMm": 0.3968370164744556,
+        "massMg": 0.010979955472472947,
+        "outcome": "rewardOutlet",
+        "reason": "left through reward_outlet",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 168,
+        "sizeMm": 0.8491708875866608,
+        "massMg": 0.13186127728374333,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.6000338575364792,
+        "hopperClearanceMm": -0.05025240391716846
+      },
+      {
+        "id": 169,
+        "sizeMm": 1.0770031644264237,
+        "massMg": 0.262032190142226,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.03779614054658402
+      },
+      {
+        "id": 170,
+        "sizeMm": 1.3233865392394364,
+        "massMg": 0.4371208637759669,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.13346065682222807
+      },
+      {
+        "id": 171,
+        "sizeMm": 0.9965488279936836,
+        "massMg": 0.17594896090402246,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 0.100 s, depth 0.279 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 172,
+        "sizeMm": 1.2738993548089639,
+        "massMg": 0.3634350074450943,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": -0.011508635132507052,
+        "hopperClearanceMm": -0.06185238503363886
+      },
+      {
+        "id": 173,
+        "sizeMm": 1.059763002488762,
+        "massMg": 0.2251497046374216,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.027549491694976593
+      },
+      {
+        "id": 174,
+        "sizeMm": 0.7847307441290468,
+        "massMg": 0.09491920826703644,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 2.150 s, depth 0.004 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 175,
+        "sizeMm": 0.34813440693542363,
+        "massMg": 0.008424660431955345,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.015977355639160914,
+        "hopperClearanceMm": -0.04852584582487911
+      },
+      {
+        "id": 176,
+        "sizeMm": 0.4352898140437901,
+        "massMg": 0.01405561926516406,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04807488795631411
+      },
+      {
+        "id": 177,
+        "sizeMm": 0.6361471088603139,
+        "massMg": 0.05466814152116302,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 1.150 s, depth 0.040 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 178,
+        "sizeMm": 0.9495154832256958,
+        "massMg": 0.1685540626839618,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 179,
+        "sizeMm": 0.7359553991118446,
+        "massMg": 0.07020656390741704,
+        "outcome": "invalid",
+        "reason": "sphere centre inside drum at 0.100 s, depth 0.011 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 180,
+        "sizeMm": 0.6386492671212182,
+        "massMg": 0.04744420609794039,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 1.750 s, depth 0.004 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 181,
+        "sizeMm": 0.4223273787181825,
+        "massMg": 0.0132900103898692,
+        "outcome": "invalid",
+        "reason": "sphere centre inside drum at 0.200 s, depth 0.114 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 182,
+        "sizeMm": 0.8911512101069092,
+        "massMg": 0.1348075912815825,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.4966707159720928,
+        "hopperClearanceMm": -0.05762914832873212
+      },
+      {
+        "id": 183,
+        "sizeMm": 0.4900025010108948,
+        "massMg": 0.024080107931567663,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.08220034511162769
+      },
+      {
+        "id": 184,
+        "sizeMm": 1.1581626032246277,
+        "massMg": 0.2806374665285645,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.060786367645047065
+      },
+      {
+        "id": 185,
+        "sizeMm": 0.21505430773831904,
+        "massMg": 0.00219119393786513,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04429601595233308
+      },
+      {
+        "id": 186,
+        "sizeMm": 0.993298716074787,
+        "massMg": 0.18292334224580264,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.1704601665788442,
+        "hopperClearanceMm": -0.05795858322142178
+      },
+      {
+        "id": 187,
+        "sizeMm": 0.5752539269393311,
+        "massMg": 0.03421488937325556,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07933469090139116
+      },
+      {
+        "id": 188,
+        "sizeMm": 1.1954876747447998,
+        "massMg": 0.3439837426836269,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.029222842958601655,
+        "hopperClearanceMm": -0.06359462902716509
+      },
+      {
+        "id": 189,
+        "sizeMm": 0.5362264644587413,
+        "massMg": 0.027870078622104437,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.014502615576258388,
+        "hopperClearanceMm": -0.02318131934313708
+      },
+      {
+        "id": 190,
+        "sizeMm": 0.38294924984220413,
+        "massMg": 0.010521621925564108,
+        "outcome": "invalid",
+        "reason": "sphere centre inside drum at 0.150 s, depth 0.015 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 191,
+        "sizeMm": 1.1315466712228954,
+        "massMg": 0.2893650998292994,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07208682811959792
+      },
+      {
+        "id": 192,
+        "sizeMm": 0.8205271668499337,
+        "massMg": 0.11251727143508121,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.06409937365102122
+      },
+      {
+        "id": 193,
+        "sizeMm": 1.2999352066544816,
+        "massMg": 0.4588031265225398,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": -0.027580830791985204,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 194,
+        "sizeMm": 0.921678952104412,
+        "massMg": 0.1500204891149855,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.16717821545028058,
+        "hopperClearanceMm": -0.041811881521049185
+      },
+      {
+        "id": 195,
+        "sizeMm": 1.4242914125090465,
+        "massMg": 0.6040221396289879,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.06911920289224843
+      },
+      {
+        "id": 196,
+        "sizeMm": 1.0434416436590255,
+        "massMg": 0.2669385622910396,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.10827436283803284
+      },
+      {
+        "id": 197,
+        "sizeMm": 0.3298114662989974,
+        "massMg": 0.006377403314973003,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04142934205092984
+      },
+      {
+        "id": 198,
+        "sizeMm": 1.0038203729782254,
+        "massMg": 0.16709872111908314,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04616129545519015
+      },
+      {
+        "id": 199,
+        "sizeMm": 0.8141471108421683,
+        "massMg": 0.11566266741769526,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.0567729270630595
+      },
+      {
+        "id": 200,
+        "sizeMm": 1.4329464110778645,
+        "massMg": 0.5922448599507573,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 0.850 s, depth 0.039 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 201,
+        "sizeMm": 0.48650984840933237,
+        "massMg": 0.020016363305962806,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.05027768900057062
+      },
+      {
+        "id": 202,
+        "sizeMm": 0.580980395176448,
+        "massMg": 0.03518411981297833,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.03161863771023138
+      },
+      {
+        "id": 203,
+        "sizeMm": 0.6052696814527736,
+        "massMg": 0.041715713951454285,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.01604465637395012,
+        "hopperClearanceMm": -0.04321454513604923
+      },
+      {
+        "id": 204,
+        "sizeMm": 1.4275570491794496,
+        "massMg": 0.5561314295078257,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.9561805866731693,
+        "hopperClearanceMm": -0.05429916224200136
+      },
+      {
+        "id": 205,
+        "sizeMm": 0.24985870637465268,
+        "massMg": 0.0033715325028478983,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 0.600 s, depth 0.002 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 206,
+        "sizeMm": 0.41920535576064144,
+        "massMg": 0.013677240427641683,
+        "outcome": "rewardOutlet",
+        "reason": "left through reward_outlet",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 207,
+        "sizeMm": 1.279971172264777,
+        "massMg": 0.40922063569405426,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.1111224231959049,
+        "hopperClearanceMm": 0.5113033467104262
+      },
+      {
+        "id": 208,
+        "sizeMm": 0.5378286738414317,
+        "massMg": 0.028290397731923527,
+        "outcome": "invalid",
+        "reason": "sphere centre inside drum at 0.200 s, depth 0.153 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 209,
+        "sizeMm": 0.6785490855807439,
+        "massMg": 0.061854611744895836,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.016573651292588552,
+        "hopperClearanceMm": -0.06274214669052883
+      },
+      {
+        "id": 210,
+        "sizeMm": 0.7874862333061174,
+        "massMg": 0.09129122761859032,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.04157802718789762,
+        "hopperClearanceMm": -0.025774114636571966
+      },
+      {
+        "id": 211,
+        "sizeMm": 0.46082511667627846,
+        "massMg": 0.020539273482639495,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 2.150 s, depth 0.004 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 212,
+        "sizeMm": 0.5945917645702139,
+        "massMg": 0.04215620664725459,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": -0.01465076047168579,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 213,
+        "sizeMm": 0.49761959498282526,
+        "massMg": 0.026059637324683544,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04829263814282052
+      },
+      {
+        "id": 214,
+        "sizeMm": 0.6134867074433714,
+        "massMg": 0.051175040786226506,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 0.700 s, depth 0.008 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 215,
+        "sizeMm": 0.5239060412161052,
+        "massMg": 0.021884428498136686,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.09094214641218121
+      },
+      {
+        "id": 216,
+        "sizeMm": 0.997446765867062,
+        "massMg": 0.18992903275319595,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.11457160728553807
+      },
+      {
+        "id": 217,
+        "sizeMm": 0.8830841205082833,
+        "massMg": 0.11890382722680023,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.18259053602212047,
+        "hopperClearanceMm": -0.08587523465857601
+      },
+      {
+        "id": 218,
+        "sizeMm": 1.4103621369693429,
+        "massMg": 0.5132129303341036,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.12297900098220195
+      },
+      {
+        "id": 219,
+        "sizeMm": 0.4236351526575163,
+        "massMg": 0.016639590266123723,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.04779575931996541
+      },
+      {
+        "id": 220,
+        "sizeMm": 1.2740978691959755,
+        "massMg": 0.38290737717816004,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.08006312718957648
+      },
+      {
+        "id": 221,
+        "sizeMm": 1.0931150004034862,
+        "massMg": 0.22963258295078448,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 1.950 s, depth 0.001 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 222,
+        "sizeMm": 0.9177018909947947,
+        "massMg": 0.16220954882891,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.1237226294836692
+      },
+      {
+        "id": 223,
+        "sizeMm": 0.9880031007807701,
+        "massMg": 0.16198662179470893,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07462913659373621
+      },
+      {
+        "id": 224,
+        "sizeMm": 1.2119249024428427,
+        "massMg": 0.38607831240916557,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.15787701961147177
+      },
+      {
+        "id": 225,
+        "sizeMm": 0.6053051927592605,
+        "massMg": 0.04075542788791745,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.05919481074171513
+      },
+      {
+        "id": 226,
+        "sizeMm": 0.9949500113492833,
+        "massMg": 0.18872930656305756,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07480514781109703
+      },
+      {
+        "id": 227,
+        "sizeMm": 0.6381789756007492,
+        "massMg": 0.047785288467039874,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.020609965047605542,
+        "hopperClearanceMm": -0.053689466855282836
+      },
+      {
+        "id": 228,
+        "sizeMm": 0.9850094416178763,
+        "massMg": 0.16954890849868468,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.047517326434028694
+      },
+      {
+        "id": 229,
+        "sizeMm": 0.9617024637060241,
+        "massMg": 0.19446965531293023,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.05705133280531073
+      },
+      {
+        "id": 230,
+        "sizeMm": 0.9655710443621501,
+        "massMg": 0.19208408383070721,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.05279838959212547
+      },
+      {
+        "id": 231,
+        "sizeMm": 0.4201830143574625,
+        "massMg": 0.014542907902440694,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.020228194994808574,
+        "hopperClearanceMm": -0.08455308736994398
+      },
+      {
+        "id": 232,
+        "sizeMm": 1.2824906211113558,
+        "massMg": 0.3904673887505213,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.06266079377638233
+      },
+      {
+        "id": 233,
+        "sizeMm": 0.7146921756910161,
+        "massMg": 0.07495807102351025,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.060642875631761
+      },
+      {
+        "id": 234,
+        "sizeMm": 0.8917896859813481,
+        "massMg": 0.1416891227110543,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.028372902113001412
+      },
+      {
+        "id": 235,
+        "sizeMm": 1.2701666798209772,
+        "massMg": 0.49811242579864146,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": 0.23356173497933475,
+        "hopperClearanceMm": -0.06496594136341159
+      },
+      {
+        "id": 236,
+        "sizeMm": 0.5209638809086755,
+        "massMg": 0.02399661441193052,
+        "outcome": "invalid",
+        "reason": "sphere centre inside hopper at 1.750 s, depth 0.009 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 237,
+        "sizeMm": 0.9832551825325937,
+        "massMg": 0.2213076022422781,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.050722895768244604
+      },
+      {
+        "id": 238,
+        "sizeMm": 0.3104268794646487,
+        "massMg": 0.004937246401080032,
+        "outcome": "rewardOutlet",
+        "reason": "left through reward_outlet",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 239,
+        "sizeMm": 0.33210793242324144,
+        "massMg": 0.007774541640916029,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.0648673459568462
+      },
+      {
+        "id": 240,
+        "sizeMm": 1.41348678143695,
+        "massMg": 0.48425723698446016,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.09964965810244468
+      },
+      {
+        "id": 241,
+        "sizeMm": 1.098599914694205,
+        "massMg": 0.25203729377172013,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.1131154861538916
+      },
+      {
+        "id": 242,
+        "sizeMm": 0.6913832155289128,
+        "massMg": 0.08018964292464772,
+        "outcome": "interface",
+        "reason": "surface within 1 mm of both the drum and the hopper where they face each other",
+        "drumClearanceMm": -0.011159995698228762,
+        "hopperClearanceMm": -0.04759366940492959
+      },
+      {
+        "id": 243,
+        "sizeMm": 1.2330522223142908,
+        "massMg": 0.3985480559309262,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.12016210464119999
+      },
+      {
+        "id": 244,
+        "sizeMm": 0.5049861078849063,
+        "massMg": 0.02564383067114586,
+        "outcome": "invalid",
+        "reason": "sphere centre inside drum at 0.600 s, depth 0.060 mm",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": null
+      },
+      {
+        "id": 245,
+        "sizeMm": 1.0609595152549447,
+        "massMg": 0.2450937209574365,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.10073717466871392
+      },
+      {
+        "id": 246,
+        "sizeMm": 1.2585648726904766,
+        "massMg": 0.3846559691675799,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07570806179002836
+      },
+      {
+        "id": 247,
+        "sizeMm": 1.1171786155551673,
+        "massMg": 0.29753215625417306,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.0459070131043108
+      },
+      {
+        "id": 248,
+        "sizeMm": 0.914498170814477,
+        "massMg": 0.15542146653468444,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": null,
+        "hopperClearanceMm": -0.07039448541211617
+      },
+      {
+        "id": 249,
+        "sizeMm": 1.4916803361847997,
+        "massMg": 0.6017368129509679,
+        "outcome": "hopper",
+        "reason": "remains in the dispenser away from the drum–hopper interface",
+        "drumClearanceMm": -0.08002527851481443,
+        "hopperClearanceMm": null
+      }
+    ],
+    "definition": "Each fragment has one outcome. A fragment is numerically invalid if a collision-sphere centre entered the drum or hopper solid, or if it left the dispenser outside every outlet opening; invalid fragments never count as cleared. Interface retention means the fragment surface is within the interface band of both the drum and the hopper, at places where the two surfaces face each other."
+  },
+  "outletCounts": {
+    "reward_outlet": {
+      "pellets": 1,
+      "debris": 5
+    },
+    "outside_outlet_openings": {
+      "pellets": 0,
+      "debris": 3
+    }
+  },
+  "massBalance": {
+    "initialMassMg": 3017.8186400101104,
+    "countedMassMg": 20.180389565233227,
+    "retainedMassMg": 2997.638250444877,
+    "outsideWithoutCountedCrossingMg": 0,
+    "particlesOutsideWithoutCountedCrossing": [],
+    "balanceErrorMg": 0,
+    "uniqueCountedParticles": 9,
+    "crossingRecords": 9
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "rewardPellets": 1,
+      "rewardPelletIds": [
+        100
+      ],
+      "debrisOutletPellets": 0,
+      "rewardDebris": 2,
+      "debrisOutletDebris": 0,
+      "classification": "single-pellet reward",
+      "stalled": false,
+      "peakMotorTorqueNm": 0.0008308316118113394,
+      "peakContactResistanceTorqueNm": 0.00003706323598793566,
+      "achievedAngleDeg": 179.98547915630704
+    }
+  ]
+}

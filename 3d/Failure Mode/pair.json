@@ -1,0 +1,32 @@
+{
+  "name": "Failure Mode",
+  "drum": "Drum.stl",
+  "hopper": "Hopper.stl",
+  "description": "Failure Mode drum and hopper. This design has one pellet outlet and no debris outlets, and it fails in physical use.",
+  "settings": {
+    "cadUnits": "mm",
+    "rotorAxis": [0, 0, 1],
+    "rotorPivotMm": [0, -0.56, 0],
+    "gravityDirection": [0, -1, 0],
+    "closeAxialEnds": false,
+    "timestepS": 0.000125,
+    "rotorCollider": "trimesh",
+    "outlets": [
+      {
+        "name": "reward_outlet",
+        "role": "reward",
+        "planeXmm": -10,
+        "planeAxis": "y",
+        "planePositionMm": -10,
+        "exitDirection": -1,
+        "xRangeMm": [-3.5, 3.5],
+        "yRangeMm": [-3.5, 3.5],
+        "zRangeMm": [2, 14]
+      }
+    ],
+    "placementRegionMm": {
+      "normal": { "minMm": [-14, 14, -16], "maxMm": [14, 34, 16] },
+      "wide": { "minMm": [-17, 12, -28], "maxMm": [17, 36, 28] }
+    }
+  }
+}

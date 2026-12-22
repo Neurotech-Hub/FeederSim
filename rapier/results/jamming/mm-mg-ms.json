@@ -1,0 +1,3781 @@
+{
+  "generated": "2026-12-21T11:00:28.118Z",
+  "stage": 3,
+  "description": "Rigid 0.3 mm sphere pushed by a force-limited piston through a fixed channel that converges from 0.6 mm to 0.132 mm. Side walls prevent lateral escape. The piston collides only with the sphere.",
+  "geometry": {
+    "sphereDiameterMm": 0.3,
+    "entranceGapMm": 0.6,
+    "minimumGapMm": 0.132,
+    "convergingLengthMm": 4,
+    "sideWallSeparationMm": 0.5
+  },
+  "settings": {
+    "contactNaturalFrequencyHz": [
+      800000
+    ],
+    "solverIterations": 8,
+    "internalPgsIterations": 2,
+    "units": "mm, mg, ms",
+    "timestepS": 0.000125,
+    "forceUnitsPerN": 1000,
+    "motorGain": 10727221.237904223,
+    "lengthUnit": 1000,
+    "channel": "stationary kinematic, position-based",
+    "normalizedAllowedLinearError": 0.001,
+    "allowedLinearErrorUm": 10,
+    "normalizedPredictionDistance": 0.002,
+    "ccd": true,
+    "durationS": 2,
+    "sustainedJamDurationS": 0.5,
+    "pistonMassKg": 0.001,
+    "actuator": "Prismatic joint velocity motor targeting the drum surface speed, with motor force capped at the actuator force limit.",
+    "targetSpeedMmS": 10.995574287564274,
+    "drumRadiusForForceConversionMm": 0.007,
+    "controllerTorqueMicroNm": 8256.637061435917,
+    "controllerForceN": 1.1795195802051308,
+    "motorLimitForceN": 4.8999999999999995
+  },
+  "acceptance": {
+    "sustainedJamSeconds": 0.5,
+    "maximumOverlapUm": 10,
+    "criterion": "The 300 µm sphere cannot pass through the 132 µm gap, the piston remains stopped for at least 0.5 s under sustained force, and overlap stays below 10 µm."
+  },
+  "results": [
+    {
+      "name": "Negative control, no sphere, controller load, mm/mg/ms",
+      "contactNaturalFrequencyHz": 800000,
+      "channelBodyType": "stationary kinematic, position-based",
+      "channelIsKinematic": true,
+      "channelMaximumDisplacementUm": 0,
+      "solverIterations": 8,
+      "internalPgsIterations": 2,
+      "timestepS": 0.000125,
+      "includeSphere": false,
+      "sphereMassKg": null,
+      "sphereMassFactor": 1,
+      "actuatorForceN": 1.1795195802051308,
+      "outcome": "actuator moved freely",
+      "passed": true,
+      "initialOverlapUm": {
+        "floor": 0,
+        "ceiling": 0,
+        "sides": 0
+      },
+      "pistonStartMm": -1.2,
+      "pistonFinalMm": 20.777816772460938,
+      "pistonTravelMm": 21.977816772460937,
+      "pistonFinalVelocityMmS": 10.995574295520782,
+      "pistonDisplacementDuringFinalHalfSecondUm": 21977.816820144653,
+      "stoppedForFinalHalfSecond": false,
+      "sphereStartMm": null,
+      "sphereFinalMm": null,
+      "gapWhereChannelHeightEqualsSphereDiameterMm": 2.5641025641025643,
+      "localGapAtFinalSpherePositionMm": null,
+      "spherePassedBeyondNarrowEnd": false,
+      "maximumPistonSphereOverlapUm": 0,
+      "pistonSphereContactForceEvents": 0,
+      "collisionGroups": {
+        "piston": "0x40002",
+        "sphere": null
+      },
+      "maximumOverlapWhileOverFloorUm": 0,
+      "maximumOverlapWhileOverFloorTimeS": 0,
+      "farthestSphereXWhileOverFloorMm": null,
+      "sphereFellOffEndOfFloor": false,
+      "spherePassedThroughMinimumGapSection": false,
+      "maximumOverlapUm": 0,
+      "maximumOverlapTimeS": 0,
+      "maximumOverlapDuringFinalHalfSecondUm": 0,
+      "actuatorForceLimitN": 1.1795195802051308,
+      "peakPistonSphereForceN": 0,
+      "peakSphereChannelForceN": 0,
+      "meanPistonSphereForceDuringFinalHalfSecondN": 0,
+      "meanSphereChannelForceDuringFinalHalfSecondN": 0,
+      "unstable": false,
+      "runtimeMs": 376.42554099999995,
+      "samples": [
+        {
+          "timeS": 0,
+          "pistonXMm": -1.2,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.01,
+          "pistonXMm": -1.09006,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.02,
+          "pistonXMm": -0.98012,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.03,
+          "pistonXMm": -0.87018,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.04,
+          "pistonXMm": -0.76024,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.05,
+          "pistonXMm": -0.6503,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.06,
+          "pistonXMm": -0.54036,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.07,
+          "pistonXMm": -0.43041,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.08,
+          "pistonXMm": -0.32045,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.09,
+          "pistonXMm": -0.21049,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.1,
+          "pistonXMm": -0.10054,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.11,
+          "pistonXMm": 0.00942,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.12,
+          "pistonXMm": 0.11937,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.13,
+          "pistonXMm": 0.22933,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.14,
+          "pistonXMm": 0.33929,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.15,
+          "pistonXMm": 0.44925,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.16,
+          "pistonXMm": 0.5592,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.17,
+          "pistonXMm": 0.66914,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.18,
+          "pistonXMm": 0.77908,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.19,
+          "pistonXMm": 0.88902,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.2,
+          "pistonXMm": 0.99896,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.21,
+          "pistonXMm": 1.1089,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.22,
+          "pistonXMm": 1.21884,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.23,
+          "pistonXMm": 1.32878,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.24,
+          "pistonXMm": 1.43871,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.25,
+          "pistonXMm": 1.54865,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.26,
+          "pistonXMm": 1.65859,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.27,
+          "pistonXMm": 1.76853,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.28,
+          "pistonXMm": 1.87847,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.29,
+          "pistonXMm": 1.98841,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.3,
+          "pistonXMm": 2.09842,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.31,
+          "pistonXMm": 2.20844,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.32,
+          "pistonXMm": 2.31845,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.33,
+          "pistonXMm": 2.42847,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.34,
+          "pistonXMm": 2.53848,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.35,
+          "pistonXMm": 2.6485,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.36,
+          "pistonXMm": 2.75852,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.37,
+          "pistonXMm": 2.86853,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.38,
+          "pistonXMm": 2.97855,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.39,
+          "pistonXMm": 3.08856,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.4,
+          "pistonXMm": 3.19858,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.41,
+          "pistonXMm": 3.3086,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.42,
+          "pistonXMm": 3.41861,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.43,
+          "pistonXMm": 3.52863,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.44,
+          "pistonXMm": 3.63864,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.45,
+          "pistonXMm": 3.74866,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.46,
+          "pistonXMm": 3.85867,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.47,
+          "pistonXMm": 3.96869,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.48,
+          "pistonXMm": 4.0786,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.49,
+          "pistonXMm": 4.18846,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.5,
+          "pistonXMm": 4.29832,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.51,
+          "pistonXMm": 4.40819,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.52,
+          "pistonXMm": 4.51805,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.53,
+          "pistonXMm": 4.62791,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.54,
+          "pistonXMm": 4.73778,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.55,
+          "pistonXMm": 4.84764,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.56,
+          "pistonXMm": 4.9575,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.57,
+          "pistonXMm": 5.06737,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.58,
+          "pistonXMm": 5.17723,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.59,
+          "pistonXMm": 5.28709,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.6,
+          "pistonXMm": 5.39696,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.61,
+          "pistonXMm": 5.50682,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.62,
+          "pistonXMm": 5.61668,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.63,
+          "pistonXMm": 5.72655,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.64,
+          "pistonXMm": 5.83641,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.65,
+          "pistonXMm": 5.94627,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.66,
+          "pistonXMm": 6.05614,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.67,
+          "pistonXMm": 6.166,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.68,
+          "pistonXMm": 6.27586,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.69,
+          "pistonXMm": 6.38573,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.7,
+          "pistonXMm": 6.49559,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.71,
+          "pistonXMm": 6.60545,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.72,
+          "pistonXMm": 6.71532,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.73,
+          "pistonXMm": 6.82518,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.74,
+          "pistonXMm": 6.93504,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.75,
+          "pistonXMm": 7.04491,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.76,
+          "pistonXMm": 7.15477,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.77,
+          "pistonXMm": 7.26463,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.78,
+          "pistonXMm": 7.3745,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.79,
+          "pistonXMm": 7.48436,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.8,
+          "pistonXMm": 7.59422,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.81,
+          "pistonXMm": 7.70409,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.82,
+          "pistonXMm": 7.81395,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.83,
+          "pistonXMm": 7.92381,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.84,
+          "pistonXMm": 8.03368,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.85,
+          "pistonXMm": 8.14354,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.86,
+          "pistonXMm": 8.2534,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.87,
+          "pistonXMm": 8.36327,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.88,
+          "pistonXMm": 8.47313,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.89,
+          "pistonXMm": 8.58299,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.9,
+          "pistonXMm": 8.69285,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.91,
+          "pistonXMm": 8.80272,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.92,
+          "pistonXMm": 8.91258,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.93,
+          "pistonXMm": 9.02244,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.94,
+          "pistonXMm": 9.13231,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.95,
+          "pistonXMm": 9.24217,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.96,
+          "pistonXMm": 9.35203,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.97,
+          "pistonXMm": 9.4619,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.98,
+          "pistonXMm": 9.57176,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.99,
+          "pistonXMm": 9.68162,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1,
+          "pistonXMm": 9.79149,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.01,
+          "pistonXMm": 9.90135,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.02,
+          "pistonXMm": 10.01121,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.03,
+          "pistonXMm": 10.12108,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.04,
+          "pistonXMm": 10.23094,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.05,
+          "pistonXMm": 10.3408,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.06,
+          "pistonXMm": 10.45067,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.07,
+          "pistonXMm": 10.56053,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.08,
+          "pistonXMm": 10.67039,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.09,
+          "pistonXMm": 10.78026,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.1,
+          "pistonXMm": 10.89012,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.11,
+          "pistonXMm": 10.99998,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.12,
+          "pistonXMm": 11.10985,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.13,
+          "pistonXMm": 11.21971,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.14,
+          "pistonXMm": 11.32957,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.15,
+          "pistonXMm": 11.43944,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.16,
+          "pistonXMm": 11.5493,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.17,
+          "pistonXMm": 11.65916,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.18,
+          "pistonXMm": 11.76903,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.19,
+          "pistonXMm": 11.87889,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.2,
+          "pistonXMm": 11.98875,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.21,
+          "pistonXMm": 12.09862,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.22,
+          "pistonXMm": 12.20848,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.23,
+          "pistonXMm": 12.31834,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.24,
+          "pistonXMm": 12.42821,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.25,
+          "pistonXMm": 12.53807,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.26,
+          "pistonXMm": 12.64793,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.27,
+          "pistonXMm": 12.7578,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.28,
+          "pistonXMm": 12.86766,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.29,
+          "pistonXMm": 12.97752,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.3,
+          "pistonXMm": 13.08739,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.31,
+          "pistonXMm": 13.19725,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.32,
+          "pistonXMm": 13.30711,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.33,
+          "pistonXMm": 13.41698,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.34,
+          "pistonXMm": 13.52684,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.35,
+          "pistonXMm": 13.6367,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.36,
+          "pistonXMm": 13.74657,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.37,
+          "pistonXMm": 13.85643,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.38,
+          "pistonXMm": 13.96629,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.39,
+          "pistonXMm": 14.07616,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.4,
+          "pistonXMm": 14.18602,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.41,
+          "pistonXMm": 14.29588,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.42,
+          "pistonXMm": 14.40575,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.43,
+          "pistonXMm": 14.51561,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.44,
+          "pistonXMm": 14.62547,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.45,
+          "pistonXMm": 14.73534,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.46,
+          "pistonXMm": 14.8452,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.47,
+          "pistonXMm": 14.95506,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.48,
+          "pistonXMm": 15.06493,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.49,
+          "pistonXMm": 15.17479,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.5,
+          "pistonXMm": 15.28465,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.51,
+          "pistonXMm": 15.39452,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.52,
+          "pistonXMm": 15.50438,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.53,
+          "pistonXMm": 15.61424,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.54,
+          "pistonXMm": 15.7241,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.55,
+          "pistonXMm": 15.83397,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.56,
+          "pistonXMm": 15.94383,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.57,
+          "pistonXMm": 16.0537,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.58,
+          "pistonXMm": 16.16356,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.59,
+          "pistonXMm": 16.27342,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.6,
+          "pistonXMm": 16.38329,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.61,
+          "pistonXMm": 16.49315,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.62,
+          "pistonXMm": 16.60301,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.63,
+          "pistonXMm": 16.71288,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.64,
+          "pistonXMm": 16.82274,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.65,
+          "pistonXMm": 16.9326,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.66,
+          "pistonXMm": 17.04247,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.67,
+          "pistonXMm": 17.15233,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.68,
+          "pistonXMm": 17.26219,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.69,
+          "pistonXMm": 17.37206,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.7,
+          "pistonXMm": 17.48192,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.71,
+          "pistonXMm": 17.59178,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.72,
+          "pistonXMm": 17.70164,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.73,
+          "pistonXMm": 17.81151,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.74,
+          "pistonXMm": 17.92137,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.75,
+          "pistonXMm": 18.03123,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.76,
+          "pistonXMm": 18.1411,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.77,
+          "pistonXMm": 18.25096,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.78,
+          "pistonXMm": 18.36082,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.79,
+          "pistonXMm": 18.47069,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.8,
+          "pistonXMm": 18.58055,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.81,
+          "pistonXMm": 18.69041,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.82,
+          "pistonXMm": 18.80028,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.83,
+          "pistonXMm": 18.91014,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.84,
+          "pistonXMm": 19.02,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.85,
+          "pistonXMm": 19.12987,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.86,
+          "pistonXMm": 19.23973,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.87,
+          "pistonXMm": 19.34959,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.88,
+          "pistonXMm": 19.45946,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.89,
+          "pistonXMm": 19.56932,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.9,
+          "pistonXMm": 19.67918,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.91,
+          "pistonXMm": 19.78905,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.92,
+          "pistonXMm": 19.89891,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.93,
+          "pistonXMm": 20.00877,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.94,
+          "pistonXMm": 20.11864,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.95,
+          "pistonXMm": 20.2285,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.96,
+          "pistonXMm": 20.33836,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.97,
+          "pistonXMm": 20.44823,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.98,
+          "pistonXMm": 20.55809,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.99,
+          "pistonXMm": 20.66795,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 2,
+          "pistonXMm": 20.77782,
+          "sphereXMm": null,
+          "sphereYMm": null,
+          "overlapUm": 0,
+          "localGapMm": null,
+          "pistonSphereForceN": 0
+        }
+      ]
+    },
+    {
+      "name": "0.3 mm sphere, controller load, mm/mg/ms",
+      "contactNaturalFrequencyHz": 800000,
+      "channelBodyType": "stationary kinematic, position-based",
+      "channelIsKinematic": true,
+      "channelMaximumDisplacementUm": 0,
+      "solverIterations": 8,
+      "internalPgsIterations": 2,
+      "timestepS": 0.000125,
+      "includeSphere": true,
+      "sphereMassKg": 1.1755102314054966e-8,
+      "sphereMassFactor": 1,
+      "actuatorForceN": 1.1795195802051308,
+      "outcome": "failed: sphere passed through or overlap exceeded 10 µm",
+      "passed": false,
+      "initialOverlapUm": {
+        "floor": 0,
+        "ceiling": 0,
+        "sides": 0
+      },
+      "pistonStartMm": -1.2,
+      "pistonFinalMm": 2.534632682800293,
+      "pistonTravelMm": 3.734632682800293,
+      "pistonFinalVelocityMmS": 10.995469987392426,
+      "pistonDisplacementDuringFinalHalfSecondUm": 3734.632730484009,
+      "stoppedForFinalHalfSecond": false,
+      "sphereStartMm": {
+        "x": -0.5,
+        "y": 0.15,
+        "z": 0
+      },
+      "sphereFinalMm": {
+        "x": 2.783149480819702,
+        "y": 0.1453462541103363,
+        "z": 0.00004029991396237165
+      },
+      "gapWhereChannelHeightEqualsSphereDiameterMm": 2.5641025641025643,
+      "localGapAtFinalSpherePositionMm": 0.2743715107440948,
+      "spherePassedBeyondNarrowEnd": false,
+      "maximumPistonSphereOverlapUm": 12.883424758911133,
+      "pistonSphereContactForceEvents": 10908,
+      "collisionGroups": {
+        "piston": "0x40002",
+        "sphere": "0x20005"
+      },
+      "maximumOverlapWhileOverFloorUm": 71.24777413590516,
+      "maximumOverlapWhileOverFloorTimeS": 1.6135,
+      "farthestSphereXWhileOverFloorMm": 3.4634904861450195,
+      "sphereFellOffEndOfFloor": false,
+      "spherePassedThroughMinimumGapSection": false,
+      "maximumOverlapUm": 71.24777413590516,
+      "maximumOverlapTimeS": 1.6135,
+      "maximumOverlapDuringFinalHalfSecondUm": 71.08907940594698,
+      "actuatorForceLimitN": 1.1795195802051308,
+      "peakPistonSphereForceN": 1.2436683349609374,
+      "peakSphereChannelForceN": 20.94398046875,
+      "meanPistonSphereForceDuringFinalHalfSecondN": 0.3531789727669524,
+      "meanSphereChannelForceDuringFinalHalfSecondN": 5.880604059673553,
+      "unstable": false,
+      "runtimeMs": 451.47791600000005,
+      "samples": [
+        {
+          "timeS": 0,
+          "pistonXMm": -1.2,
+          "sphereXMm": -0.5,
+          "sphereYMm": 0.15,
+          "overlapUm": 0,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.01,
+          "pistonXMm": -1.09006,
+          "sphereXMm": -0.5,
+          "sphereYMm": 0.15,
+          "overlapUm": 0,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.02,
+          "pistonXMm": -0.98012,
+          "sphereXMm": -0.5,
+          "sphereYMm": 0.15,
+          "overlapUm": 0,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.03,
+          "pistonXMm": -0.87018,
+          "sphereXMm": -0.5,
+          "sphereYMm": 0.15,
+          "overlapUm": 0,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.04,
+          "pistonXMm": -0.76024,
+          "sphereXMm": -0.5,
+          "sphereYMm": 0.15,
+          "overlapUm": 0,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.05,
+          "pistonXMm": -0.6503,
+          "sphereXMm": -0.39763,
+          "sphereYMm": 0.14993,
+          "overlapUm": 0.068,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.06,
+          "pistonXMm": -0.54036,
+          "sphereXMm": -0.28291,
+          "sphereYMm": 0.14758,
+          "overlapUm": 2.42,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.07,
+          "pistonXMm": -0.43041,
+          "sphereXMm": -0.16821,
+          "sphereYMm": 0.14842,
+          "overlapUm": 1.584,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.08,
+          "pistonXMm": -0.32045,
+          "sphereXMm": -0.05352,
+          "sphereYMm": 0.1491,
+          "overlapUm": 0.9,
+          "localGapMm": 0.6,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.09,
+          "pistonXMm": -0.21049,
+          "sphereXMm": 0.06116,
+          "sphereYMm": 0.14955,
+          "overlapUm": 0.446,
+          "localGapMm": 0.59284,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.1,
+          "pistonXMm": -0.10054,
+          "sphereXMm": 0.17582,
+          "sphereYMm": 0.14988,
+          "overlapUm": 0.117,
+          "localGapMm": 0.57943,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.11,
+          "pistonXMm": 0.00942,
+          "sphereXMm": 0.29046,
+          "sphereYMm": 0.14999,
+          "overlapUm": 0.005,
+          "localGapMm": 0.56602,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.12,
+          "pistonXMm": 0.11937,
+          "sphereXMm": 0.40509,
+          "sphereYMm": 0.14808,
+          "overlapUm": 1.921,
+          "localGapMm": 0.5526,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.13,
+          "pistonXMm": 0.22933,
+          "sphereXMm": 0.51971,
+          "sphereYMm": 0.14889,
+          "overlapUm": 1.105,
+          "localGapMm": 0.53919,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.14,
+          "pistonXMm": 0.33929,
+          "sphereXMm": 0.6343,
+          "sphereYMm": 0.14943,
+          "overlapUm": 0.568,
+          "localGapMm": 0.52579,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.15,
+          "pistonXMm": 0.44925,
+          "sphereXMm": 0.7489,
+          "sphereYMm": 0.14982,
+          "overlapUm": 0.179,
+          "localGapMm": 0.51238,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.16,
+          "pistonXMm": 0.5592,
+          "sphereXMm": 0.86347,
+          "sphereYMm": 0.14999,
+          "overlapUm": 0.012,
+          "localGapMm": 0.49897,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.17,
+          "pistonXMm": 0.66914,
+          "sphereXMm": 0.97803,
+          "sphereYMm": 0.14775,
+          "overlapUm": 2.25,
+          "localGapMm": 0.48557,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.18,
+          "pistonXMm": 0.77908,
+          "sphereXMm": 1.09255,
+          "sphereYMm": 0.14864,
+          "overlapUm": 1.364,
+          "localGapMm": 0.47217,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.19,
+          "pistonXMm": 0.88902,
+          "sphereXMm": 1.20707,
+          "sphereYMm": 0.14933,
+          "overlapUm": 0.666,
+          "localGapMm": 0.45877,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.2,
+          "pistonXMm": 0.99896,
+          "sphereXMm": 1.32159,
+          "sphereYMm": 0.14974,
+          "overlapUm": 0.255,
+          "localGapMm": 0.44537,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.21,
+          "pistonXMm": 1.1089,
+          "sphereXMm": 1.43611,
+          "sphereYMm": 0.14997,
+          "overlapUm": 0.033,
+          "localGapMm": 0.43198,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.22,
+          "pistonXMm": 1.21884,
+          "sphereXMm": 1.55062,
+          "sphereYMm": 0.14775,
+          "overlapUm": 2.253,
+          "localGapMm": 0.41858,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.23,
+          "pistonXMm": 1.32878,
+          "sphereXMm": 1.66509,
+          "sphereYMm": 0.14861,
+          "overlapUm": 1.394,
+          "localGapMm": 0.40518,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.24,
+          "pistonXMm": 1.43871,
+          "sphereXMm": 1.77953,
+          "sphereYMm": 0.14916,
+          "overlapUm": 0.843,
+          "localGapMm": 0.39179,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.25,
+          "pistonXMm": 1.54865,
+          "sphereXMm": 1.89397,
+          "sphereYMm": 0.14966,
+          "overlapUm": 0.345,
+          "localGapMm": 0.37841,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.26,
+          "pistonXMm": 1.65859,
+          "sphereXMm": 2.00841,
+          "sphereYMm": 0.14993,
+          "overlapUm": 0.068,
+          "localGapMm": 0.36502,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.27,
+          "pistonXMm": 1.76853,
+          "sphereXMm": 2.12286,
+          "sphereYMm": 0.14759,
+          "overlapUm": 2.408,
+          "localGapMm": 0.35163,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.28,
+          "pistonXMm": 1.87847,
+          "sphereXMm": 2.2373,
+          "sphereYMm": 0.14842,
+          "overlapUm": 1.577,
+          "localGapMm": 0.33824,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.29,
+          "pistonXMm": 1.98841,
+          "sphereXMm": 2.35174,
+          "sphereYMm": 0.1491,
+          "overlapUm": 0.895,
+          "localGapMm": 0.32485,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.3,
+          "pistonXMm": 2.09842,
+          "sphereXMm": 2.46618,
+          "sphereYMm": 0.14956,
+          "overlapUm": 0.443,
+          "localGapMm": 0.31146,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.31,
+          "pistonXMm": 2.20844,
+          "sphereXMm": 2.56333,
+          "sphereYMm": 0.1491,
+          "overlapUm": 0.899,
+          "localGapMm": 0.30009,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.32,
+          "pistonXMm": 2.31845,
+          "sphereXMm": 2.56845,
+          "sphereYMm": 0.14857,
+          "overlapUm": 1.428,
+          "localGapMm": 0.29949,
+          "pistonSphereForceN": 0.000707
+        },
+        {
+          "timeS": 0.33,
+          "pistonXMm": 2.42847,
+          "sphereXMm": 2.67817,
+          "sphereYMm": 0.137,
+          "overlapUm": 13.004,
+          "localGapMm": 0.28665,
+          "pistonSphereForceN": 0.043863
+        },
+        {
+          "timeS": 0.34,
+          "pistonXMm": 2.53848,
+          "sphereXMm": 2.78747,
+          "sphereYMm": 0.12714,
+          "overlapUm": 22.86,
+          "localGapMm": 0.27387,
+          "pistonSphereForceN": 0.137274
+        },
+        {
+          "timeS": 0.35,
+          "pistonXMm": 2.64847,
+          "sphereXMm": 2.89637,
+          "sphereYMm": 0.11853,
+          "overlapUm": 31.471,
+          "localGapMm": 0.26112,
+          "pistonSphereForceN": 0.264203
+        },
+        {
+          "timeS": 0.36,
+          "pistonXMm": 2.75833,
+          "sphereXMm": 3.00482,
+          "sphereYMm": 0.11083,
+          "overlapUm": 39.174,
+          "localGapMm": 0.24844,
+          "pistonSphereForceN": 0.412531
+        },
+        {
+          "timeS": 0.37,
+          "pistonXMm": 2.86819,
+          "sphereXMm": 3.11511,
+          "sphereYMm": 0.10322,
+          "overlapUm": 46.785,
+          "localGapMm": 0.23553,
+          "pistonSphereForceN": 0.5762
+        },
+        {
+          "timeS": 0.38,
+          "pistonXMm": 2.97806,
+          "sphereXMm": 3.22504,
+          "sphereYMm": 0.09481,
+          "overlapUm": 55.195,
+          "localGapMm": 0.22267,
+          "pistonSphereForceN": 0.764418
+        },
+        {
+          "timeS": 0.39,
+          "pistonXMm": 3.08792,
+          "sphereXMm": 3.33459,
+          "sphereYMm": 0.08711,
+          "overlapUm": 62.894,
+          "localGapMm": 0.20985,
+          "pistonSphereForceN": 0.964088
+        },
+        {
+          "timeS": 0.4,
+          "pistonXMm": 3.19778,
+          "sphereXMm": 3.44383,
+          "sphereYMm": 0.07986,
+          "overlapUm": 70.144,
+          "localGapMm": 0.19707,
+          "pistonSphereForceN": 1.16891
+        },
+        {
+          "timeS": 0.41,
+          "pistonXMm": 2.12265,
+          "sphereXMm": 2.39588,
+          "sphereYMm": 0.15714,
+          "overlapUm": 0,
+          "localGapMm": 0.31968,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.42,
+          "pistonXMm": 2.23267,
+          "sphereXMm": 2.55588,
+          "sphereYMm": 0.14997,
+          "overlapUm": 0.031,
+          "localGapMm": 0.30096,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.43,
+          "pistonXMm": 2.34268,
+          "sphereXMm": 2.59265,
+          "sphereYMm": 0.14582,
+          "overlapUm": 4.18,
+          "localGapMm": 0.29666,
+          "pistonSphereForceN": 0.005113
+        },
+        {
+          "timeS": 0.44,
+          "pistonXMm": 2.4527,
+          "sphereXMm": 2.70227,
+          "sphereYMm": 0.13476,
+          "overlapUm": 15.244,
+          "localGapMm": 0.28383,
+          "pistonSphereForceN": 0.060841
+        },
+        {
+          "timeS": 0.45,
+          "pistonXMm": 2.56271,
+          "sphereXMm": 2.81149,
+          "sphereYMm": 0.12526,
+          "overlapUm": 24.738,
+          "localGapMm": 0.27106,
+          "pistonSphereForceN": 0.161524
+        },
+        {
+          "timeS": 0.46,
+          "pistonXMm": 2.67268,
+          "sphereXMm": 2.92029,
+          "sphereYMm": 0.11691,
+          "overlapUm": 33.089,
+          "localGapMm": 0.25833,
+          "pistonSphereForceN": 0.291889
+        },
+        {
+          "timeS": 0.47,
+          "pistonXMm": 2.78254,
+          "sphereXMm": 3.02867,
+          "sphereYMm": 0.10939,
+          "overlapUm": 40.613,
+          "localGapMm": 0.24565,
+          "pistonSphereForceN": 0.440789
+        },
+        {
+          "timeS": 0.48,
+          "pistonXMm": 2.8924,
+          "sphereXMm": 3.14035,
+          "sphereYMm": 0.10142,
+          "overlapUm": 48.584,
+          "localGapMm": 0.23258,
+          "pistonSphereForceN": 0.605213
+        },
+        {
+          "timeS": 0.49,
+          "pistonXMm": 3.00227,
+          "sphereXMm": 3.24928,
+          "sphereYMm": 0.09181,
+          "overlapUm": 58.187,
+          "localGapMm": 0.21983,
+          "pistonSphereForceN": 0.792266
+        },
+        {
+          "timeS": 0.5,
+          "pistonXMm": 3.11213,
+          "sphereXMm": 3.35804,
+          "sphereYMm": 0.08536,
+          "overlapUm": 64.642,
+          "localGapMm": 0.20711,
+          "pistonSphereForceN": 1.004318
+        },
+        {
+          "timeS": 0.51,
+          "pistonXMm": 3.20071,
+          "sphereXMm": 3.44546,
+          "sphereYMm": 0.08147,
+          "overlapUm": 68.527,
+          "localGapMm": 0.19688,
+          "pistonSphereForceN": 1.215462
+        },
+        {
+          "timeS": 0.52,
+          "pistonXMm": 2.08132,
+          "sphereXMm": 2.33067,
+          "sphereYMm": 0.15772,
+          "overlapUm": 0,
+          "localGapMm": 0.32731,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.53,
+          "pistonXMm": 2.19133,
+          "sphereXMm": 2.44133,
+          "sphereYMm": 0.14907,
+          "overlapUm": 0.926,
+          "localGapMm": 0.31436,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.54,
+          "pistonXMm": 2.30135,
+          "sphereXMm": 2.55135,
+          "sphereYMm": 0.14989,
+          "overlapUm": 0.107,
+          "localGapMm": 0.30149,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.55,
+          "pistonXMm": 2.41136,
+          "sphereXMm": 2.66007,
+          "sphereYMm": 0.1388,
+          "overlapUm": 11.196,
+          "localGapMm": 0.28877,
+          "pistonSphereForceN": 0.031334
+        },
+        {
+          "timeS": 0.56,
+          "pistonXMm": 2.52138,
+          "sphereXMm": 2.77048,
+          "sphereYMm": 0.12874,
+          "overlapUm": 21.264,
+          "localGapMm": 0.27585,
+          "pistonSphereForceN": 0.117085
+        },
+        {
+          "timeS": 0.57,
+          "pistonXMm": 2.6314,
+          "sphereXMm": 2.88048,
+          "sphereYMm": 0.11998,
+          "overlapUm": 30.022,
+          "localGapMm": 0.26298,
+          "pistonSphereForceN": 0.237636
+        },
+        {
+          "timeS": 0.58,
+          "pistonXMm": 2.74126,
+          "sphereXMm": 2.98998,
+          "sphereYMm": 0.11218,
+          "overlapUm": 37.819,
+          "localGapMm": 0.25017,
+          "pistonSphereForceN": 0.380266
+        },
+        {
+          "timeS": 0.59,
+          "pistonXMm": 2.85113,
+          "sphereXMm": 3.0982,
+          "sphereYMm": 0.10418,
+          "overlapUm": 45.824,
+          "localGapMm": 0.23751,
+          "pistonSphereForceN": 0.537749
+        },
+        {
+          "timeS": 0.6,
+          "pistonXMm": 2.96099,
+          "sphereXMm": 3.20811,
+          "sphereYMm": 0.09579,
+          "overlapUm": 54.213,
+          "localGapMm": 0.22465,
+          "pistonSphereForceN": 0.727068
+        },
+        {
+          "timeS": 0.61,
+          "pistonXMm": 3.07085,
+          "sphereXMm": 3.31764,
+          "sphereYMm": 0.08811,
+          "overlapUm": 61.89,
+          "localGapMm": 0.21184,
+          "pistonSphereForceN": 0.928001
+        },
+        {
+          "timeS": 0.62,
+          "pistonXMm": 3.18072,
+          "sphereXMm": 3.42689,
+          "sphereYMm": 0.08088,
+          "overlapUm": 69.115,
+          "localGapMm": 0.19905,
+          "pistonSphereForceN": 1.134333
+        },
+        {
+          "timeS": 0.63,
+          "pistonXMm": 2.13772,
+          "sphereXMm": 2.38109,
+          "sphereYMm": 0.20313,
+          "overlapUm": 32.517,
+          "localGapMm": 0.32141,
+          "pistonSphereForceN": 1.153249
+        },
+        {
+          "timeS": 0.64,
+          "pistonXMm": 2.21636,
+          "sphereXMm": 2.5597,
+          "sphereYMm": 0.14953,
+          "overlapUm": 0.465,
+          "localGapMm": 0.30051,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.65,
+          "pistonXMm": 2.32638,
+          "sphereXMm": 2.57637,
+          "sphereYMm": 0.14762,
+          "overlapUm": 2.379,
+          "localGapMm": 0.29856,
+          "pistonSphereForceN": 0.001361
+        },
+        {
+          "timeS": 0.66,
+          "pistonXMm": 2.4364,
+          "sphereXMm": 2.68606,
+          "sphereYMm": 0.13623,
+          "overlapUm": 13.767,
+          "localGapMm": 0.28573,
+          "pistonSphereForceN": 0.048078
+        },
+        {
+          "timeS": 0.67,
+          "pistonXMm": 2.54641,
+          "sphereXMm": 2.79533,
+          "sphereYMm": 0.12656,
+          "overlapUm": 23.44,
+          "localGapMm": 0.27295,
+          "pistonSphereForceN": 0.144655
+        },
+        {
+          "timeS": 0.68,
+          "pistonXMm": 2.65638,
+          "sphereXMm": 2.90418,
+          "sphereYMm": 0.11812,
+          "overlapUm": 31.877,
+          "localGapMm": 0.26021,
+          "pistonSphereForceN": 0.274407
+        },
+        {
+          "timeS": 0.69,
+          "pistonXMm": 2.76624,
+          "sphereXMm": 3.01258,
+          "sphereYMm": 0.11061,
+          "overlapUm": 39.393,
+          "localGapMm": 0.24753,
+          "pistonSphereForceN": 0.425209
+        },
+        {
+          "timeS": 0.7,
+          "pistonXMm": 2.8761,
+          "sphereXMm": 3.12285,
+          "sphereYMm": 0.10282,
+          "overlapUm": 47.177,
+          "localGapMm": 0.23463,
+          "pistonSphereForceN": 0.591415
+        },
+        {
+          "timeS": 0.71,
+          "pistonXMm": 2.98597,
+          "sphereXMm": 3.23282,
+          "sphereYMm": 0.0944,
+          "overlapUm": 55.596,
+          "localGapMm": 0.22176,
+          "pistonSphereForceN": 0.780836
+        },
+        {
+          "timeS": 0.72,
+          "pistonXMm": 3.09583,
+          "sphereXMm": 3.34241,
+          "sphereYMm": 0.08674,
+          "overlapUm": 63.261,
+          "localGapMm": 0.20894,
+          "pistonSphereForceN": 0.982894
+        },
+        {
+          "timeS": 0.73,
+          "pistonXMm": 3.2049,
+          "sphereXMm": 3.45088,
+          "sphereYMm": 0.07966,
+          "overlapUm": 70.344,
+          "localGapMm": 0.19625,
+          "pistonSphereForceN": 1.190805
+        },
+        {
+          "timeS": 0.74,
+          "pistonXMm": 2.13605,
+          "sphereXMm": 2.44,
+          "sphereYMm": 0.15599,
+          "overlapUm": 0,
+          "localGapMm": 0.31452,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.75,
+          "pistonXMm": 2.24607,
+          "sphereXMm": 2.55719,
+          "sphereYMm": 0.14989,
+          "overlapUm": 0.107,
+          "localGapMm": 0.30081,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.76,
+          "pistonXMm": 2.35608,
+          "sphereXMm": 2.60603,
+          "sphereYMm": 0.14439,
+          "overlapUm": 5.611,
+          "localGapMm": 0.29509,
+          "pistonSphereForceN": 0.008566
+        },
+        {
+          "timeS": 0.77,
+          "pistonXMm": 2.4661,
+          "sphereXMm": 2.71557,
+          "sphereYMm": 0.13346,
+          "overlapUm": 16.536,
+          "localGapMm": 0.28228,
+          "pistonSphereForceN": 0.071083
+        },
+        {
+          "timeS": 0.78,
+          "pistonXMm": 2.57612,
+          "sphereXMm": 2.82469,
+          "sphereYMm": 0.12409,
+          "overlapUm": 25.908,
+          "localGapMm": 0.26951,
+          "pistonSphereForceN": 0.177088
+        },
+        {
+          "timeS": 0.79,
+          "pistonXMm": 2.68605,
+          "sphereXMm": 2.93335,
+          "sphereYMm": 0.11585,
+          "overlapUm": 34.145,
+          "localGapMm": 0.2568,
+          "pistonSphereForceN": 0.311469
+        },
+        {
+          "timeS": 0.8,
+          "pistonXMm": 2.79591,
+          "sphereXMm": 3.04161,
+          "sphereYMm": 0.10842,
+          "overlapUm": 41.577,
+          "localGapMm": 0.24413,
+          "pistonSphereForceN": 0.463304
+        },
+        {
+          "timeS": 0.81,
+          "pistonXMm": 2.90578,
+          "sphereXMm": 3.15363,
+          "sphereYMm": 0.0983,
+          "overlapUm": 51.701,
+          "localGapMm": 0.23103,
+          "pistonSphereForceN": 0.629656
+        },
+        {
+          "timeS": 0.82,
+          "pistonXMm": 3.01564,
+          "sphereXMm": 3.26263,
+          "sphereYMm": 0.0915,
+          "overlapUm": 58.5,
+          "localGapMm": 0.21827,
+          "pistonSphereForceN": 0.832946
+        },
+        {
+          "timeS": 0.83,
+          "pistonXMm": 3.1255,
+          "sphereXMm": 3.37145,
+          "sphereYMm": 0.08501,
+          "overlapUm": 64.988,
+          "localGapMm": 0.20554,
+          "pistonSphereForceN": 1.039879
+        },
+        {
+          "timeS": 0.84,
+          "pistonXMm": 3.1107,
+          "sphereXMm": 3.356,
+          "sphereYMm": 0.09237,
+          "overlapUm": 57.635,
+          "localGapMm": 0.20735,
+          "pistonSphereForceN": 1.23701
+        },
+        {
+          "timeS": 0.85,
+          "pistonXMm": 2.10832,
+          "sphereXMm": 2.48985,
+          "sphereYMm": 0.14996,
+          "overlapUm": 0.037,
+          "localGapMm": 0.30869,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.86,
+          "pistonXMm": 2.21834,
+          "sphereXMm": 2.5582,
+          "sphereYMm": 0.14974,
+          "overlapUm": 0.26,
+          "localGapMm": 0.30069,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.87,
+          "pistonXMm": 2.32835,
+          "sphereXMm": 2.57834,
+          "sphereYMm": 0.14743,
+          "overlapUm": 2.574,
+          "localGapMm": 0.29833,
+          "pistonSphereForceN": 0.001857
+        },
+        {
+          "timeS": 0.88,
+          "pistonXMm": 2.43837,
+          "sphereXMm": 2.68801,
+          "sphereYMm": 0.13606,
+          "overlapUm": 13.943,
+          "localGapMm": 0.2855,
+          "pistonSphereForceN": 0.050195
+        },
+        {
+          "timeS": 0.89,
+          "pistonXMm": 2.54839,
+          "sphereXMm": 2.79723,
+          "sphereYMm": 0.12639,
+          "overlapUm": 23.606,
+          "localGapMm": 0.27272,
+          "pistonSphereForceN": 0.147289
+        },
+        {
+          "timeS": 0.9,
+          "pistonXMm": 2.65835,
+          "sphereXMm": 2.90602,
+          "sphereYMm": 0.11796,
+          "overlapUm": 32.039,
+          "localGapMm": 0.26,
+          "pistonSphereForceN": 0.276558
+        },
+        {
+          "timeS": 0.91,
+          "pistonXMm": 2.76822,
+          "sphereXMm": 3.01437,
+          "sphereYMm": 0.11042,
+          "overlapUm": 39.58,
+          "localGapMm": 0.24732,
+          "pistonSphereForceN": 0.426055
+        },
+        {
+          "timeS": 0.92,
+          "pistonXMm": 2.87808,
+          "sphereXMm": 3.1245,
+          "sphereYMm": 0.1028,
+          "overlapUm": 47.2,
+          "localGapMm": 0.23443,
+          "pistonSphereForceN": 0.589869
+        },
+        {
+          "timeS": 0.93,
+          "pistonXMm": 2.98794,
+          "sphereXMm": 3.23458,
+          "sphereYMm": 0.09433,
+          "overlapUm": 55.668,
+          "localGapMm": 0.22155,
+          "pistonSphereForceN": 0.779775
+        },
+        {
+          "timeS": 0.94,
+          "pistonXMm": 3.09781,
+          "sphereXMm": 3.34428,
+          "sphereYMm": 0.08661,
+          "overlapUm": 63.391,
+          "localGapMm": 0.20872,
+          "pistonSphereForceN": 0.982376
+        },
+        {
+          "timeS": 0.95,
+          "pistonXMm": 3.20687,
+          "sphereXMm": 3.45285,
+          "sphereYMm": 0.07948,
+          "overlapUm": 70.52,
+          "localGapMm": 0.19602,
+          "pistonSphereForceN": 1.190857
+        },
+        {
+          "timeS": 0.96,
+          "pistonXMm": 2.13541,
+          "sphereXMm": 2.4254,
+          "sphereYMm": 0.16265,
+          "overlapUm": 0,
+          "localGapMm": 0.31623,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.97,
+          "pistonXMm": 2.24542,
+          "sphereXMm": 2.55697,
+          "sphereYMm": 0.14985,
+          "overlapUm": 0.149,
+          "localGapMm": 0.30083,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 0.98,
+          "pistonXMm": 2.35544,
+          "sphereXMm": 2.60539,
+          "sphereYMm": 0.14443,
+          "overlapUm": 5.567,
+          "localGapMm": 0.29517,
+          "pistonSphereForceN": 0.008406
+        },
+        {
+          "timeS": 0.99,
+          "pistonXMm": 2.46545,
+          "sphereXMm": 2.71497,
+          "sphereYMm": 0.13356,
+          "overlapUm": 16.441,
+          "localGapMm": 0.28235,
+          "pistonSphereForceN": 0.07062
+        },
+        {
+          "timeS": 1,
+          "pistonXMm": 2.57547,
+          "sphereXMm": 2.82417,
+          "sphereYMm": 0.1242,
+          "overlapUm": 25.796,
+          "localGapMm": 0.26957,
+          "pistonSphereForceN": 0.176729
+        },
+        {
+          "timeS": 1.01,
+          "pistonXMm": 2.6854,
+          "sphereXMm": 2.93295,
+          "sphereYMm": 0.11596,
+          "overlapUm": 34.037,
+          "localGapMm": 0.25684,
+          "pistonSphereForceN": 0.311921
+        },
+        {
+          "timeS": 1.02,
+          "pistonXMm": 2.79526,
+          "sphereXMm": 3.04136,
+          "sphereYMm": 0.10851,
+          "overlapUm": 41.492,
+          "localGapMm": 0.24416,
+          "pistonSphereForceN": 0.465387
+        },
+        {
+          "timeS": 1.03,
+          "pistonXMm": 2.90513,
+          "sphereXMm": 3.15297,
+          "sphereYMm": 0.09856,
+          "overlapUm": 51.438,
+          "localGapMm": 0.2311,
+          "pistonSphereForceN": 0.636779
+        },
+        {
+          "timeS": 1.04,
+          "pistonXMm": 3.01499,
+          "sphereXMm": 3.26202,
+          "sphereYMm": 0.09168,
+          "overlapUm": 58.323,
+          "localGapMm": 0.21834,
+          "pistonSphereForceN": 0.837984
+        },
+        {
+          "timeS": 1.05,
+          "pistonXMm": 3.12485,
+          "sphereXMm": 3.37088,
+          "sphereYMm": 0.08512,
+          "overlapUm": 64.876,
+          "localGapMm": 0.20561,
+          "pistonSphereForceN": 1.043665
+        },
+        {
+          "timeS": 1.06,
+          "pistonXMm": 3.09274,
+          "sphereXMm": 3.33818,
+          "sphereYMm": 0.09437,
+          "overlapUm": 55.631,
+          "localGapMm": 0.20943,
+          "pistonSphereForceN": 1.238253
+        },
+        {
+          "timeS": 1.07,
+          "pistonXMm": 2.10297,
+          "sphereXMm": 2.40664,
+          "sphereYMm": 0.14985,
+          "overlapUm": 0.147,
+          "localGapMm": 0.31842,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.08,
+          "pistonXMm": 2.21298,
+          "sphereXMm": 2.55669,
+          "sphereYMm": 0.15,
+          "overlapUm": 0.152,
+          "localGapMm": 0.30087,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.09,
+          "pistonXMm": 2.323,
+          "sphereXMm": 2.573,
+          "sphereYMm": 0.14803,
+          "overlapUm": 1.966,
+          "localGapMm": 0.29896,
+          "pistonSphereForceN": 0.001316
+        },
+        {
+          "timeS": 1.1,
+          "pistonXMm": 2.43302,
+          "sphereXMm": 2.68273,
+          "sphereYMm": 0.13651,
+          "overlapUm": 13.488,
+          "localGapMm": 0.28612,
+          "pistonSphereForceN": 0.046136
+        },
+        {
+          "timeS": 1.11,
+          "pistonXMm": 2.54303,
+          "sphereXMm": 2.79205,
+          "sphereYMm": 0.12664,
+          "overlapUm": 23.364,
+          "localGapMm": 0.27333,
+          "pistonSphereForceN": 0.13865
+        },
+        {
+          "timeS": 1.12,
+          "pistonXMm": 2.65304,
+          "sphereXMm": 2.901,
+          "sphereYMm": 0.11795,
+          "overlapUm": 32.053,
+          "localGapMm": 0.26058,
+          "pistonSphereForceN": 0.262858
+        },
+        {
+          "timeS": 1.13,
+          "pistonXMm": 2.7629,
+          "sphereXMm": 3.00948,
+          "sphereYMm": 0.11014,
+          "overlapUm": 39.864,
+          "localGapMm": 0.24789,
+          "pistonSphereForceN": 0.407141
+        },
+        {
+          "timeS": 1.14,
+          "pistonXMm": 2.87276,
+          "sphereXMm": 3.11994,
+          "sphereYMm": 0.10171,
+          "overlapUm": 48.289,
+          "localGapMm": 0.23497,
+          "pistonSphereForceN": 0.583162
+        },
+        {
+          "timeS": 1.15,
+          "pistonXMm": 2.98263,
+          "sphereXMm": 3.22848,
+          "sphereYMm": 0.09503,
+          "overlapUm": 54.971,
+          "localGapMm": 0.22227,
+          "pistonSphereForceN": 0.768957
+        },
+        {
+          "timeS": 1.16,
+          "pistonXMm": 3.09249,
+          "sphereXMm": 3.33676,
+          "sphereYMm": 0.08869,
+          "overlapUm": 61.31,
+          "localGapMm": 0.2096,
+          "pistonSphereForceN": 0.957082
+        },
+        {
+          "timeS": 1.17,
+          "pistonXMm": 3.20235,
+          "sphereXMm": 3.44774,
+          "sphereYMm": 0.07977,
+          "overlapUm": 70.233,
+          "localGapMm": 0.19661,
+          "pistonSphereForceN": 1.16108
+        },
+        {
+          "timeS": 1.18,
+          "pistonXMm": 2.06977,
+          "sphereXMm": 2.31977,
+          "sphereYMm": 0.16804,
+          "overlapUm": 0,
+          "localGapMm": 0.32859,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.19,
+          "pistonXMm": 2.17979,
+          "sphereXMm": 2.43023,
+          "sphereYMm": 0.14768,
+          "overlapUm": 2.324,
+          "localGapMm": 0.31566,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.2,
+          "pistonXMm": 2.28981,
+          "sphereXMm": 2.5404,
+          "sphereYMm": 0.14907,
+          "overlapUm": 0.929,
+          "localGapMm": 0.30277,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.21,
+          "pistonXMm": 2.39982,
+          "sphereXMm": 2.64902,
+          "sphereYMm": 0.14897,
+          "overlapUm": 9.856,
+          "localGapMm": 0.29007,
+          "pistonSphereForceN": 0.026004
+        },
+        {
+          "timeS": 1.22,
+          "pistonXMm": 2.50984,
+          "sphereXMm": 2.75763,
+          "sphereYMm": 0.146,
+          "overlapUm": 19.532,
+          "localGapMm": 0.27736,
+          "pistonSphereForceN": 0.10128
+        },
+        {
+          "timeS": 1.23,
+          "pistonXMm": 2.61985,
+          "sphereXMm": 2.86911,
+          "sphereYMm": 0.14142,
+          "overlapUm": 27.941,
+          "localGapMm": 0.26431,
+          "pistonSphereForceN": 0.206797
+        },
+        {
+          "timeS": 1.24,
+          "pistonXMm": 2.72973,
+          "sphereXMm": 2.97815,
+          "sphereYMm": 0.13982,
+          "overlapUm": 39.02,
+          "localGapMm": 0.25156,
+          "pistonSphereForceN": 0.353794
+        },
+        {
+          "timeS": 1.25,
+          "pistonXMm": 2.83959,
+          "sphereXMm": 3.08776,
+          "sphereYMm": 0.13514,
+          "overlapUm": 47.106,
+          "localGapMm": 0.23873,
+          "pistonSphereForceN": 0.532632
+        },
+        {
+          "timeS": 1.26,
+          "pistonXMm": 2.94945,
+          "sphereXMm": 3.19693,
+          "sphereYMm": 0.12965,
+          "overlapUm": 54.343,
+          "localGapMm": 0.22596,
+          "pistonSphereForceN": 0.725696
+        },
+        {
+          "timeS": 1.27,
+          "pistonXMm": 3.05931,
+          "sphereXMm": 3.30566,
+          "sphereYMm": 0.12357,
+          "overlapUm": 60.939,
+          "localGapMm": 0.21324,
+          "pistonSphereForceN": 0.924826
+        },
+        {
+          "timeS": 1.28,
+          "pistonXMm": 3.16918,
+          "sphereXMm": 3.414,
+          "sphereYMm": 0.11709,
+          "overlapUm": 67.094,
+          "localGapMm": 0.20056,
+          "pistonSphereForceN": 1.124118
+        },
+        {
+          "timeS": 1.29,
+          "pistonXMm": 2.34434,
+          "sphereXMm": 2.58962,
+          "sphereYMm": 0.11516,
+          "overlapUm": 34.838,
+          "localGapMm": 0.29701,
+          "pistonSphereForceN": 1.189792
+        },
+        {
+          "timeS": 1.3,
+          "pistonXMm": 2.17955,
+          "sphereXMm": 2.44415,
+          "sphereYMm": 0.14985,
+          "overlapUm": 0.149,
+          "localGapMm": 0.31403,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.31,
+          "pistonXMm": 2.28956,
+          "sphereXMm": 2.56331,
+          "sphereYMm": 0.14995,
+          "overlapUm": 0.876,
+          "localGapMm": 0.30009,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.32,
+          "pistonXMm": 2.39958,
+          "sphereXMm": 2.64913,
+          "sphereYMm": 0.14841,
+          "overlapUm": 9.315,
+          "localGapMm": 0.29005,
+          "pistonSphereForceN": 0.023922
+        },
+        {
+          "timeS": 1.33,
+          "pistonXMm": 2.50959,
+          "sphereXMm": 2.7581,
+          "sphereYMm": 0.14522,
+          "overlapUm": 18.813,
+          "localGapMm": 0.2773,
+          "pistonSphereForceN": 0.097981
+        },
+        {
+          "timeS": 1.34,
+          "pistonXMm": 2.61959,
+          "sphereXMm": 2.8671,
+          "sphereYMm": 0.14416,
+          "overlapUm": 30.427,
+          "localGapMm": 0.26455,
+          "pistonSphereForceN": 0.212077
+        },
+        {
+          "timeS": 1.35,
+          "pistonXMm": 2.72945,
+          "sphereXMm": 2.97775,
+          "sphereYMm": 0.13951,
+          "overlapUm": 38.669,
+          "localGapMm": 0.2516,
+          "pistonSphereForceN": 0.360236
+        },
+        {
+          "timeS": 1.36,
+          "pistonXMm": 2.83932,
+          "sphereXMm": 3.08744,
+          "sphereYMm": 0.13499,
+          "overlapUm": 46.922,
+          "localGapMm": 0.23877,
+          "pistonSphereForceN": 0.536251
+        },
+        {
+          "timeS": 1.37,
+          "pistonXMm": 2.94918,
+          "sphereXMm": 3.19669,
+          "sphereYMm": 0.12961,
+          "overlapUm": 54.277,
+          "localGapMm": 0.22599,
+          "pistonSphereForceN": 0.728056
+        },
+        {
+          "timeS": 1.38,
+          "pistonXMm": 3.05904,
+          "sphereXMm": 3.30552,
+          "sphereYMm": 0.12363,
+          "overlapUm": 60.984,
+          "localGapMm": 0.21325,
+          "pistonSphereForceN": 0.927192
+        },
+        {
+          "timeS": 1.39,
+          "pistonXMm": 3.16891,
+          "sphereXMm": 3.41398,
+          "sphereYMm": 0.11724,
+          "overlapUm": 67.241,
+          "localGapMm": 0.20056,
+          "pistonSphereForceN": 1.127621
+        },
+        {
+          "timeS": 1.4,
+          "pistonXMm": 2.27862,
+          "sphereXMm": 2.52435,
+          "sphereYMm": 0.11583,
+          "overlapUm": 34.172,
+          "localGapMm": 0.30465,
+          "pistonSphereForceN": 1.179707
+        },
+        {
+          "timeS": 1.41,
+          "pistonXMm": 2.15164,
+          "sphereXMm": 2.41695,
+          "sphereYMm": 0.14933,
+          "overlapUm": 0.67,
+          "localGapMm": 0.31722,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.42,
+          "pistonXMm": 2.26166,
+          "sphereXMm": 2.54559,
+          "sphereYMm": 0.14851,
+          "overlapUm": 1.486,
+          "localGapMm": 0.30217,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.43,
+          "pistonXMm": 2.37167,
+          "sphereXMm": 2.62154,
+          "sphereYMm": 0.14948,
+          "overlapUm": 7.177,
+          "localGapMm": 0.29328,
+          "pistonSphereForceN": 0.014102
+        },
+        {
+          "timeS": 1.44,
+          "pistonXMm": 2.48169,
+          "sphereXMm": 2.73077,
+          "sphereYMm": 0.14701,
+          "overlapUm": 17.414,
+          "localGapMm": 0.2805,
+          "pistonSphereForceN": 0.080122
+        },
+        {
+          "timeS": 1.45,
+          "pistonXMm": 2.59171,
+          "sphereXMm": 2.83937,
+          "sphereYMm": 0.14301,
+          "overlapUm": 26.067,
+          "localGapMm": 0.26779,
+          "pistonSphereForceN": 0.18158
+        },
+        {
+          "timeS": 1.46,
+          "pistonXMm": 2.70166,
+          "sphereXMm": 2.94882,
+          "sphereYMm": 0.14126,
+          "overlapUm": 37.042,
+          "localGapMm": 0.25499,
+          "pistonSphereForceN": 0.313013
+        },
+        {
+          "timeS": 1.47,
+          "pistonXMm": 2.81153,
+          "sphereXMm": 3.05889,
+          "sphereYMm": 0.13575,
+          "overlapUm": 44.358,
+          "localGapMm": 0.24211,
+          "pistonSphereForceN": 0.475532
+        },
+        {
+          "timeS": 1.48,
+          "pistonXMm": 2.92139,
+          "sphereXMm": 3.16884,
+          "sphereYMm": 0.1312,
+          "overlapUm": 52.614,
+          "localGapMm": 0.22925,
+          "pistonSphereForceN": 0.662409
+        },
+        {
+          "timeS": 1.49,
+          "pistonXMm": 3.03125,
+          "sphereXMm": 3.27833,
+          "sphereYMm": 0.12579,
+          "overlapUm": 59.972,
+          "localGapMm": 0.21644,
+          "pistonSphereForceN": 0.864948
+        },
+        {
+          "timeS": 1.5,
+          "pistonXMm": 3.14112,
+          "sphereXMm": 3.38737,
+          "sphereYMm": 0.11974,
+          "overlapUm": 66.635,
+          "localGapMm": 0.20368,
+          "pistonSphereForceN": 1.07448
+        },
+        {
+          "timeS": 1.51,
+          "pistonXMm": 2.84171,
+          "sphereXMm": 3.0869,
+          "sphereYMm": 0.11429,
+          "overlapUm": 35.711,
+          "localGapMm": 0.23883,
+          "pistonSphereForceN": 1.237572
+        },
+        {
+          "timeS": 1.52,
+          "pistonXMm": 2.18257,
+          "sphereXMm": 2.4392,
+          "sphereYMm": 0.14961,
+          "overlapUm": 0.39,
+          "localGapMm": 0.31461,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.53,
+          "pistonXMm": 2.29258,
+          "sphereXMm": 2.56094,
+          "sphereYMm": 0.14961,
+          "overlapUm": 0.388,
+          "localGapMm": 0.30037,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.54,
+          "pistonXMm": 2.4026,
+          "sphereXMm": 2.65241,
+          "sphereYMm": 0.14926,
+          "overlapUm": 10.54,
+          "localGapMm": 0.28967,
+          "pistonSphereForceN": 0.024335
+        },
+        {
+          "timeS": 1.55,
+          "pistonXMm": 2.51262,
+          "sphereXMm": 2.76162,
+          "sphereYMm": 0.14647,
+          "overlapUm": 20.467,
+          "localGapMm": 0.27689,
+          "pistonSphereForceN": 0.106169
+        },
+        {
+          "timeS": 1.56,
+          "pistonXMm": 2.62263,
+          "sphereXMm": 2.87029,
+          "sphereYMm": 0.14232,
+          "overlapUm": 28.967,
+          "localGapMm": 0.26418,
+          "pistonSphereForceN": 0.22069
+        },
+        {
+          "timeS": 1.57,
+          "pistonXMm": 2.73257,
+          "sphereXMm": 2.97839,
+          "sphereYMm": 0.13719,
+          "overlapUm": 36.438,
+          "localGapMm": 0.25153,
+          "pistonSphereForceN": 0.354269
+        },
+        {
+          "timeS": 1.58,
+          "pistonXMm": 2.84243,
+          "sphereXMm": 3.08817,
+          "sphereYMm": 0.13291,
+          "overlapUm": 44.939,
+          "localGapMm": 0.23868,
+          "pistonSphereForceN": 0.523656
+        },
+        {
+          "timeS": 1.59,
+          "pistonXMm": 2.9523,
+          "sphereXMm": 3.1986,
+          "sphereYMm": 0.12905,
+          "overlapUm": 53.943,
+          "localGapMm": 0.22576,
+          "pistonSphereForceN": 0.701956
+        },
+        {
+          "timeS": 1.6,
+          "pistonXMm": 3.06216,
+          "sphereXMm": 3.3086,
+          "sphereYMm": 0.12419,
+          "overlapUm": 61.902,
+          "localGapMm": 0.21289,
+          "pistonSphereForceN": 0.903262
+        },
+        {
+          "timeS": 1.61,
+          "pistonXMm": 3.17202,
+          "sphereXMm": 3.41818,
+          "sphereYMm": 0.11858,
+          "overlapUm": 69.056,
+          "localGapMm": 0.20007,
+          "pistonSphereForceN": 1.117419
+        },
+        {
+          "timeS": 1.62,
+          "pistonXMm": 2.29064,
+          "sphereXMm": 2.53618,
+          "sphereYMm": 0.11555,
+          "overlapUm": 34.449,
+          "localGapMm": 0.30327,
+          "pistonSphereForceN": 1.182063
+        },
+        {
+          "timeS": 1.63,
+          "pistonXMm": 2.1571,
+          "sphereXMm": 2.40901,
+          "sphereYMm": 0.14751,
+          "overlapUm": 2.489,
+          "localGapMm": 0.31815,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.64,
+          "pistonXMm": 2.26712,
+          "sphereXMm": 2.52742,
+          "sphereYMm": 0.14833,
+          "overlapUm": 1.674,
+          "localGapMm": 0.30429,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.65,
+          "pistonXMm": 2.37713,
+          "sphereXMm": 2.62684,
+          "sphereYMm": 0.14935,
+          "overlapUm": 7.664,
+          "localGapMm": 0.29266,
+          "pistonSphereForceN": 0.015691
+        },
+        {
+          "timeS": 1.66,
+          "pistonXMm": 2.48715,
+          "sphereXMm": 2.7359,
+          "sphereYMm": 0.14675,
+          "overlapUm": 17.755,
+          "localGapMm": 0.2799,
+          "pistonSphereForceN": 0.084295
+        },
+        {
+          "timeS": 1.67,
+          "pistonXMm": 2.59717,
+          "sphereXMm": 2.84437,
+          "sphereYMm": 0.14267,
+          "overlapUm": 26.309,
+          "localGapMm": 0.26721,
+          "pistonSphereForceN": 0.188169
+        },
+        {
+          "timeS": 1.68,
+          "pistonXMm": 2.70711,
+          "sphereXMm": 2.95602,
+          "sphereYMm": 0.14105,
+          "overlapUm": 37.667,
+          "localGapMm": 0.25415,
+          "pistonSphereForceN": 0.323294
+        },
+        {
+          "timeS": 1.69,
+          "pistonXMm": 2.81698,
+          "sphereXMm": 3.06471,
+          "sphereYMm": 0.13579,
+          "overlapUm": 45.074,
+          "localGapMm": 0.24143,
+          "pistonSphereForceN": 0.488548
+        },
+        {
+          "timeS": 1.7,
+          "pistonXMm": 2.92684,
+          "sphereXMm": 3.17444,
+          "sphereYMm": 0.13095,
+          "overlapUm": 53.023,
+          "localGapMm": 0.22859,
+          "pistonSphereForceN": 0.677879
+        },
+        {
+          "timeS": 1.71,
+          "pistonXMm": 3.0367,
+          "sphereXMm": 3.28372,
+          "sphereYMm": 0.12534,
+          "overlapUm": 60.15,
+          "localGapMm": 0.2158,
+          "pistonSphereForceN": 0.880022
+        },
+        {
+          "timeS": 1.72,
+          "pistonXMm": 3.14657,
+          "sphereXMm": 3.39259,
+          "sphereYMm": 0.1192,
+          "overlapUm": 66.702,
+          "localGapMm": 0.20307,
+          "pistonSphereForceN": 1.087269
+        },
+        {
+          "timeS": 1.73,
+          "pistonXMm": 2.73031,
+          "sphereXMm": 2.97514,
+          "sphereYMm": 0.11402,
+          "overlapUm": 35.983,
+          "localGapMm": 0.25191,
+          "pistonSphereForceN": 1.228708
+        },
+        {
+          "timeS": 1.74,
+          "pistonXMm": 2.12552,
+          "sphereXMm": 2.3782,
+          "sphereYMm": 0.14955,
+          "overlapUm": 0.447,
+          "localGapMm": 0.32175,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.75,
+          "pistonXMm": 2.23554,
+          "sphereXMm": 2.49325,
+          "sphereYMm": 0.14988,
+          "overlapUm": 0.117,
+          "localGapMm": 0.30829,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.76,
+          "pistonXMm": 2.34555,
+          "sphereXMm": 2.59553,
+          "sphereYMm": 0.14988,
+          "overlapUm": 4.547,
+          "localGapMm": 0.29632,
+          "pistonSphereForceN": 0.004365
+        },
+        {
+          "timeS": 1.77,
+          "pistonXMm": 2.45557,
+          "sphereXMm": 2.70502,
+          "sphereYMm": 0.14801,
+          "overlapUm": 15.414,
+          "localGapMm": 0.28351,
+          "pistonSphereForceN": 0.06092
+        },
+        {
+          "timeS": 1.78,
+          "pistonXMm": 2.56559,
+          "sphereXMm": 2.81388,
+          "sphereYMm": 0.14447,
+          "overlapUm": 24.551,
+          "localGapMm": 0.27078,
+          "pistonSphereForceN": 0.158949
+        },
+        {
+          "timeS": 1.79,
+          "pistonXMm": 2.6756,
+          "sphereXMm": 2.9222,
+          "sphereYMm": 0.13975,
+          "overlapUm": 32.45,
+          "localGapMm": 0.2581,
+          "pistonSphereForceN": 0.281921
+        },
+        {
+          "timeS": 1.8,
+          "pistonXMm": 2.7855,
+          "sphereXMm": 3.03402,
+          "sphereYMm": 0.13786,
+          "overlapUm": 43.569,
+          "localGapMm": 0.24502,
+          "pistonSphereForceN": 0.435818
+        },
+        {
+          "timeS": 1.81,
+          "pistonXMm": 2.89536,
+          "sphereXMm": 3.14208,
+          "sphereYMm": 0.13177,
+          "overlapUm": 50.076,
+          "localGapMm": 0.23238,
+          "pistonSphereForceN": 0.609427
+        },
+        {
+          "timeS": 1.82,
+          "pistonXMm": 3.00523,
+          "sphereXMm": 3.25207,
+          "sphereYMm": 0.12704,
+          "overlapUm": 58.156,
+          "localGapMm": 0.21951,
+          "pistonSphereForceN": 0.804991
+        },
+        {
+          "timeS": 1.83,
+          "pistonXMm": 3.11509,
+          "sphereXMm": 3.36162,
+          "sphereYMm": 0.12152,
+          "overlapUm": 65.405,
+          "localGapMm": 0.20669,
+          "pistonSphereForceN": 1.014617
+        },
+        {
+          "timeS": 1.84,
+          "pistonXMm": 3.1753,
+          "sphereXMm": 3.42116,
+          "sphereYMm": 0.11551,
+          "overlapUm": 66.356,
+          "localGapMm": 0.19972,
+          "pistonSphereForceN": 1.226689
+        },
+        {
+          "timeS": 1.85,
+          "pistonXMm": 2.1217,
+          "sphereXMm": 2.37016,
+          "sphereYMm": 0.14813,
+          "overlapUm": 1.875,
+          "localGapMm": 0.32269,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.86,
+          "pistonXMm": 2.23172,
+          "sphereXMm": 2.48521,
+          "sphereYMm": 0.14909,
+          "overlapUm": 0.907,
+          "localGapMm": 0.30923,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.87,
+          "pistonXMm": 2.34173,
+          "sphereXMm": 2.59125,
+          "sphereYMm": 0.14944,
+          "overlapUm": 3.62,
+          "localGapMm": 0.29682,
+          "pistonSphereForceN": 0.003521
+        },
+        {
+          "timeS": 1.88,
+          "pistonXMm": 2.45175,
+          "sphereXMm": 2.70015,
+          "sphereYMm": 0.14715,
+          "overlapUm": 14,
+          "localGapMm": 0.28408,
+          "pistonSphereForceN": 0.053718
+        },
+        {
+          "timeS": 1.89,
+          "pistonXMm": 2.56177,
+          "sphereXMm": 2.80843,
+          "sphereYMm": 0.14324,
+          "overlapUm": 22.692,
+          "localGapMm": 0.27141,
+          "pistonSphereForceN": 0.143418
+        },
+        {
+          "timeS": 1.9,
+          "pistonXMm": 2.6717,
+          "sphereXMm": 2.92062,
+          "sphereYMm": 0.1422,
+          "overlapUm": 34.702,
+          "localGapMm": 0.25829,
+          "pistonSphereForceN": 0.276975
+        },
+        {
+          "timeS": 1.91,
+          "pistonXMm": 2.78156,
+          "sphereXMm": 3.02988,
+          "sphereYMm": 0.13762,
+          "overlapUm": 42.847,
+          "localGapMm": 0.2455,
+          "pistonSphereForceN": 0.438061
+        },
+        {
+          "timeS": 1.92,
+          "pistonXMm": 2.89142,
+          "sphereXMm": 3.13932,
+          "sphereYMm": 0.13258,
+          "overlapUm": 50.56,
+          "localGapMm": 0.2327,
+          "pistonSphereForceN": 0.623868
+        },
+        {
+          "timeS": 1.93,
+          "pistonXMm": 3.00129,
+          "sphereXMm": 3.24833,
+          "sphereYMm": 0.12685,
+          "overlapUm": 57.537,
+          "localGapMm": 0.21995,
+          "pistonSphereForceN": 0.820458
+        },
+        {
+          "timeS": 1.94,
+          "pistonXMm": 3.11115,
+          "sphereXMm": 3.35693,
+          "sphereYMm": 0.12061,
+          "overlapUm": 63.956,
+          "localGapMm": 0.20724,
+          "pistonSphereForceN": 1.02068
+        },
+        {
+          "timeS": 1.95,
+          "pistonXMm": 3.19096,
+          "sphereXMm": 3.43538,
+          "sphereYMm": 0.11432,
+          "overlapUm": 66.827,
+          "localGapMm": 0.19806,
+          "pistonSphereForceN": 1.217769
+        },
+        {
+          "timeS": 1.96,
+          "pistonXMm": 2.09457,
+          "sphereXMm": 2.35185,
+          "sphereYMm": 0.1495,
+          "overlapUm": 0.498,
+          "localGapMm": 0.32483,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.97,
+          "pistonXMm": 2.20459,
+          "sphereXMm": 2.48998,
+          "sphereYMm": 0.148,
+          "overlapUm": 1.997,
+          "localGapMm": 0.30867,
+          "pistonSphereForceN": 0
+        },
+        {
+          "timeS": 1.98,
+          "pistonXMm": 2.3146,
+          "sphereXMm": 2.5646,
+          "sphereYMm": 0.14998,
+          "overlapUm": 1.053,
+          "localGapMm": 0.29994,
+          "pistonSphereForceN": 0.000515
+        },
+        {
+          "timeS": 1.99,
+          "pistonXMm": 2.42462,
+          "sphereXMm": 2.6742,
+          "sphereYMm": 0.14857,
+          "overlapUm": 12.389,
+          "localGapMm": 0.28712,
+          "pistonSphereForceN": 0.040592
+        },
+        {
+          "timeS": 2,
+          "pistonXMm": 2.53463,
+          "sphereXMm": 2.78315,
+          "sphereYMm": 0.14535,
+          "overlapUm": 21.849,
+          "localGapMm": 0.27437,
+          "pistonSphereForceN": 0.12677
+        }
+      ]
+    }
+  ]
+}

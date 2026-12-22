@@ -1,0 +1,6009 @@
+{
+  "generated": "2026-12-21T12:36:54.278Z",
+  "geometry": "3d/Failure Mode",
+  "runtimeMs": 38498.969958,
+  "pathChecks": [
+    {
+      "case": 1,
+      "initialPositionMm": [
+        -4.999999999999997,
+        -5.4999999999999964,
+        4.000000000000014
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 0,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        -4.999999999999997,
+        -5.4999999999999964,
+        4.000000000000014
+      ],
+      "initialClearanceAtProposedUm": -17.708904117620033,
+      "finalClearanceUm": 3.603341317990336,
+      "minimumClearanceAlongPathAtProposedUm": -17.708904117620033,
+      "minimumClearanceDuringSynchronizedMotionUm": 3.603341317990336,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -17.708904117620033,
+          "synchronizedClearanceUm": 9.38300440971981
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -17.33253879255467,
+          "synchronizedClearanceUm": 9.387118572716515
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -16.947085535780865,
+          "synchronizedClearanceUm": 9.399487080468742
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -16.55260015028376,
+          "synchronizedClearanceUm": 9.420145967312457
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -16.1491434283461,
+          "synchronizedClearanceUm": 9.449127226490692
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -15.736781136837843,
+          "synchronizedClearanceUm": 9.486458752348877
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -15.315583995970396,
+          "synchronizedClearanceUm": 9.532164287306946
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -14.885627651479012,
+          "synchronizedClearanceUm": 9.586263373750285
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -14.446992640229633,
+          "synchronizedClearanceUm": 9.648771310973695
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -13.999721823079781,
+          "synchronizedClearanceUm": 9.71969911729862
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -13.5419773973024,
+          "synchronizedClearanceUm": 9.799053497481921
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -13.073380630452018,
+          "synchronizedClearanceUm": 9.8868368155042
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -12.596234045754958,
+          "synchronizedClearanceUm": 9.983047072830432
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -12.110873449963348,
+          "synchronizedClearanceUm": 10.087677892222526
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -11.617408841860453,
+          "synchronizedClearanceUm": 10.20071850715242
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -11.115954696156702,
+          "synchronizedClearanceUm": 10.322153756869488
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -10.606629876938856,
+          "synchronizedClearanceUm": 10.451964087172833
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -10.089557545166047,
+          "synchronizedClearanceUm": 10.590125556871003
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -9.56486506032992,
+          "synchronizedClearanceUm": 10.736609849988122
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -9.032683876450875,
+          "synchronizedClearanceUm": 10.390734827608606
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -8.493149432594935,
+          "synchronizedClearanceUm": 9.975739245655669
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -7.9464010380947085,
+          "synchronizedClearanceUm": 9.583550901278649
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -7.392581752683298,
+          "synchronizedClearanceUm": 9.214316532072129
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -6.831838261746383,
+          "synchronizedClearanceUm": 8.861291754381202
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -6.264320746940272,
+          "synchronizedClearanceUm": 8.514064987262106
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -5.690182752397493,
+          "synchronizedClearanceUm": 8.17238448857279
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -5.109581046776864,
+          "synchronizedClearanceUm": 7.836099088462842
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -4.52267548141903,
+          "synchronizedClearanceUm": 7.505054464838798
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -3.9296288448756633,
+          "synchronizedClearanceUm": 7.17909328437608
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -3.330606714079025,
+          "synchronizedClearanceUm": 6.858055347001486
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -2.725777302449076,
+          "synchronizedClearanceUm": 6.541777733531849
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -2.1153113052169856,
+          "synchronizedClearanceUm": 6.230094956255017
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -1.4993817422624418,
+          "synchronizedClearanceUm": 5.9228391120960255
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -0.8781637987594011,
+          "synchronizedClearanceUm": 5.619840038135639
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": -0.2518346639374884,
+          "synchronizedClearanceUm": 5.3209254691520345
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 0.3794266317404921,
+          "synchronizedClearanceUm": 5.025921196880455
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 1.0154393806776507,
+          "synchronizedClearanceUm": 4.734651230732913
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 1.6560213632227676,
+          "synchronizedClearanceUm": 4.446937959629011
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 2.3009890134084303,
+          "synchronizedClearanceUm": 4.162602314670597
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 2.950157585064969,
+          "synchronizedClearanceUm": 3.881463932350069
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -4.999999999999997,
+            -5.4999999999999964,
+            4.000000000000014
+          ],
+          "clearanceAtProposedUm": 3.603341317990336,
+          "synchronizedClearanceUm": 3.603341317990336
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "initialPositionMm": [
+        -6.749999999999999,
+        -1.9999999999999931,
+        4.500000000000014
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 65.68520341113661,
+      "rotationChanged": false,
+      "targetPositionMm": [
+        -6.787923369871193,
+        -2.0379233698711885,
+        4.537923369871209
+      ],
+      "initialClearanceAtProposedUm": -65.68520341113691,
+      "finalClearanceUm": -1.1472624305265906,
+      "minimumClearanceAlongPathAtProposedUm": -65.68520341113691,
+      "minimumClearanceDuringSynchronizedMotionUm": -1.1472624305265906,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -6.749999999999999,
+            -1.9999999999999931,
+            4.500000000000014
+          ],
+          "clearanceAtProposedUm": -65.68520341113691,
+          "synchronizedClearanceUm": 6.527965863056433
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -6.7509480842467795,
+            -2.000948084246773,
+            4.500948084246795
+          ],
+          "clearanceAtProposedUm": -64.07175488662146,
+          "synchronizedClearanceUm": 6.251324026023899
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -6.751896168493559,
+            -2.001896168493553,
+            4.501896168493574
+          ],
+          "clearanceAtProposedUm": -62.45830636210646,
+          "synchronizedClearanceUm": 5.973665384895977
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -6.7528442527403385,
+            -2.0028442527403327,
+            4.502844252740354
+          ],
+          "clearanceAtProposedUm": -60.84485783759194,
+          "synchronizedClearanceUm": 5.6949896506079
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -6.753792336987118,
+            -2.0037923369871127,
+            4.503792336987134
+          ],
+          "clearanceAtProposedUm": -59.23140931307609,
+          "synchronizedClearanceUm": 5.41529653433901
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -6.754740421233898,
+            -2.0047404212338926,
+            4.504740421233914
+          ],
+          "clearanceAtProposedUm": -57.61796078856025,
+          "synchronizedClearanceUm": 5.134585747503637
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -6.755688505480678,
+            -2.005688505480672,
+            4.505688505480694
+          ],
+          "clearanceAtProposedUm": -56.00451226404603,
+          "synchronizedClearanceUm": 4.8528570017561
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -6.756636589727457,
+            -2.006636589727452,
+            4.506636589727473
+          ],
+          "clearanceAtProposedUm": -54.39106373953049,
+          "synchronizedClearanceUm": 4.570110008991003
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -6.757584673974238,
+            -2.007584673974232,
+            4.507584673974253
+          ],
+          "clearanceAtProposedUm": -52.7776152150148,
+          "synchronizedClearanceUm": 4.2863444813441856
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -6.758532758221018,
+            -2.008532758221012,
+            4.508532758221033
+          ],
+          "clearanceAtProposedUm": -51.16416669049895,
+          "synchronizedClearanceUm": 4.0015601311866495
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -6.759480842467798,
+            -2.009480842467792,
+            4.509480842467813
+          ],
+          "clearanceAtProposedUm": -49.55071816598473,
+          "synchronizedClearanceUm": 3.71575667113165
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -6.760428926714577,
+            -2.010428926714572,
+            4.510428926714592
+          ],
+          "clearanceAtProposedUm": -47.93726964146991,
+          "synchronizedClearanceUm": 3.428933814033676
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -6.761377010961358,
+            -2.0113770109613514,
+            4.511377010961373
+          ],
+          "clearanceAtProposedUm": -46.32382111695422,
+          "synchronizedClearanceUm": 3.141091272984629
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -6.762325095208138,
+            -2.0123250952081313,
+            4.512325095208153
+          ],
+          "clearanceAtProposedUm": -44.710372592438524,
+          "synchronizedClearanceUm": 2.8522287613195854
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -6.7632731794549175,
+            -2.0132731794549112,
+            4.513273179454933
+          ],
+          "clearanceAtProposedUm": -43.09692406792313,
+          "synchronizedClearanceUm": 2.562345992611955
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -6.764221263701697,
+            -2.014221263701691,
+            4.514221263701712
+          ],
+          "clearanceAtProposedUm": -41.48347554340877,
+          "synchronizedClearanceUm": 2.2727128344094822
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -6.7651693479484765,
+            -2.015169347948471,
+            4.5151693479484925
+          ],
+          "clearanceAtProposedUm": -39.87002701889277,
+          "synchronizedClearanceUm": 2.007319798725312
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -6.766117432195257,
+            -2.016117432195251,
+            4.516117432195273
+          ],
+          "clearanceAtProposedUm": -38.25657849437723,
+          "synchronizedClearanceUm": 1.7755259312003804
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -6.767065516442036,
+            -2.0170655164420306,
+            4.517065516442052
+          ],
+          "clearanceAtProposedUm": -36.64312996986256,
+          "synchronizedClearanceUm": 1.5776260019727137
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -6.768013600688816,
+            -2.0180136006888105,
+            4.518013600688832
+          ],
+          "clearanceAtProposedUm": -35.02968144534732,
+          "synchronizedClearanceUm": 1.413875353743817
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -6.768961684935596,
+            -2.0189616849355905,
+            4.518961684935611
+          ],
+          "clearanceAtProposedUm": -33.41623292083187,
+          "synchronizedClearanceUm": 1.2844883457894216
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -6.769909769182377,
+            -2.019909769182371,
+            4.519909769182392
+          ],
+          "clearanceAtProposedUm": -31.802784396315626,
+          "synchronizedClearanceUm": 1.1726348678982919
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -6.770857853429156,
+            -2.020857853429151,
+            4.520857853429171
+          ],
+          "clearanceAtProposedUm": -30.189335871801106,
+          "synchronizedClearanceUm": 1.0597671671650177
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -6.771805937675936,
+            -2.0218059376759308,
+            4.521805937675951
+          ],
+          "clearanceAtProposedUm": -28.575887347286038,
+          "synchronizedClearanceUm": 0.9458756338560713
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -6.772754021922716,
+            -2.0227540219227103,
+            4.522754021922731
+          ],
+          "clearanceAtProposedUm": -26.96243882277066,
+          "synchronizedClearanceUm": 0.8309599207360289
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -6.773702106169496,
+            -2.02370210616949,
+            4.5237021061695115
+          ],
+          "clearanceAtProposedUm": -25.348990298254567,
+          "synchronizedClearanceUm": 0.7150196807859409
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -6.774650190416276,
+            -2.02465019041627,
+            4.524650190416291
+          ],
+          "clearanceAtProposedUm": -23.735541773739662,
+          "synchronizedClearanceUm": 0.5980545672128732
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -6.775598274663055,
+            -2.02559827466305,
+            4.5255982746630705
+          ],
+          "clearanceAtProposedUm": -22.122093249225138,
+          "synchronizedClearanceUm": 0.4800642334408273
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -6.776546358909835,
+            -2.02654635890983,
+            4.526546358909851
+          ],
+          "clearanceAtProposedUm": -20.508644724709445,
+          "synchronizedClearanceUm": 0.36104833311986056
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -6.777494443156615,
+            -2.02749444315661,
+            4.527494443156631
+          ],
+          "clearanceAtProposedUm": -18.895196200194228,
+          "synchronizedClearanceUm": 0.24100652011884957
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -6.778442527403395,
+            -2.0284425274033895,
+            4.528442527403411
+          ],
+          "clearanceAtProposedUm": -17.281747675678762,
+          "synchronizedClearanceUm": 0.11993844852932532
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -6.779390611650174,
+            -2.0293906116501694,
+            4.52939061165019
+          ],
+          "clearanceAtProposedUm": -15.668299151164858,
+          "synchronizedClearanceUm": -0.002156227334973882
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -6.780338695896955,
+            -2.0303386958969494,
+            4.53033869589697
+          ],
+          "clearanceAtProposedUm": -14.054850626647989,
+          "synchronizedClearanceUm": -0.12527785293613744
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -6.781286780143735,
+            -2.0312867801437293,
+            4.53128678014375
+          ],
+          "clearanceAtProposedUm": -12.441402102133177,
+          "synchronizedClearanceUm": -0.2494267735175576
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -6.782234864390515,
+            -2.0322348643905093,
+            4.53223486439053
+          ],
+          "clearanceAtProposedUm": -10.827953577617771,
+          "synchronizedClearanceUm": -0.3746033340980883
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -6.783182948637294,
+            -2.033182948637289,
+            4.533182948637309
+          ],
+          "clearanceAtProposedUm": -9.214505053103421,
+          "synchronizedClearanceUm": -0.5008078794741053
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -6.7841310328840745,
+            -2.0341310328840687,
+            4.53413103288409
+          ],
+          "clearanceAtProposedUm": -7.601056528587025,
+          "synchronizedClearanceUm": -0.6280407542157791
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -6.785079117130855,
+            -2.0350791171308487,
+            4.53507911713087
+          ],
+          "clearanceAtProposedUm": -5.987608004071727,
+          "synchronizedClearanceUm": -0.7563023026770088
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -6.786027201377634,
+            -2.0360272013776286,
+            4.5360272013776495
+          ],
+          "clearanceAtProposedUm": -4.374159479557662,
+          "synchronizedClearanceUm": -0.8855928689840791
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -6.786975285624414,
+            -2.0369752856244085,
+            4.536975285624429
+          ],
+          "clearanceAtProposedUm": -2.7607109550424447,
+          "synchronizedClearanceUm": -1.015912797040742
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -6.787923369871193,
+            -2.0379233698711885,
+            4.537923369871209
+          ],
+          "clearanceAtProposedUm": -1.1472624305265906,
+          "synchronizedClearanceUm": -1.1472624305265906
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "initialPositionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        5.000000000000015
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 78.37140270994543,
+      "rotationChanged": false,
+      "targetPositionMm": [
+        -6.805416950307303,
+        -1.8054169503072972,
+        5.000000000000015
+      ],
+      "initialClearanceAtProposedUm": -78.37140270994539,
+      "finalClearanceUm": -5.318606872581666,
+      "minimumClearanceAlongPathAtProposedUm": -78.37140270994539,
+      "minimumClearanceDuringSynchronizedMotionUm": -5.318606872581666,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -6.749999999999999,
+            -1.7499999999999931,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -78.37140270994539,
+          "synchronizedClearanceUm": 12.328608336276151
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -6.751385423757682,
+            -1.7513854237576756,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -76.58246966742387,
+          "synchronizedClearanceUm": 11.779738534334678
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -6.7527708475153645,
+            -1.7527708475153583,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -74.79353662490318,
+          "synchronizedClearanceUm": 11.086376615667508
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -6.754156271273046,
+            -1.754156271273041,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -73.00460358238149,
+          "synchronizedClearanceUm": 10.394575903930335
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -6.755541695030729,
+            -1.7555416950307234,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -71.21567053986003,
+          "synchronizedClearanceUm": 9.745113148440835
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -6.756927118788412,
+            -1.7569271187884061,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -69.42673749733873,
+          "synchronizedClearanceUm": 9.152282660030469
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -6.758312542546094,
+            -1.7583125425460886,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -67.63780445481687,
+          "synchronizedClearanceUm": 8.617285042549543
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -6.759697966303777,
+            -1.7596979663037713,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -65.84887141229656,
+          "synchronizedClearanceUm": 8.141237376770517
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -6.76108339006146,
+            -1.761083390061454,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -64.05993836977467,
+          "synchronizedClearanceUm": 7.697452343866619
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -6.762468813819143,
+            -1.7624688138191364,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -62.271005327252475,
+          "synchronizedClearanceUm": 7.252512701983886
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -6.763854237576825,
+            -1.7638542375768191,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -60.48207228473137,
+          "synchronizedClearanceUm": 6.806337567737668
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -6.765239661334508,
+            -1.7652396613345016,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -58.692614199980945,
+          "synchronizedClearanceUm": 6.358926348562185
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -6.7666250850921905,
+            -1.7666250850921843,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -56.888386039461466,
+          "synchronizedClearanceUm": 5.910278452221881
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -6.768010508849873,
+            -1.768010508849867,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -55.06645584528722,
+          "synchronizedClearanceUm": 5.460393286807044
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -6.769395932607555,
+            -1.7693959326075495,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -53.23049450453642,
+          "synchronizedClearanceUm": 5.0092702607350486
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -6.770781356365237,
+            -1.7707813563652322,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -51.38324208919869,
+          "synchronizedClearanceUm": 4.556908782749237
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -6.77216678012292,
+            -1.7721667801229146,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -49.528184696076586,
+          "synchronizedClearanceUm": 4.103308261923228
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -6.7735522038806035,
+            -1.7735522038805973,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -47.67238561412637,
+          "synchronizedClearanceUm": 3.6484681076557632
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -6.774937627638286,
+            -1.77493762763828,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -45.81717524458793,
+          "synchronizedClearanceUm": 3.1923877296751817
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -6.776323051395968,
+            -1.7763230513959625,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -43.96217447460921,
+          "synchronizedClearanceUm": 2.7350665380375783
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -6.777708475153651,
+            -1.7777084751536452,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -42.10757531841084,
+          "synchronizedClearanceUm": 2.2765039431271132
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -6.779093898911334,
+            -1.7790938989113279,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -40.268126896119284,
+          "synchronizedClearanceUm": 1.8166993556578008
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -6.7804793226690165,
+            -1.7804793226690103,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -38.42867847382749,
+          "synchronizedClearanceUm": 1.355652186671113
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -6.781864746426699,
+            -1.781864746426693,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -36.58923005153692,
+          "synchronizedClearanceUm": 0.8933618475411135
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -6.783250170184381,
+            -1.7832501701843755,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -34.74978162924491,
+          "synchronizedClearanceUm": 0.4298277499656356
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -6.784635593942064,
+            -1.7846355939420582,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -32.91033320695311,
+          "synchronizedClearanceUm": -0.034950694021411044
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -6.786021017699746,
+            -1.7860210176997409,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -31.0708847846622,
+          "synchronizedClearanceUm": -0.5009740720611278
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -6.787406441457429,
+            -1.7874064414574233,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -29.231436362370268,
+          "synchronizedClearanceUm": -0.9683662439076461
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -6.788791865215112,
+            -1.788791865215106,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -27.39198794007937,
+          "synchronizedClearanceUm": -1.438239823964204
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -6.790177288972795,
+            -1.7901772889727885,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -25.552539517787,
+          "synchronizedClearanceUm": -1.9093602474584357
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -6.791562712730477,
+            -1.7915627127304712,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -23.71309109549597,
+          "synchronizedClearanceUm": -2.38172810020055
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -6.792948136488159,
+            -1.7929481364881539,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -21.87364267320493,
+          "synchronizedClearanceUm": -2.8553439676691794
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -6.794333560245843,
+            -1.7943335602458363,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -20.03419425091338,
+          "synchronizedClearanceUm": -3.3017243029069183
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -6.795718984003526,
+            -1.795718984003519,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -18.194745828621244,
+          "synchronizedClearanceUm": -3.677933463392072
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -6.797104407761207,
+            -1.7971044077612015,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -16.35529740632979,
+          "synchronizedClearanceUm": -3.9824625886929947
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -6.798489831518889,
+            -1.7984898315188842,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -14.515848984038879,
+          "synchronizedClearanceUm": -4.2175901945350525
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -6.799875255276572,
+            -1.7998752552765669,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -12.676400561747506,
+          "synchronizedClearanceUm": -4.435414303430329
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -6.801260679034256,
+            -1.8012606790342494,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -10.836952139455308,
+          "synchronizedClearanceUm": -4.654427366898177
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -6.802646102791938,
+            -1.802646102791932,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -8.997503717164573,
+          "synchronizedClearanceUm": -4.874630043865977
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -6.80403152654962,
+            -1.8040315265496147,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -7.158055294873079,
+          "synchronizedClearanceUm": -5.096022992976846
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -6.805416950307303,
+            -1.8054169503072972,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -5.318606872581666,
+          "synchronizedClearanceUm": -5.318606872581666
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "initialPositionMm": [
+        -4.499999999999997,
+        -5.7499999999999964,
+        5.000000000000015
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 42.976556869689375,
+      "rotationChanged": false,
+      "targetPositionMm": [
+        -4.542976556869687,
+        -5.7499999999999964,
+        5.000000000000015
+      ],
+      "initialClearanceAtProposedUm": -32.48927480211053,
+      "finalClearanceUm": 8.599096358876448,
+      "minimumClearanceAlongPathAtProposedUm": -32.48927480211053,
+      "minimumClearanceDuringSynchronizedMotionUm": 8.599096358876448,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -4.499999999999997,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -32.48927480211053,
+          "synchronizedClearanceUm": 54.4635250273535
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -4.50107441392174,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -31.45495189558896,
+          "synchronizedClearanceUm": 53.274942941742715
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -4.502148827843481,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -30.42792501726836,
+          "synchronizedClearanceUm": 52.08555995532557
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -4.503223241765224,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -29.400898138949298,
+          "synchronizedClearanceUm": 50.8953759059442
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -4.504297655686965,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -28.373871260630306,
+          "synchronizedClearanceUm": 49.70439063159532
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -4.5053720696087085,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -27.346844382310483,
+          "synchronizedClearanceUm": 48.51260397043477
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -4.506446483530451,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -26.31981750399047,
+          "synchronizedClearanceUm": 47.32011909676798
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -4.507520897452192,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -25.292790625670655,
+          "synchronizedClearanceUm": 46.12824009660827
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -4.508595311373935,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -24.265763747350828,
+          "synchronizedClearanceUm": 44.935559223519746
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -4.509669725295677,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -23.238736869031825,
+          "synchronizedClearanceUm": 43.74207631602302
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -4.51074413921742,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -22.211709990712077,
+          "synchronizedClearanceUm": 42.54779121279695
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -4.511818553139162,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -21.18468311239199,
+          "synchronizedClearanceUm": 41.35270375268209
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -4.512892967060903,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -20.15765623407299,
+          "synchronizedClearanceUm": 40.15681377467152
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -4.513967380982646,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -19.130629355753108,
+          "synchronizedClearanceUm": 38.96012111792768
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -4.515041794904388,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -18.10360247743442,
+          "synchronizedClearanceUm": 37.76262562176699
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -4.516116208826131,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -17.07657559911352,
+          "synchronizedClearanceUm": 36.564327125661436
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -4.517190622747873,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -16.04954872079345,
+          "synchronizedClearanceUm": 35.36522546924978
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -4.518265036669614,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -15.022521842475285,
+          "synchronizedClearanceUm": 34.165320492329
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -4.5193394505913576,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -13.995494964154709,
+          "synchronizedClearanceUm": 32.964612034849914
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -4.520413864513099,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -12.968468085836518,
+          "synchronizedClearanceUm": 31.76309993692935
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -4.521488278434842,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -11.941441207515048,
+          "synchronizedClearanceUm": 30.560784038844353
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -4.522562692356584,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -10.914414329196125,
+          "synchronizedClearanceUm": 29.357664181027257
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -4.523637106278326,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -9.887387450876865,
+          "synchronizedClearanceUm": 28.153740204074115
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -4.524711520200069,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -8.860360572556154,
+          "synchronizedClearanceUm": 26.94901194874237
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -4.52578593412181,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -7.833333694237977,
+          "synchronizedClearanceUm": 25.743479255946372
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -4.526860348043553,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -6.80630681591816,
+          "synchronizedClearanceUm": 24.537141966762633
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -4.527934761965295,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -5.779279937597571,
+          "synchronizedClearanceUm": 23.331408180712778
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -4.529009175887037,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -4.752253059278337,
+          "synchronizedClearanceUm": 22.148166358510334
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -4.53008358980878,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -3.7252261809585065,
+          "synchronizedClearanceUm": 20.995731514709128
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -4.531158003730521,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -2.698199302639503,
+          "synchronizedClearanceUm": 19.875196215996233
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -4.532232417652264,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -1.671172424320581,
+          "synchronizedClearanceUm": 18.787672474231325
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -4.533306831574007,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": -0.6441455459999104,
+          "synchronizedClearanceUm": 17.734289156311096
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -4.534381245495748,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 0.38288133232021804,
+          "synchronizedClearanceUm": 16.71410361229934
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -4.535455659417491,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 1.4099082106391538,
+          "synchronizedClearanceUm": 15.701177309373053
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -4.536530073339232,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 2.4369350889589705,
+          "synchronizedClearanceUm": 14.687434253176864
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -4.5376044872609755,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 3.463961967277974,
+          "synchronizedClearanceUm": 13.672874245643056
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -4.538678901182718,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 4.4909888455986176,
+          "synchronizedClearanceUm": 12.657497088847824
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -4.539753315104459,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 5.518015723916727,
+          "synchronizedClearanceUm": 11.643662185079283
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -4.540827729026202,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 6.545042602237614,
+          "synchronizedClearanceUm": 10.629624624292376
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -4.541902142947944,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 7.572069480557444,
+          "synchronizedClearanceUm": 9.614769414835996
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -4.542976556869687,
+            -5.7499999999999964,
+            5.000000000000015
+          ],
+          "clearanceAtProposedUm": 8.599096358876448,
+          "synchronizedClearanceUm": 8.599096358876448
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "initialPositionMm": [
+        -6.749999999999999,
+        -1.7499999999999931,
+        6.500000000000016
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 42.976556869689226,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        -6.774812526677557,
+        -1.7748125266775516,
+        6.475187473322458
+      ],
+      "initialClearanceAtProposedUm": -30.944017334350765,
+      "finalClearanceUm": 15.627951204966307,
+      "minimumClearanceAlongPathAtProposedUm": -30.944017334350765,
+      "minimumClearanceDuringSynchronizedMotionUm": 15.627951204966307,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -6.749999999999999,
+            -1.7499999999999931,
+            6.500000000000016
+          ],
+          "clearanceAtProposedUm": -30.944017334350765,
+          "synchronizedClearanceUm": 65.90052799088686
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -6.750620313166938,
+            -1.750620313166932,
+            6.499379686833077
+          ],
+          "clearanceAtProposedUm": -29.831775718005876,
+          "synchronizedClearanceUm": 64.53754889278527
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -6.7512406263338764,
+            -1.7512406263338711,
+            6.498759373666139
+          ],
+          "clearanceAtProposedUm": -28.714442154948806,
+          "synchronizedClearanceUm": 63.17781151385374
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -6.751860939500816,
+            -1.7518609395008098,
+            6.4981390604991995
+          ],
+          "clearanceAtProposedUm": -27.592034715600718,
+          "synchronizedClearanceUm": 61.82132595442094
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -6.752481252667755,
+            -1.752481252667749,
+            6.49751874733226
+          ],
+          "clearanceAtProposedUm": -26.464574191219857,
+          "synchronizedClearanceUm": 60.46805017759419
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -6.753101565834694,
+            -1.7531015658346878,
+            6.49689843416532
+          ],
+          "clearanceAtProposedUm": -25.332084096499454,
+          "synchronizedClearanceUm": 59.117939758111845
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -6.753721879001633,
+            -1.753721879001627,
+            6.496278120998382
+          ],
+          "clearanceAtProposedUm": -24.194590668661252,
+          "synchronizedClearanceUm": 57.77094790361463
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -6.754342192168572,
+            -1.7543421921685658,
+            6.495657807831443
+          ],
+          "clearanceAtProposedUm": -23.05212286303967,
+          "synchronizedClearanceUm": 56.427025479160264
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -6.754962505335511,
+            -1.754962505335505,
+            6.495037494664504
+          ],
+          "clearanceAtProposedUm": -21.90471234511603,
+          "synchronizedClearanceUm": 55.08612103493444
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -6.755582818502449,
+            -1.7555828185024436,
+            6.494417181497566
+          ],
+          "clearanceAtProposedUm": -20.752393478990648,
+          "synchronizedClearanceUm": 53.74818083717491
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -6.7562031316693885,
+            -1.7562031316693827,
+            6.493796868330627
+          ],
+          "clearanceAtProposedUm": -19.59520331227842,
+          "synchronizedClearanceUm": 52.41314890225152
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -6.756823444836328,
+            -1.7568234448363216,
+            6.4931765551636875
+          ],
+          "clearanceAtProposedUm": -18.433181557450503,
+          "synchronizedClearanceUm": 51.08096703386952
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -6.757443758003266,
+            -1.7574437580032607,
+            6.492556241996749
+          ],
+          "clearanceAtProposedUm": -17.26637056959795,
+          "synchronizedClearanceUm": 49.75157486336159
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -6.758064071170205,
+            -1.7580640711701996,
+            6.491935928829809
+          ],
+          "clearanceAtProposedUm": -16.12368761715428,
+          "synchronizedClearanceUm": 48.42490989300717
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -6.758684384337145,
+            -1.7586843843371387,
+            6.49131561566287
+          ],
+          "clearanceAtProposedUm": -15.002007973653452,
+          "synchronizedClearanceUm": 47.10090754230723
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -6.759304697504083,
+            -1.7593046975040774,
+            6.490695302495932
+          ],
+          "clearanceAtProposedUm": -13.875674613604573,
+          "synchronizedClearanceUm": 45.77950119716558
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -6.759925010671022,
+            -1.7599250106710165,
+            6.490074989328993
+          ],
+          "clearanceAtProposedUm": -12.744731129336,
+          "synchronizedClearanceUm": 44.4606222618937
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -6.760545323837961,
+            -1.7605453238379554,
+            6.489454676162054
+          ],
+          "clearanceAtProposedUm": -11.60922358490156,
+          "synchronizedClearanceUm": 43.144200213943925
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -6.7611656370049005,
+            -1.7611656370048945,
+            6.488834362995115
+          ],
+          "clearanceAtProposedUm": -10.469200480987942,
+          "synchronizedClearanceUm": 41.83016266129018
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -6.761785950171839,
+            -1.7617859501718334,
+            6.488214049828176
+          ],
+          "clearanceAtProposedUm": -9.32471271657622,
+          "synchronizedClearanceUm": 40.518435402371686
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -6.762406263338778,
+            -1.7624062633387725,
+            6.487593736661237
+          ],
+          "clearanceAtProposedUm": -8.175813547429263,
+          "synchronizedClearanceUm": 39.21525285837323
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -6.763026576505717,
+            -1.7630265765057112,
+            6.486973423494297
+          ],
+          "clearanceAtProposedUm": -7.022558541477665,
+          "synchronizedClearanceUm": 37.939471036597766
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -6.763646889672656,
+            -1.7636468896726503,
+            6.486353110327359
+          ],
+          "clearanceAtProposedUm": -5.86500553116919,
+          "synchronizedClearanceUm": 36.693479111019805
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -6.764267202839595,
+            -1.7642672028395892,
+            6.48573279716042
+          ],
+          "clearanceAtProposedUm": -4.703214562880699,
+          "synchronizedClearanceUm": 35.44160365053955
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -6.764887516006534,
+            -1.7648875160065283,
+            6.485112483993481
+          ],
+          "clearanceAtProposedUm": -3.537247843475957,
+          "synchronizedClearanceUm": 34.172108627794216
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -6.765507829173473,
+            -1.7655078291734672,
+            6.484492170826542
+          ],
+          "clearanceAtProposedUm": -2.3671696841223433,
+          "synchronizedClearanceUm": 32.93823186940919
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -6.766128142340412,
+            -1.766128142340406,
+            6.4838718576596035
+          ],
+          "clearanceAtProposedUm": -1.193046441452748,
+          "synchronizedClearanceUm": 31.741503568951057
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -6.766748455507351,
+            -1.766748455507345,
+            6.483251544492664
+          ],
+          "clearanceAtProposedUm": -0.014946456202612418,
+          "synchronizedClearanceUm": 30.573490766289716
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -6.76736876867429,
+            -1.767368768674284,
+            6.482631231325725
+          ],
+          "clearanceAtProposedUm": 1.1670600105663649,
+          "synchronizedClearanceUm": 29.409515482036372
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -6.767989081841228,
+            -1.767989081841223,
+            6.482010918158786
+          ],
+          "clearanceAtProposedUm": 2.3529008435324945,
+          "synchronizedClearanceUm": 28.248256680844893
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -6.768609395008168,
+            -1.768609395008162,
+            6.481390604991847
+          ],
+          "clearanceAtProposedUm": 3.5425021413406075,
+          "synchronizedClearanceUm": 27.089627992313464
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -6.769229708175107,
+            -1.769229708175101,
+            6.480770291824908
+          ],
+          "clearanceAtProposedUm": 4.735788286857679,
+          "synchronizedClearanceUm": 25.933541433461226
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -6.769850021342045,
+            -1.7698500213420398,
+            6.48014997865797
+          ],
+          "clearanceAtProposedUm": 5.932682019315098,
+          "synchronizedClearanceUm": 24.779907491090682
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -6.7704703345089845,
+            -1.7704703345089787,
+            6.479529665491031
+          ],
+          "clearanceAtProposedUm": 7.133104508202521,
+          "synchronizedClearanceUm": 23.628635205707326
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -6.771090647675924,
+            -1.7710906476759178,
+            6.4789093523240915
+          ],
+          "clearanceAtProposedUm": 8.336975428765642,
+          "synchronizedClearanceUm": 22.479632256820263
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -6.771710960842862,
+            -1.7717109608428567,
+            6.478289039157153
+          ],
+          "clearanceAtProposedUm": 9.544213038955998,
+          "synchronizedClearanceUm": 21.332805049469613
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -6.772331274009801,
+            -1.7723312740097958,
+            6.477668725990214
+          ],
+          "clearanceAtProposedUm": 10.754734257700186,
+          "synchronizedClearanceUm": 20.18805880182271
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -6.77295158717674,
+            -1.7729515871767347,
+            6.477048412823274
+          ],
+          "clearanceAtProposedUm": 11.968454744309893,
+          "synchronizedClearanceUm": 19.045297633647632
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -6.773571900343679,
+            -1.7735719003436736,
+            6.476428099656335
+          ],
+          "clearanceAtProposedUm": 13.18528897891014,
+          "synchronizedClearanceUm": 17.904424655534367
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -6.774192213510618,
+            -1.7741922135106125,
+            6.475807786489397
+          ],
+          "clearanceAtProposedUm": 14.405150343708032,
+          "synchronizedClearanceUm": 16.765342058661446
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -6.774812526677557,
+            -1.7748125266775516,
+            6.475187473322458
+          ],
+          "clearanceAtProposedUm": 15.627951204966307,
+          "synchronizedClearanceUm": 15.627951204966307
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "initialPositionMm": [
+        5.000000000000008,
+        -5.4999999999999964,
+        7.000000000000017
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 0,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        5.000000000000008,
+        -5.4999999999999964,
+        7.000000000000017
+      ],
+      "initialClearanceAtProposedUm": -25.931494013088187,
+      "finalClearanceUm": -1.2933816947844516,
+      "minimumClearanceAlongPathAtProposedUm": -25.931494013088187,
+      "minimumClearanceDuringSynchronizedMotionUm": -1.3527349714900234,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -25.931494013088187,
+          "synchronizedClearanceUm": 9.945105251013539
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -25.511127280102556,
+          "synchronizedClearanceUm": 9.257129734940005
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -25.07370153110094,
+          "synchronizedClearanceUm": 8.622577590761175
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -24.619442337108257,
+          "synchronizedClearanceUm": 8.048682430273574
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -24.148591681132853,
+          "synchronizedClearanceUm": 7.536374104012827
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -23.662863655842784,
+          "synchronizedClearanceUm": 7.086464882492737
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -23.166833832131125,
+          "synchronizedClearanceUm": 6.677278162941821
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -22.66089456814843,
+          "synchronizedClearanceUm": 6.276451054732076
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -22.145142020661208,
+          "synchronizedClearanceUm": 5.883633773110921
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -21.619677853512414,
+          "synchronizedClearanceUm": 5.498745734213673
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -21.084609179597166,
+          "synchronizedClearanceUm": 5.121701300007427
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -20.54004849541678,
+          "synchronizedClearanceUm": 4.752409827288234
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -19.98611360828517,
+          "synchronizedClearanceUm": 4.390775723435278
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -19.4229275562678,
+          "synchronizedClearanceUm": 4.008617091974694
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -18.850618520954058,
+          "synchronizedClearanceUm": 3.6300201927363083
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -18.269319733190063,
+          "synchronizedClearanceUm": 3.2588477487711
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -17.67916937191164,
+          "synchronizedClearanceUm": 2.894986268174175
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -17.08031045623009,
+          "synchronizedClearanceUm": 2.5383176454106615
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -16.472890730942062,
+          "synchronizedClearanceUm": 2.1887192548016867
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -15.857062545670555,
+          "synchronizedClearanceUm": 1.8460640500771002
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -15.232982727818696,
+          "synchronizedClearanceUm": 1.510220669822412
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -14.600812449581232,
+          "synchronizedClearanceUm": 1.1810535486549996
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -13.960717089228934,
+          "synchronizedClearanceUm": 0.8584230339224106
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -13.312866086934182,
+          "synchronizedClearanceUm": 0.5421855077008576
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -12.657432795404574,
+          "synchronizedClearanceUm": 0.23219351389278348
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -11.994594325562947,
+          "synchronizedClearanceUm": -0.07170410982191341
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -11.324531387630108,
+          "synchronizedClearanceUm": -0.36966209544584794
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -10.647428127825382,
+          "synchronizedClearanceUm": -0.6618386037580763
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -9.963471961066324,
+          "synchronizedClearanceUm": -0.9312638667655906
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -9.2728533999533,
+          "synchronizedClearanceUm": -1.1337068882311006
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -8.575765880341072,
+          "synchronizedClearanceUm": -1.267023660072138
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -7.872405583875263,
+          "synchronizedClearanceUm": -1.3315167079264774
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -7.162971257803849,
+          "synchronizedClearanceUm": -1.3443311562853966
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -6.447664032393336,
+          "synchronizedClearanceUm": -1.350521958715933
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -5.726687236324128,
+          "synchronizedClearanceUm": -1.3527349714900234
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -5.000246210391619,
+          "synchronizedClearanceUm": -1.3511629775621856
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -4.2685481198609345,
+          "synchronizedClearanceUm": -1.346000421315093
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -3.5318017658395826,
+          "synchronizedClearanceUm": -1.3374432317165788
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -2.7902173959866348,
+          "synchronizedClearanceUm": -1.325688644922179
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -2.0440065149446265,
+          "synchronizedClearanceUm": -1.3109350266760935
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            5.000000000000008,
+            -5.4999999999999964,
+            7.000000000000017
+          ],
+          "clearanceAtProposedUm": -1.2933816947844516,
+          "synchronizedClearanceUm": -1.2933816947844516
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "initialPositionMm": [
+        -6.749999999999999,
+        -2.2499999999999933,
+        7.500000000000017
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 42.9765568696891,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        -6.774812526677557,
+        -2.2748125266775516,
+        7.475187473322459
+      ],
+      "initialClearanceAtProposedUm": -41.071552996513745,
+      "finalClearanceUm": 22.04028493857691,
+      "minimumClearanceAlongPathAtProposedUm": -41.071552996513745,
+      "minimumClearanceDuringSynchronizedMotionUm": 13.900528360018212,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            -6.749999999999999,
+            -2.2499999999999933,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -41.071552996513745,
+          "synchronizedClearanceUm": 13.900528360018212
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            -6.750620313166938,
+            -2.250620313166932,
+            7.499379686833078
+          ],
+          "clearanceAtProposedUm": -39.57979688800533,
+          "synchronizedClearanceUm": 13.986298451327018
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            -6.7512406263338764,
+            -2.251240626333871,
+            7.4987593736661395
+          ],
+          "clearanceAtProposedUm": -38.07942459865566,
+          "synchronizedClearanceUm": 14.079514532515308
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            -6.751860939500816,
+            -2.2518609395008102,
+            7.4981390604992
+          ],
+          "clearanceAtProposedUm": -36.570507280423264,
+          "synchronizedClearanceUm": 14.180095935357128
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            -6.752481252667755,
+            -2.2524812526677493,
+            7.497518747332261
+          ],
+          "clearanceAtProposedUm": -35.05312091878486,
+          "synchronizedClearanceUm": 14.287957214112708
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            -6.753101565834694,
+            -2.253101565834688,
+            7.496898434165321
+          ],
+          "clearanceAtProposedUm": -33.52734630382132,
+          "synchronizedClearanceUm": 14.40300818286372
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            -6.753721879001633,
+            -2.2537218790016267,
+            7.496278120998383
+          ],
+          "clearanceAtProposedUm": -31.99326899484996,
+          "synchronizedClearanceUm": 14.525153959284111
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            -6.754342192168572,
+            -2.2543421921685662,
+            7.495657807831444
+          ],
+          "clearanceAtProposedUm": -30.450979278614806,
+          "synchronizedClearanceUm": 14.654295014833485
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            -6.754962505335511,
+            -2.254962505335505,
+            7.495037494664505
+          ],
+          "clearanceAtProposedUm": -28.900572121051162,
+          "synchronizedClearanceUm": 14.790327231341863
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            -6.755582818502449,
+            -2.255582818502444,
+            7.494417181497567
+          ],
+          "clearanceAtProposedUm": -27.34214711264124,
+          "synchronizedClearanceUm": 14.933141963933366
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            -6.7562031316693885,
+            -2.2562031316693827,
+            7.4937968683306275
+          ],
+          "clearanceAtProposedUm": -25.795607834269497,
+          "synchronizedClearanceUm": 15.08262611024987
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            -6.756823444836328,
+            -2.256823444836322,
+            7.493176555163688
+          ],
+          "clearanceAtProposedUm": -24.24741177471384,
+          "synchronizedClearanceUm": 15.238662185857558
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            -6.757443758003266,
+            -2.257443758003261,
+            7.49255624199675
+          ],
+          "clearanceAtProposedUm": -22.691481978936462,
+          "synchronizedClearanceUm": 15.401128405778222
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            -6.758064071170205,
+            -2.2580640711701996,
+            7.49193592882981
+          ],
+          "clearanceAtProposedUm": -21.127927686458023,
+          "synchronizedClearanceUm": 15.56989877202142
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            -6.758684384337145,
+            -2.2586843843371387,
+            7.491315615662871
+          ],
+          "clearanceAtProposedUm": -19.556862397621224,
+          "synchronizedClearanceUm": 15.7448431669891
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            -6.759304697504083,
+            -2.259304697504078,
+            7.490695302495933
+          ],
+          "clearanceAtProposedUm": -17.97840378915635,
+          "synchronizedClearanceUm": 15.925827452621919
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            -6.759925010671022,
+            -2.2599250106710165,
+            7.490074989328994
+          ],
+          "clearanceAtProposedUm": -16.39267362402962,
+          "synchronizedClearanceUm": 16.112713575126584
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            -6.760545323837961,
+            -2.2605453238379556,
+            7.489454676162055
+          ],
+          "clearanceAtProposedUm": -14.799797655698631,
+          "synchronizedClearanceUm": 16.30535967512184
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            -6.7611656370049005,
+            -2.2611656370048943,
+            7.4888343629951155
+          ],
+          "clearanceAtProposedUm": -13.199905526926791,
+          "synchronizedClearanceUm": 16.503620203010573
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            -6.761785950171839,
+            -2.261785950171834,
+            7.488214049828177
+          ],
+          "clearanceAtProposedUm": -11.593130663339004,
+          "synchronizedClearanceUm": 16.70734603939781
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            -6.762406263338778,
+            -2.2624062633387725,
+            7.487593736661238
+          ],
+          "clearanceAtProposedUm": -9.979610161885718,
+          "synchronizedClearanceUm": 16.916384620329726
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            -6.763026576505717,
+            -2.263026576505711,
+            7.486973423494298
+          ],
+          "clearanceAtProposedUm": -8.359484674431508,
+          "synchronizedClearanceUm": 17.130580067143807
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            -6.763646889672656,
+            -2.2636468896726503,
+            7.48635311032736
+          ],
+          "clearanceAtProposedUm": -6.7328982866456855,
+          "synchronizedClearanceUm": 17.349773320694563
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            -6.764267202839595,
+            -2.2642672028395894,
+            7.485732797160421
+          ],
+          "clearanceAtProposedUm": -5.099998392444402,
+          "synchronizedClearanceUm": 17.57380227971413
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            -6.764887516006534,
+            -2.2648875160065285,
+            7.485112483993482
+          ],
+          "clearanceAtProposedUm": -3.460935564197806,
+          "synchronizedClearanceUm": 17.80250194304902
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            -6.765507829173473,
+            -2.265507829173467,
+            7.484492170826543
+          ],
+          "clearanceAtProposedUm": -1.8158634189371452,
+          "synchronizedClearanceUm": 18.035704555514542
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            -6.766128142340412,
+            -2.266128142340406,
+            7.483871857659604
+          ],
+          "clearanceAtProposedUm": -0.16493848083299734,
+          "synchronizedClearanceUm": 18.27975921869661
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            -6.766748455507351,
+            -2.2667484555073454,
+            7.483251544492665
+          ],
+          "clearanceAtProposedUm": 1.491679959833518,
+          "synchronizedClearanceUm": 18.544942301086962
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            -6.76736876867429,
+            -2.267368768674284,
+            7.482631231325726
+          ],
+          "clearanceAtProposedUm": 3.1538299908915284,
+          "synchronizedClearanceUm": 18.831454181170223
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            -6.767989081841228,
+            -2.267989081841223,
+            7.482010918158787
+          ],
+          "clearanceAtProposedUm": 4.82134722547587,
+          "synchronizedClearanceUm": 19.13935360989986
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            -6.768609395008168,
+            -2.268609395008162,
+            7.481390604991848
+          ],
+          "clearanceAtProposedUm": 6.494064951878426,
+          "synchronizedClearanceUm": 19.46868465726096
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            -6.769229708175107,
+            -2.269229708175101,
+            7.480770291824909
+          ],
+          "clearanceAtProposedUm": 8.171814285785285,
+          "synchronizedClearanceUm": 19.819476567195586
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            -6.769850021342045,
+            -2.26985002134204,
+            7.480149978657971
+          ],
+          "clearanceAtProposedUm": 9.854424324616897,
+          "synchronizedClearanceUm": 20.191743663073147
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            -6.7704703345089845,
+            -2.2704703345089787,
+            7.4795296654910315
+          ],
+          "clearanceAtProposedUm": 11.541722303677567,
+          "synchronizedClearanceUm": 20.582611527881095
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            -6.771090647675924,
+            -2.271090647675918,
+            7.478909352324092
+          ],
+          "clearanceAtProposedUm": 13.23353375380984,
+          "synchronizedClearanceUm": 20.97891297630708
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            -6.771710960842862,
+            -2.271710960842857,
+            7.478289039157154
+          ],
+          "clearanceAtProposedUm": 14.929682660281717,
+          "synchronizedClearanceUm": 21.378856489724317
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            -6.772331274009801,
+            -2.2723312740097956,
+            7.477668725990215
+          ],
+          "clearanceAtProposedUm": 16.629991622596243,
+          "synchronizedClearanceUm": 21.782252784628614
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            -6.77295158717674,
+            -2.2729515871767347,
+            7.477048412823275
+          ],
+          "clearanceAtProposedUm": 18.334282014914137,
+          "synchronizedClearanceUm": 22.19388840161876
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            -6.773571900343679,
+            -2.2735719003436734,
+            7.476428099656336
+          ],
+          "clearanceAtProposedUm": 20.042374146842235,
+          "synchronizedClearanceUm": 22.61611704563867
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            -6.774192213510618,
+            -2.274192213510613,
+            7.475807786489398
+          ],
+          "clearanceAtProposedUm": 21.130090750006097,
+          "synchronizedClearanceUm": 22.540504134827415
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            -6.774812526677557,
+            -2.2748125266775516,
+            7.475187473322459
+          ],
+          "clearanceAtProposedUm": 22.04028493857691,
+          "synchronizedClearanceUm": 22.04028493857691
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "initialPositionMm": [
+        6.750000000000009,
+        -1.9999999999999931,
+        7.500000000000017
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 68.36258895988394,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        6.798339650233011,
+        -2.048339650232996,
+        7.500000000000017
+      ],
+      "initialClearanceAtProposedUm": -68.36258895988412,
+      "finalClearanceUm": 9.891733562811384,
+      "minimumClearanceAlongPathAtProposedUm": -68.36258895988412,
+      "minimumClearanceDuringSynchronizedMotionUm": 5.588896061061588,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            6.750000000000009,
+            -1.9999999999999931,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -68.36258895988412,
+          "synchronizedClearanceUm": 5.588896061061588
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            6.751208491255833,
+            -2.001208491255818,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -66.4420046648919,
+          "synchronizedClearanceUm": 5.648504493845297
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            6.752416982511659,
+            -2.002416982511643,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -64.51453593391875,
+          "synchronizedClearanceUm": 5.713095638581342
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            6.7536254737674835,
+            -2.003625473767468,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -62.58025550398653,
+          "synchronizedClearanceUm": 5.782565781085657
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            6.754833965023309,
+            -2.004833965023293,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -60.63924006402122,
+          "synchronizedClearanceUm": 5.811294996877527
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            6.7560424562791335,
+            -2.0060424562791184,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -58.69157021871368,
+          "synchronizedClearanceUm": 5.819078414858855
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            6.757250947534959,
+            -2.007250947534944,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -56.73733044701328,
+          "synchronizedClearanceUm": 5.831323710905445
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            6.7584594387907835,
+            -2.008459438790769,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -54.77660905528523,
+          "synchronizedClearanceUm": 5.847919238160756
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            6.759667930046609,
+            -2.009667930046594,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -52.809498125146995,
+          "synchronizedClearanceUm": 5.8687499915486345
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            6.7608764213024335,
+            -2.010876421302419,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -50.83609345606305,
+          "synchronizedClearanceUm": 5.8936976869788475
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            6.76208491255826,
+            -2.012084912558244,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -48.856494502726164,
+          "synchronizedClearanceUm": 5.9226408453278285
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            6.763293403814084,
+            -2.013293403814069,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -46.8708043073213,
+          "synchronizedClearanceUm": 5.955454881087271
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            6.76450189506991,
+            -2.014501895069894,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -44.87912942675108,
+          "synchronizedClearanceUm": 5.992012195543003
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            6.765710386325734,
+            -2.015710386325719,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -42.881579854925555,
+          "synchronizedClearanceUm": 6.034285788402658
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            6.76691887758156,
+            -2.016918877581544,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -40.87826894022664,
+          "synchronizedClearanceUm": 6.081741328293889
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            6.768127368837384,
+            -2.0181273688373693,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -38.86931329827422,
+          "synchronizedClearanceUm": 6.132555166387473
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            6.76933586009321,
+            -2.0193358600931943,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -36.854832720127966,
+          "synchronizedClearanceUm": 6.186588620637622
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            6.770544351349034,
+            -2.0205443513490193,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -34.83495007608785,
+          "synchronizedClearanceUm": 6.2437005169475235
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            6.77175284260486,
+            -2.0217528426048443,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -32.8097912152212,
+          "synchronizedClearanceUm": 6.312646850303942
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            6.772961333860684,
+            -2.0229613338606693,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -30.779484860833296,
+          "synchronizedClearanceUm": 6.427726780071548
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            6.77416982511651,
+            -2.0241698251164943,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -28.744162502020373,
+          "synchronizedClearanceUm": 6.592753079925087
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            6.7753783163723345,
+            -2.0253783163723194,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -26.703958281522873,
+          "synchronizedClearanceUm": 6.808110360306119
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            6.77658680762816,
+            -2.0265868076281444,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -24.65900888006935,
+          "synchronizedClearanceUm": 7.074102775167927
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            6.7777952988839845,
+            -2.0277952988839694,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -22.60945339742556,
+          "synchronizedClearanceUm": 7.368866888375837
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            6.77900379013981,
+            -2.0290037901397944,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -20.555433230355312,
+          "synchronizedClearanceUm": 7.666918235268641
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            6.7802122813956345,
+            -2.0302122813956194,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -18.497091947735147,
+          "synchronizedClearanceUm": 7.9680702242723225
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            6.78142077265146,
+            -2.031420772651445,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -16.434575163035973,
+          "synchronizedClearanceUm": 8.272165663192682
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            6.7826292639072845,
+            -2.03262926390727,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -14.36803040442462,
+          "synchronizedClearanceUm": 8.579045536939372
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            6.78383775516311,
+            -2.033837755163095,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -12.29760698270865,
+          "synchronizedClearanceUm": 8.888549148835224
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            6.7850462464189345,
+            -2.03504624641892,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -10.22345585740296,
+          "synchronizedClearanceUm": 9.200514263651419
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            6.78625473767476,
+            -2.036254737674745,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -8.1457295011201,
+          "synchronizedClearanceUm": 9.51477725213607
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            6.787463228930585,
+            -2.03746322893057,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -6.064581762591946,
+          "synchronizedClearanceUm": 9.831173236728016
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            6.788671720186411,
+            -2.038671720186395,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -3.980167728530174,
+          "synchronizedClearanceUm": 10.149536238218083
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            6.789880211442235,
+            -2.03988021144222,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": -1.8926435846186238,
+          "synchronizedClearanceUm": 10.229841715634747
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            6.791088702698061,
+            -2.041088702698045,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 0.19783352414064398,
+          "synchronizedClearanceUm": 10.143330068120365
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            6.792297193953886,
+            -2.0422971939538703,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 2.203343451151639,
+          "synchronizedClearanceUm": 10.05692522953883
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            6.793505685209711,
+            -2.0435056852096953,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 3.7381303061841207,
+          "synchronizedClearanceUm": 9.97063423371523
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            6.794714176465536,
+            -2.0447141764655203,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 5.274374245997653,
+          "synchronizedClearanceUm": 9.88461151596398
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            6.795922667721361,
+            -2.0459226677213453,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 6.8120631698911405,
+          "synchronizedClearanceUm": 9.830677986644506
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            6.797131158977186,
+            -2.0471311589771704,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 8.351186212256229,
+          "synchronizedClearanceUm": 9.833037519658928
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            6.798339650233011,
+            -2.048339650232996,
+            7.500000000000017
+          ],
+          "clearanceAtProposedUm": 9.891733562811384,
+          "synchronizedClearanceUm": 9.891733562811384
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "initialPositionMm": [
+        4.500000000000007,
+        -5.7499999999999964,
+        8.000000000000018
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 45.9924942805669,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        4.545992494280574,
+        -5.7499999999999964,
+        8.000000000000018
+      ],
+      "initialClearanceAtProposedUm": -45.992494280566895,
+      "finalClearanceUm": 16.40399811036458,
+      "minimumClearanceAlongPathAtProposedUm": -45.992494280566895,
+      "minimumClearanceDuringSynchronizedMotionUm": 16.40399811036458,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            4.500000000000007,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -45.992494280566895,
+          "synchronizedClearanceUm": 39.66277423402278
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            4.5011498123570215,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -44.62704483062496,
+          "synchronizedClearanceUm": 38.83030169655682
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            4.502299624714036,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -43.24994992009753,
+          "synchronizedClearanceUm": 38.0086315412136
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            4.50344943707105,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -41.866490653663924,
+          "synchronizedClearanceUm": 37.197741298488566
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            4.504599249428064,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -40.48580440940003,
+          "synchronizedClearanceUm": 36.397602392630866
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            4.505749061785078,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -39.09343861052082,
+          "synchronizedClearanceUm": 35.608180120150394
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            4.506898874142093,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -37.689419122120874,
+          "synchronizedClearanceUm": 34.82943363600669
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            4.508048686499106,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -36.27377795834164,
+          "synchronizedClearanceUm": 34.06131594763894
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            4.509198498856121,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -34.84655329319309,
+          "synchronizedClearanceUm": 33.30377391687219
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            4.510348311213135,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -33.40778946349433,
+          "synchronizedClearanceUm": 32.556748269789544
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            4.511498123570149,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -31.95753696384889,
+          "synchronizedClearanceUm": 31.82017361461894
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            4.512647935927164,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -30.4958524336096,
+          "synchronizedClearanceUm": 31.093741929727422
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            4.513797748284177,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -29.022798635822237,
+          "synchronizedClearanceUm": 30.377330425865622
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            4.5149475606411915,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -27.538444428095236,
+          "synchronizedClearanceUm": 29.671134640408706
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            4.516097372998206,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -26.042864725423513,
+          "synchronizedClearanceUm": 28.97506492959714
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            4.51724718535522,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -24.536140455024167,
+          "synchronizedClearanceUm": 28.2890257429021
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            4.518396997712234,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -23.01835850314655,
+          "synchronizedClearanceUm": 27.61291568897936
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            4.519546810069249,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -21.48961165401923,
+          "synchronizedClearanceUm": 26.946627609403937
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            4.520696622426263,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -19.949998520944987,
+          "synchronizedClearanceUm": 26.2900486601109
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            4.521846434783276,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -18.39962346968717,
+          "synchronizedClearanceUm": 25.64306040038676
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            4.5229962471402905,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -16.838596534252947,
+          "synchronizedClearanceUm": 25.005538889277396
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            4.524146059497305,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -15.267033325229582,
+          "synchronizedClearanceUm": 24.385040714940526
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            4.525295871854319,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -13.685054930811827,
+          "synchronizedClearanceUm": 23.797363053439962
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            4.526445684211333,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -12.092787810727806,
+          "synchronizedClearanceUm": 23.243298615481987
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            4.527595496568348,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -10.490363683224082,
+          "synchronizedClearanceUm": 22.72316253610959
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            4.5287453089253615,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -8.877919405359656,
+          "synchronizedClearanceUm": 22.237247975372437
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            4.529895121282375,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -7.25559684679784,
+          "synchronizedClearanceUm": 21.78582472547484
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            4.53104493363939,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -5.623542757370092,
+          "synchronizedClearanceUm": 21.369137876955733
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            4.532194745996404,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -3.981908628655919,
+          "synchronizedClearanceUm": 20.984219614456382
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            4.533344558353418,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -2.3308505498419696,
+          "synchronizedClearanceUm": 20.571058101899965
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            4.534494370710433,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -0.6705290581626955,
+          "synchronizedClearanceUm": 20.153415439946734
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            4.535644183067447,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 0.9988910157957248,
+          "synchronizedClearanceUm": 19.744064853472235
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            4.5367939954244605,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 2.6772407076219,
+          "synchronizedClearanceUm": 19.342837757225332
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            4.537943807781475,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 4.3643470831049065,
+          "synchronizedClearanceUm": 18.949561573499302
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            4.539093620138489,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 6.06003340646811,
+          "synchronizedClearanceUm": 18.56405989994242
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            4.540243432495503,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 7.764119312434853,
+          "synchronizedClearanceUm": 18.186152681269327
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            4.541393244852518,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 9.476420981829557,
+          "synchronizedClearanceUm": 17.815656384531735
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            4.5425430572095316,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 11.19675132032409,
+          "synchronizedClearanceUm": 17.452384177562152
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            4.543692869566546,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 12.924920140045849,
+          "synchronizedClearanceUm": 17.09614611030643
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            4.54484268192356,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 14.660734343622462,
+          "synchronizedClearanceUm": 16.74674929864275
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            4.545992494280574,
+            -5.7499999999999964,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 16.40399811036458,
+          "synchronizedClearanceUm": 16.40399811036458
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "initialPositionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        8.000000000000018
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 78.57584684587646,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        6.8055615141422034,
+        -1.8055615141421877,
+        8.000000000000018
+      ],
+      "initialClearanceAtProposedUm": -78.57584684587637,
+      "finalClearanceUm": 3.366149780454974,
+      "minimumClearanceAlongPathAtProposedUm": -78.57584684587637,
+      "minimumClearanceDuringSynchronizedMotionUm": 3.366149780454974,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            6.750000000000009,
+            -1.7499999999999931,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -78.57584684587637,
+          "synchronizedClearanceUm": 12.1254329879128
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            6.751389037853563,
+            -1.751389037853548,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -76.51469451355993,
+          "synchronizedClearanceUm": 11.726475488852518
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            6.752778075707118,
+            -1.7527780757071028,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -74.4480319612061,
+          "synchronizedClearanceUm": 11.387591787661915
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            6.754167113560673,
+            -1.7541671135606576,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -72.37590755369035,
+          "synchronizedClearanceUm": 11.103288738358586
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            6.755556151414227,
+            -1.7555561514142124,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -70.29837276320598,
+          "synchronizedClearanceUm": 10.827658052656512
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            6.756945189267783,
+            -1.7569451892677674,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -68.21548214842566,
+          "synchronizedClearanceUm": 10.551363142104522
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            6.758334227121337,
+            -1.7583342271213223,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -66.14504675999203,
+          "synchronizedClearanceUm": 10.274421909772368
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            6.759723264974892,
+            -1.7597232649748773,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -64.06958349405168,
+          "synchronizedClearanceUm": 9.996852083756043
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            6.761112302828447,
+            -1.761112302828432,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -61.98896402830204,
+          "synchronizedClearanceUm": 9.718671200229041
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            6.762501340682002,
+            -1.7625013406819867,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -59.90324598062926,
+          "synchronizedClearanceUm": 9.439896586650859
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            6.763890378535557,
+            -1.7638903785355418,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -57.81248984724144,
+          "synchronizedClearanceUm": 9.163479222116695
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            6.765279416389112,
+            -1.7652794163890966,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -55.716758964716405,
+          "synchronizedClearanceUm": 8.886944689804258
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            6.766668454242667,
+            -1.7666684542426516,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -53.61611946815509,
+          "synchronizedClearanceUm": 8.609868793845296
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            6.768057492096222,
+            -1.7680574920962064,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -51.5106402454818,
+          "synchronizedClearanceUm": 8.332267897831889
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            6.769446529949777,
+            -1.7694465299497613,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -49.40039288796101,
+          "synchronizedClearanceUm": 8.054158075337476
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            6.770835567803331,
+            -1.770835567803316,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -47.28545163699999,
+          "synchronizedClearanceUm": 7.77555509449233
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            6.772224605656887,
+            -1.772224605656871,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -45.165893327309874,
+          "synchronizedClearanceUm": 7.496474402895735
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            6.7736136435104415,
+            -1.7736136435104257,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -43.04179732653001,
+          "synchronizedClearanceUm": 7.216931112887428
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            6.775002681363996,
+            -1.7750026813639808,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -40.91324547138607,
+          "synchronizedClearanceUm": 6.936939987238643
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            6.776391719217552,
+            -1.7763917192175356,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -38.780322000526304,
+          "synchronizedClearanceUm": 6.656515425246089
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            6.777780757071106,
+            -1.7777807570710904,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -36.64310657997363,
+          "synchronizedClearanceUm": 6.37567144929164
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            6.779169794924661,
+            -1.7791697949246452,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -34.50111148735964,
+          "synchronizedClearanceUm": 6.094421691868788
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            6.780558832778216,
+            -1.7805588327782,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -32.35500520132664,
+          "synchronizedClearanceUm": 5.812779383125114
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            6.781947870631771,
+            -1.781947870631755,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -30.204881342959414,
+          "synchronizedClearanceUm": 5.530757338903568
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            6.7833369084853254,
+            -1.78333690848531,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -28.050835131071935,
+          "synchronizedClearanceUm": 5.248367949345879
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            6.784725946338881,
+            -1.7847259463388647,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -25.89296372286824,
+          "synchronizedClearanceUm": 4.965623168066334
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            6.786114984192435,
+            -1.7861149841924198,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -23.728690896043855,
+          "synchronizedClearanceUm": 4.682534501884871
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            6.787504022045989,
+            -1.7875040220459746,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -21.55073012594559,
+          "synchronizedClearanceUm": 4.399113001188454
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            6.788893059899545,
+            -1.7888930598995294,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -19.35931882796471,
+          "synchronizedClearanceUm": 4.12471624246588
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            6.790282097753099,
+            -1.7902820977530842,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -17.15511646297069,
+          "synchronizedClearanceUm": 3.910935817015671
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            6.791671135606655,
+            -1.791671135606639,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -14.976042339316969,
+          "synchronizedClearanceUm": 3.766216269973844
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            6.793060173460209,
+            -1.793060173460194,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -13.145781389237701,
+          "synchronizedClearanceUm": 3.6910543569108882
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            6.794449211313764,
+            -1.794449211313749,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -11.314671581202182,
+          "synchronizedClearanceUm": 3.652041867445476
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            6.7958382491673195,
+            -1.7958382491673037,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -9.482700500381247,
+          "synchronizedClearanceUm": 3.6128644390956817
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            6.797227287020874,
+            -1.7972272870208585,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -7.649856227215303,
+          "synchronizedClearanceUm": 3.574723001880401
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            6.798616324874429,
+            -1.7986163248744134,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -5.816127344991634,
+          "synchronizedClearanceUm": 3.540293808912065
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            6.800005362727984,
+            -1.8000053627279682,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -3.9815029467248637,
+          "synchronizedClearanceUm": 3.505720104737505
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            6.801394400581539,
+            -1.8013944005815232,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -2.145972641320323,
+          "synchronizedClearanceUm": 3.4710107866229727
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            6.802783438435093,
+            -1.802783438435078,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": -0.3095265590456606,
+          "synchronizedClearanceUm": 3.4361741972615
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            6.804172476288649,
+            -1.804172476288633,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 1.527844643720689,
+          "synchronizedClearanceUm": 3.4012181209379544
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            6.8055615141422034,
+            -1.8055615141421877,
+            8.000000000000018
+          ],
+          "clearanceAtProposedUm": 3.366149780454974,
+          "synchronizedClearanceUm": 3.366149780454974
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "initialPositionMm": [
+        6.750000000000009,
+        -1.7499999999999931,
+        9.500000000000018
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 21.48827843484475,
+      "rotationChanged": false,
+      "targetPositionMm": [
+        6.765194507397312,
+        -1.7651945073972963,
+        9.500000000000018
+      ],
+      "initialClearanceAtProposedUm": -27.41222205685666,
+      "finalClearanceUm": -7.616170396622488,
+      "minimumClearanceAlongPathAtProposedUm": -27.41222205685666,
+      "minimumClearanceDuringSynchronizedMotionUm": -7.616170396622488,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            6.750000000000009,
+            -1.7499999999999931,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -27.41222205685666,
+          "synchronizedClearanceUm": 70.04875009209462
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            6.750379862684941,
+            -1.7503798626849256,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -26.917320765350464,
+          "synchronizedClearanceUm": 68.22145377644904
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            6.750759725369874,
+            -1.7507597253698584,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -26.422419473844894,
+          "synchronizedClearanceUm": 66.39325840309608
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            6.751139588054806,
+            -1.7511395880547909,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -25.927518182338922,
+          "synchronizedClearanceUm": 64.56416413060475
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            6.751519450739739,
+            -1.7515194507397234,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -25.432616890832936,
+          "synchronizedClearanceUm": 62.59672761465339
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            6.751899313424671,
+            -1.7518993134246559,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -24.93771559932754,
+          "synchronizedClearanceUm": 60.60162263134172
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            6.752279176109604,
+            -1.7522791761095884,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -24.442814307821553,
+          "synchronizedClearanceUm": 58.60569136473999
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            6.752659038794536,
+            -1.7526590387945211,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -23.94791301631577,
+          "synchronizedClearanceUm": 56.60893401446566
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            6.753038901479469,
+            -1.7530389014794536,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -23.453011724810015,
+          "synchronizedClearanceUm": 54.61135078033168
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            6.753418764164402,
+            -1.7534187641643864,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -22.95811043330403,
+          "synchronizedClearanceUm": 52.61294186234113
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            6.753798626849335,
+            -1.7537986268493189,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -22.463209141797865,
+          "synchronizedClearanceUm": 50.61370746069433
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            6.754178489534267,
+            -1.7541784895342516,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -21.96830785029246,
+          "synchronizedClearanceUm": 48.61364777578137
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            6.7545583522192,
+            -1.754558352219184,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -21.473406558785907,
+          "synchronizedClearanceUm": 46.61276300818595
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            6.754938214904132,
+            -1.7549382149041166,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -20.978505267280315,
+          "synchronizedClearanceUm": 44.61105335868673
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            6.755318077589065,
+            -1.7553180775890491,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -20.48360397577472,
+          "synchronizedClearanceUm": 42.608522545765766
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            6.755697940273997,
+            -1.7556979402739818,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -19.988702684268585,
+          "synchronizedClearanceUm": 40.605169469174214
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            6.75607780295893,
+            -1.7560778029589144,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -19.49380139276318,
+          "synchronizedClearanceUm": 38.600992110597524
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            6.756457665643862,
+            -1.7564576656438469,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -18.99890010125683,
+          "synchronizedClearanceUm": 36.59599067158242
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            6.756837528328796,
+            -1.7568375283287796,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -18.503998809751224,
+          "synchronizedClearanceUm": 34.59016535387116
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            6.757217391013728,
+            -1.757217391013712,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -18.009097518245063,
+          "synchronizedClearanceUm": 32.5835163593975
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            6.75759725369866,
+            -1.7575972536986446,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -17.51419622674005,
+          "synchronizedClearanceUm": 30.57604389028961
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            6.757977116383593,
+            -1.7579771163835771,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -17.019294935233674,
+          "synchronizedClearanceUm": 28.567748148868933
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            6.758356979068525,
+            -1.7583569790685099,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -16.524393643728676,
+          "synchronizedClearanceUm": 26.55862933764737
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            6.758736841753458,
+            -1.7587368417534424,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -16.02949235222212,
+          "synchronizedClearanceUm": 24.548687659334135
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            6.75911670443839,
+            -1.759116704438375,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -15.53459106071615,
+          "synchronizedClearanceUm": 22.53792331682823
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            6.759496567123323,
+            -1.7594965671233076,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -15.039689769210556,
+          "synchronizedClearanceUm": 20.52633651322282
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            6.759876429808255,
+            -1.7598764298082403,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -14.54478847770476,
+          "synchronizedClearanceUm": 18.51415377953676
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            6.760256292493189,
+            -1.7602562924931728,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -14.049887186198434,
+          "synchronizedClearanceUm": 16.517563158218806
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            6.760636155178121,
+            -1.7606361551781056,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -13.554985894692448,
+          "synchronizedClearanceUm": 14.547610900831815
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            6.761016017863054,
+            -1.7610160178630379,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -13.060084603187235,
+          "synchronizedClearanceUm": 12.605909196962338
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            6.761395880547986,
+            -1.7613958805479704,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -12.565183311681263,
+          "synchronizedClearanceUm": 10.69417593047626
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            6.761775743232919,
+            -1.761775743232903,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -12.070282020174531,
+          "synchronizedClearanceUm": 8.814240221068678
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            6.762155605917851,
+            -1.7621556059178356,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -11.575380728669725,
+          "synchronizedClearanceUm": 6.968047776776003
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            6.762535468602784,
+            -1.7625354686027683,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -11.080479437162966,
+          "synchronizedClearanceUm": 5.14712060329662
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            6.762915331287716,
+            -1.7629153312877008,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -10.585578145658147,
+          "synchronizedClearanceUm": 3.326481707562607
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            6.763295193972649,
+            -1.7632951939726336,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -10.090676854150818,
+          "synchronizedClearanceUm": 1.5049464178459393
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            6.763675056657582,
+            -1.7636750566575659,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -9.595775562646201,
+          "synchronizedClearanceUm": -0.31748510765672605
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            6.764054919342515,
+            -1.7640549193424986,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -9.100874271140432,
+          "synchronizedClearanceUm": -2.1408127105477073
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            6.764434782027447,
+            -1.764434782027431,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -8.605972979634243,
+          "synchronizedClearanceUm": -3.9650362322327837
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            6.76481464471238,
+            -1.7648146447123638,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -8.111071688128677,
+          "synchronizedClearanceUm": -5.790155513921873
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            6.765194507397312,
+            -1.7651945073972963,
+            9.500000000000018
+          ],
+          "clearanceAtProposedUm": -7.616170396622488,
+          "synchronizedClearanceUm": -7.616170396622488
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "initialPositionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        10.00000000000002
+      ],
+      "proposedRotationDeg": 1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 0,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        4.500000000000007,
+        -5.9999999999999964,
+        10.00000000000002
+      ],
+      "initialClearanceAtProposedUm": -24.212255486774847,
+      "finalClearanceUm": 4.360336161930614,
+      "minimumClearanceAlongPathAtProposedUm": -24.212255486774847,
+      "minimumClearanceDuringSynchronizedMotionUm": 3.511981436145651,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -24.212255486774847,
+          "synchronizedClearanceUm": 4.165141128588482
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -23.690035057471125,
+          "synchronizedClearanceUm": 4.919233985033848
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -23.149870146883465,
+          "synchronizedClearanceUm": 5.679319370069017
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -22.592098110264924,
+          "synchronizedClearanceUm": 6.4452305823804705
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -22.01717691255202,
+          "synchronizedClearanceUm": 7.216796895877282
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -21.425573572215594,
+          "synchronizedClearanceUm": 7.993843675994168
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -20.817762662074433,
+          "synchronizedClearanceUm": 8.776192502047396
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -20.194224881029587,
+          "synchronizedClearanceUm": 8.592335965924272
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -19.555445701032667,
+          "synchronizedClearanceUm": 8.045853849018503
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -18.901914092355167,
+          "synchronizedClearanceUm": 7.507571839836681
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -18.234121328922715,
+          "synchronizedClearanceUm": 6.977390067194064
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -17.552559874470308,
+          "synchronizedClearanceUm": 6.4552034380662295
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -16.857722349284398,
+          "synchronizedClearanceUm": 5.952224815560591
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -16.150999115052667,
+          "synchronizedClearanceUm": 5.550360765972868
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -15.435952800759207,
+          "synchronizedClearanceUm": 5.266430337275011
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -14.713049303985095,
+          "synchronizedClearanceUm": 5.089342014796155
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -13.982465211718598,
+          "synchronizedClearanceUm": 4.935748906141087
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -13.244381409037718,
+          "synchronizedClearanceUm": 4.788713798965745
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -12.498982930740558,
+          "synchronizedClearanceUm": 4.648080560626814
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -11.746458807309194,
+          "synchronizedClearanceUm": 4.530772696515468
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -10.987001905406668,
+          "synchronizedClearanceUm": 4.423436916479106
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -10.220808763240752,
+          "synchronizedClearanceUm": 4.321956634696888
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -9.448079421063715,
+          "synchronizedClearanceUm": 4.226159057316576
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -8.669017247123577,
+          "synchronizedClearanceUm": 4.135867825363465
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -7.883828759386264,
+          "synchronizedClearanceUm": 4.050903169914837
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -7.092723443336777,
+          "synchronizedClearanceUm": 3.9710820715375204
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -6.295913566237016,
+          "synchronizedClearanceUm": 3.896218423700003
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -5.493613988143228,
+          "synchronizedClearanceUm": 3.8261231998447083
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -4.686041970052016,
+          "synchronizedClearanceUm": 3.760604623819264
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -3.8734169795479447,
+          "synchronizedClearanceUm": 3.6994683433328857
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -3.0559604942764707,
+          "synchronizedClearanceUm": 3.642517606122829
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -2.233895803658903,
+          "synchronizedClearanceUm": 3.5895534385017824
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -1.4074478091591613,
+          "synchronizedClearanceUm": 3.540374825928674
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": -0.5768428235255053,
+          "synchronizedClearanceUm": 3.511981436145651
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 0.25769163066182116,
+          "synchronizedClearanceUm": 3.5803234899035683
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 1.0959270227537423,
+          "synchronizedClearanceUm": 3.7469386974729297
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 1.9376340157362386,
+          "synchronizedClearanceUm": 4.014467828063214
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 2.7825826675280245,
+          "synchronizedClearanceUm": 4.342457307465028
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 3.6305426314957305,
+          "synchronizedClearanceUm": 4.672055524046554
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 4.481283355859135,
+          "synchronizedClearanceUm": 5.0028331405075015
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            4.500000000000007,
+            -5.9999999999999964,
+            10.00000000000002
+          ],
+          "clearanceAtProposedUm": 4.360336161930614,
+          "synchronizedClearanceUm": 4.360336161930614
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "initialPositionMm": [
+        6.750000000000009,
+        -2.2499999999999933,
+        10.50000000000002
+      ],
+      "proposedRotationDeg": -1,
+      "escapeOutcome": "escapable",
+      "escapeReason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+      "displacementUm": 42.9765568696895,
+      "rotationChanged": true,
+      "targetPositionMm": [
+        6.780389014794616,
+        -2.2803890147945998,
+        10.50000000000002
+      ],
+      "initialClearanceAtProposedUm": -40.39623243119491,
+      "finalClearanceUm": 19.670394044015673,
+      "minimumClearanceAlongPathAtProposedUm": -40.39623243119491,
+      "minimumClearanceDuringSynchronizedMotionUm": 16.620556198820967,
+      "pathWithinToleranceAtProposed": false,
+      "synchronizedMotionWithinTolerance": true,
+      "path": [
+        {
+          "t": 0,
+          "positionMm": [
+            6.750000000000009,
+            -2.2499999999999933,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -40.39623243119491,
+          "synchronizedClearanceUm": 16.849664688152867
+        },
+        {
+          "t": 0.025,
+          "positionMm": [
+            6.750759725369874,
+            -2.2507597253698584,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -39.01319829124228,
+          "synchronizedClearanceUm": 16.80070160584062
+        },
+        {
+          "t": 0.05,
+          "positionMm": [
+            6.751519450739739,
+            -2.251519450739724,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -37.6265401698133,
+          "synchronizedClearanceUm": 16.758003625900894
+        },
+        {
+          "t": 0.075,
+          "positionMm": [
+            6.752279176109604,
+            -2.252279176109589,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -36.23663207003359,
+          "synchronizedClearanceUm": 16.721467016879885
+        },
+        {
+          "t": 0.1,
+          "positionMm": [
+            6.753038901479469,
+            -2.2530389014794543,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -34.83896894027383,
+          "synchronizedClearanceUm": 16.690383628493233
+        },
+        {
+          "t": 0.125,
+          "positionMm": [
+            6.753798626849335,
+            -2.253798626849319,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -33.43363184703993,
+          "synchronizedClearanceUm": 16.665058000701386
+        },
+        {
+          "t": 0.15,
+          "positionMm": [
+            6.7545583522192,
+            -2.2545583522191843,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -32.02070625931444,
+          "synchronizedClearanceUm": 16.645535593873152
+        },
+        {
+          "t": 0.175,
+          "positionMm": [
+            6.755318077589065,
+            -2.2553180775890493,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -30.60028200437284,
+          "synchronizedClearanceUm": 16.631695261631236
+        },
+        {
+          "t": 0.2,
+          "positionMm": [
+            6.75607780295893,
+            -2.256077802958915,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -29.172453217653224,
+          "synchronizedClearanceUm": 16.623411833424154
+        },
+        {
+          "t": 0.225,
+          "positionMm": [
+            6.756837528328796,
+            -2.25683752832878,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -27.737318286644065,
+          "synchronizedClearanceUm": 16.620556198820967
+        },
+        {
+          "t": 0.25,
+          "positionMm": [
+            6.75759725369866,
+            -2.257597253698645,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -26.294979788942786,
+          "synchronizedClearanceUm": 16.622995397450275
+        },
+        {
+          "t": 0.275,
+          "positionMm": [
+            6.758356979068525,
+            -2.2583569790685103,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -24.845544424461657,
+          "synchronizedClearanceUm": 16.63059271453191
+        },
+        {
+          "t": 0.3,
+          "positionMm": [
+            6.75911670443839,
+            -2.259116704438375,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -23.389122941931284,
+          "synchronizedClearanceUm": 16.643207781764623
+        },
+        {
+          "t": 0.325,
+          "positionMm": [
+            6.759876429808255,
+            -2.2598764298082403,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -21.925830059748126,
+          "synchronizedClearanceUm": 16.660696683539477
+        },
+        {
+          "t": 0.35,
+          "positionMm": [
+            6.760636155178121,
+            -2.2606361551781053,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -20.45578438131464,
+          "synchronizedClearanceUm": 16.682912068191886
+        },
+        {
+          "t": 0.375,
+          "positionMm": [
+            6.761395880547986,
+            -2.261395880547971,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -18.9791083049802,
+          "synchronizedClearanceUm": 16.709703264215978
+        },
+        {
+          "t": 0.4,
+          "positionMm": [
+            6.762155605917851,
+            -2.262155605917836,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -17.495927928718977,
+          "synchronizedClearanceUm": 16.740916401215497
+        },
+        {
+          "t": 0.425,
+          "positionMm": [
+            6.762915331287716,
+            -2.2629153312877013,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -16.00637294971554,
+          "synchronizedClearanceUm": 16.77639453536685
+        },
+        {
+          "t": 0.45,
+          "positionMm": [
+            6.763675056657582,
+            -2.2636750566575663,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -14.510576558989078,
+          "synchronizedClearanceUm": 16.815977779217356
+        },
+        {
+          "t": 0.475,
+          "positionMm": [
+            6.764434782027447,
+            -2.2644347820274318,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -13.008675331280706,
+          "synchronizedClearanceUm": 16.859503435577565
+        },
+        {
+          "t": 0.5,
+          "positionMm": [
+            6.765194507397312,
+            -2.2651945073972968,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -11.500809110361876,
+          "synchronizedClearanceUm": 16.90680613527956
+        },
+        {
+          "t": 0.525,
+          "positionMm": [
+            6.765954232767177,
+            -2.2659542327671613,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -9.987120889966763,
+          "synchronizedClearanceUm": 16.957717978540167
+        },
+        {
+          "t": 0.55,
+          "positionMm": [
+            6.766713958137043,
+            -2.266713958137027,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -8.467756690581002,
+          "synchronizedClearanceUm": 17.01206867970082
+        },
+        {
+          "t": 0.575,
+          "positionMm": [
+            6.767473683506908,
+            -2.267473683506892,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -6.9428654322861805,
+          "synchronizedClearanceUm": 17.069685715059368
+        },
+        {
+          "t": 0.6,
+          "positionMm": [
+            6.768233408876773,
+            -2.2682334088767573,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -5.412598803910789,
+          "synchronizedClearanceUm": 17.13039447353109
+        },
+        {
+          "t": 0.625,
+          "positionMm": [
+            6.768993134246638,
+            -2.2689931342466223,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -3.8771111287241466,
+          "synchronizedClearanceUm": 17.19401840987413
+        },
+        {
+          "t": 0.65,
+          "positionMm": [
+            6.769752859616503,
+            -2.2697528596164878,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -2.3365592269086357,
+          "synchronizedClearanceUm": 17.26037920017421
+        },
+        {
+          "t": 0.675,
+          "positionMm": [
+            6.770512584986369,
+            -2.2705125849863528,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": -0.7911022750930032,
+          "synchronizedClearanceUm": 17.329296899323577
+        },
+        {
+          "t": 0.7,
+          "positionMm": [
+            6.771272310356234,
+            -2.271272310356218,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 0.7590983368194925,
+          "synchronizedClearanceUm": 17.40059680646853
+        },
+        {
+          "t": 0.725,
+          "positionMm": [
+            6.772032035726099,
+            -2.272032035726083,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 2.313879151227556,
+          "synchronizedClearanceUm": 17.488634448330522
+        },
+        {
+          "t": 0.75,
+          "positionMm": [
+            6.772791761095964,
+            -2.2727917610959483,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 3.873074790578212,
+          "synchronizedClearanceUm": 17.60688670832434
+        },
+        {
+          "t": 0.775,
+          "positionMm": [
+            6.773551486465829,
+            -2.2735514864658133,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 5.436518106962057,
+          "synchronizedClearanceUm": 17.755633606082878
+        },
+        {
+          "t": 0.8,
+          "positionMm": [
+            6.774311211835694,
+            -2.2743112118356783,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 7.004040333322351,
+          "synchronizedClearanceUm": 17.93512963124791
+        },
+        {
+          "t": 0.825,
+          "positionMm": [
+            6.775070937205559,
+            -2.2750709372055438,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 8.575471235949735,
+          "synchronizedClearanceUm": 18.145602812293866
+        },
+        {
+          "t": 0.85,
+          "positionMm": [
+            6.775830662575424,
+            -2.275830662575409,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 10.150639268022974,
+          "synchronizedClearanceUm": 18.387253902526865
+        },
+        {
+          "t": 0.875,
+          "positionMm": [
+            6.776590387945289,
+            -2.2765903879452742,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 11.729371723879837,
+          "synchronizedClearanceUm": 18.65476819010281
+        },
+        {
+          "t": 0.9,
+          "positionMm": [
+            6.777350113315155,
+            -2.2773501133151393,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 13.311494893752533,
+          "synchronizedClearanceUm": 18.91837245029158
+        },
+        {
+          "t": 0.925,
+          "positionMm": [
+            6.77810983868502,
+            -2.2781098386850043,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 14.896834218667657,
+          "synchronizedClearanceUm": 19.10386059198515
+        },
+        {
+          "t": 0.95,
+          "positionMm": [
+            6.778869564054885,
+            -2.2788695640548693,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 16.485214445268838,
+          "synchronizedClearanceUm": 19.29114993183877
+        },
+        {
+          "t": 0.975,
+          "positionMm": [
+            6.77962928942475,
+            -2.2796292894247348,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 18.07645978022307,
+          "synchronizedClearanceUm": 19.480055984733095
+        },
+        {
+          "t": 1,
+          "positionMm": [
+            6.780389014794616,
+            -2.2803890147945998,
+            10.50000000000002
+          ],
+          "clearanceAtProposedUm": 19.670394044015673,
+          "synchronizedClearanceUm": 19.670394044015673
+        }
+      ]
+    }
+  ],
+  "positiveControl": {
+    "case": 2,
+    "initialPositionMm": [
+      -6.749999999999999,
+      -1.9999999999999931,
+      4.500000000000014
+    ],
+    "proposedRotationDeg": 1,
+    "escapeDisplacementUm": 65.68520341113661,
+    "withoutBlocker": "Displaceable debris",
+    "blockerTrials": [
+      {
+        "halfSizeMm": 0.05,
+        "initialBlockerClearanceUm": 111.1710292157086,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      },
+      {
+        "halfSizeMm": 0.1,
+        "initialBlockerClearanceUm": 76.48974586552642,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      },
+      {
+        "halfSizeMm": 0.15,
+        "initialBlockerClearanceUm": 42.87586951328838,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      },
+      {
+        "halfSizeMm": 0.25,
+        "initialBlockerClearanceUm": -18.451219023972655,
+        "classification": "Geometric obstruction",
+        "escape": "geometrically-blocked",
+        "reason": "The contact normals exclude every infinitesimal translation and rotation, so the particle is geometrically blocked."
+      },
+      {
+        "halfSizeMm": 0.4,
+        "initialBlockerClearanceUm": -101.61949426400717,
+        "classification": "Geometric obstruction",
+        "escape": "geometrically-blocked",
+        "reason": "The contact normals exclude every infinitesimal translation and rotation, so the particle is geometrically blocked."
+      }
+    ],
+    "enclosureTrials": [
+      {
+        "gapMm": 0.01,
+        "initialClearanceUm": 34.01123877847662,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      },
+      {
+        "gapMm": 0.03,
+        "initialClearanceUm": 54.01092540705671,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      },
+      {
+        "gapMm": 0.06,
+        "initialClearanceUm": 84.0111538418578,
+        "classification": "Displaceable debris",
+        "escape": "escapable",
+        "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface."
+      }
+    ],
+    "withBlocker": null,
+    "blockerRemoved": "Displaceable debris"
+  },
+  "collective": [
+    {
+      "requested": 1,
+      "placed": 1,
+      "initialOverlap": false,
+      "positionsMm": [
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.500000000000014
+        ]
+      ],
+      "results": [
+        {
+          "rotationDeg": 1,
+          "classification": "Displaceable debris",
+          "candidates": 1,
+          "particleClassifications": {
+            "Displaceable debris": 1
+          },
+          "stallsMotor": false
+        },
+        {
+          "rotationDeg": -1,
+          "classification": "Free",
+          "candidates": 1,
+          "particleClassifications": {
+            "Free": 1
+          },
+          "stallsMotor": false
+        }
+      ]
+    },
+    {
+      "requested": 2,
+      "placed": 2,
+      "initialOverlap": false,
+      "positionsMm": [
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.180000000000014
+        ]
+      ],
+      "results": [
+        {
+          "rotationDeg": 1,
+          "classification": "Displaceable debris",
+          "candidates": 2,
+          "particleClassifications": {
+            "Displaceable debris": 1,
+            "Free": 1
+          },
+          "stallsMotor": false
+        },
+        {
+          "rotationDeg": -1,
+          "classification": "Free",
+          "candidates": 2,
+          "particleClassifications": {
+            "Free": 2
+          },
+          "stallsMotor": false
+        }
+      ]
+    },
+    {
+      "requested": 5,
+      "placed": 5,
+      "initialOverlap": false,
+      "positionsMm": [
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.180000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.8200000000000145
+        ],
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.8200000000000145
+        ]
+      ],
+      "results": [
+        {
+          "rotationDeg": 1,
+          "classification": "Displaceable debris",
+          "candidates": 4,
+          "particleClassifications": {
+            "Displaceable debris": 1,
+            "Free": 3
+          },
+          "stallsMotor": false
+        },
+        {
+          "rotationDeg": -1,
+          "classification": "Free",
+          "candidates": 4,
+          "particleClassifications": {
+            "Free": 4
+          },
+          "stallsMotor": false
+        }
+      ]
+    },
+    {
+      "requested": 10,
+      "placed": 8,
+      "initialOverlap": false,
+      "positionsMm": [
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.180000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.8200000000000145
+        ],
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.8200000000000145
+        ],
+        [
+          -6.429999999999999,
+          -2.319999999999993,
+          4.500000000000014
+        ],
+        [
+          -6.429999999999999,
+          -2.319999999999993,
+          4.8200000000000145
+        ],
+        [
+          -6.429999999999999,
+          -1.9999999999999931,
+          4.8200000000000145
+        ]
+      ],
+      "results": [
+        {
+          "rotationDeg": 1,
+          "classification": "Displaceable debris",
+          "candidates": 4,
+          "particleClassifications": {
+            "Displaceable debris": 1,
+            "Free": 3
+          },
+          "stallsMotor": false
+        },
+        {
+          "rotationDeg": -1,
+          "classification": "Free",
+          "candidates": 4,
+          "particleClassifications": {
+            "Free": 4
+          },
+          "stallsMotor": false
+        }
+      ]
+    },
+    {
+      "requested": 20,
+      "placed": 8,
+      "initialOverlap": false,
+      "positionsMm": [
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.180000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.500000000000014
+        ],
+        [
+          -6.749999999999999,
+          -2.319999999999993,
+          4.8200000000000145
+        ],
+        [
+          -6.749999999999999,
+          -1.9999999999999931,
+          4.8200000000000145
+        ],
+        [
+          -6.429999999999999,
+          -2.319999999999993,
+          4.500000000000014
+        ],
+        [
+          -6.429999999999999,
+          -2.319999999999993,
+          4.8200000000000145
+        ],
+        [
+          -6.429999999999999,
+          -1.9999999999999931,
+          4.8200000000000145
+        ]
+      ],
+      "results": [
+        {
+          "rotationDeg": 1,
+          "classification": "Displaceable debris",
+          "candidates": 4,
+          "particleClassifications": {
+            "Displaceable debris": 1,
+            "Free": 3
+          },
+          "stallsMotor": false
+        },
+        {
+          "rotationDeg": -1,
+          "classification": "Free",
+          "candidates": 4,
+          "particleClassifications": {
+            "Free": 4
+          },
+          "stallsMotor": false
+        }
+      ]
+    }
+  ]
+}

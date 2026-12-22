@@ -1,0 +1,67 @@
+{
+  "pair": "Crowned - Loose Fit",
+  "model": "off",
+  "pellets": 15,
+  "debris": 100,
+  "seed": 1,
+  "pelletCollider": "spheres-38",
+  "phase": "finished",
+  "incomplete": false,
+  "wallS": 20.216457583000004,
+  "runtime": "20.2 s",
+  "simulatedTimeS": 3.000000000000169,
+  "peakMotorTorqueMicroNm": 455.0386194681326,
+  "peakTotalResistanceMicroNm": 17.9869386488741,
+  "peakHeuristicResistanceMicroNm": 0,
+  "peakBudgetMicroNm": 0,
+  "peakRapierResidualMicroNm": 17.9869386488741,
+  "peakConfinedFragments": 0,
+  "peakInvalidCandidates": 0,
+  "finalAngleDeg": 179.99682856545252,
+  "commandedAngleDeg": 180,
+  "stalls": 0,
+  "torqueLimitedStall": false,
+  "singlePelletSuccess": "0/1",
+  "debrisCleared": 62,
+  "debrisOutcomes": {
+    "debrisOutlet": 46,
+    "rewardOutlet": 16,
+    "interface": 23,
+    "hopper": 5,
+    "invalid": 10
+  },
+  "outletCounts": {
+    "reward_outlet": {
+      "pellets": 0,
+      "debris": 16
+    },
+    "lower_slot": {
+      "pellets": 0,
+      "debris": 15
+    },
+    "upper_slot": {
+      "pellets": 0,
+      "debris": 19
+    },
+    "outside_outlet_openings": {
+      "pellets": 0,
+      "debris": 12
+    }
+  },
+  "heuristic": null,
+  "heuristicQueryMs": 0,
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 5000,
+    "durationS": 2.500000000000002,
+    "meanResistanceNm": 0.000004163653602823671,
+    "percentile95ResistanceNm": 0.0000066135842481272685,
+    "resistingWorkJ": 0.00001569911550330355,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0,
+    "confinedFragmentExposureFragmentS": null,
+    "confinedFragmentExposureDefinition": "Available when the experimental debris resistance is enabled.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  }
+}

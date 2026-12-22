@@ -1,0 +1,8 @@
+compound-38-s1   pellet min 3.46 p10 5.28 p50 7.79 p90 9.88 max 11.51 | debris min -241.64 p50 4.69 | pellet audit max 101 um over50 388 inside 0 | debris max 2274 inside 203 | settle 19.6s
+compound-38-s2   pellet min 3.58 p10 5.21 p50 7.86 p90 9.61 max 10.72 | debris min -110.05 p50 4.28 | pellet audit max 120 um over50 403 inside 0 | debris max 2652 inside 146 | settle 19.3s
+compound-8-s1    pellet min 3.19 p10 4.99 p50 7.55 p90 9.82 max 10.75 | debris min -36.32 p50 4.84 | pellet audit max 123 um over50 622 inside 0 | debris max 2359 inside 136 | settle 12.7s
+compound-8-s2    pellet min 3.23 p10 5.02 p50 7.55 p90 9.37 max 10.97 | debris min 2.11 p50 4.78 | pellet audit max 126 um over50 559 inside 0 | debris max 630 inside 177 | settle 12.8s
+default-38-s1    pellet min 3.29 p10 5.27 p50 7.83 p90 9.90 max 11.20 | debris min -1.07 p50 5.10 | pellet audit max 93 um over50 259 inside 0 | debris max 2306 inside 114 | settle 98.0s
+default-38-s2    pellet min 3.48 p10 5.17 p50 7.93 p90 9.74 max 11.48 | debris min 1.91 p50 5.08 | pellet audit max 91 um over50 336 inside 0 | debris max 2254 inside 156 | settle 95.7s
+default-8-s1     pellet min 3.21 p10 4.87 p50 7.64 p90 9.59 max 10.22 | debris min 2.10 p50 4.95 | pellet audit max 123 um over50 467 inside 0 | debris max 415 inside 139 | settle 17.9s
+default-8-s2     pellet min 3.32 p10 4.99 p50 7.59 p90 9.41 max 10.98 | debris min 2.07 p50 4.41 | pellet audit max 115 um over50 408 inside 0 | debris max 853 inside 185 | settle 17.4s

@@ -1,0 +1,51 @@
+{
+  "rapierPoseAtPreviousDrumUm": 10.699481079114662,
+  "rapierPoseAtProposedDrumUm": 10.699481079114662,
+  "samples": [
+    {
+      "fraction": 0,
+      "jointPenetrationUm": 9.999131801891805,
+      "rapierPoseAtPreviousDrumUm": 9.999131801891805
+    },
+    {
+      "fraction": 0.125,
+      "jointPenetrationUm": 10.087035347170348,
+      "rapierPoseAtPreviousDrumUm": 10.087035347170348
+    },
+    {
+      "fraction": 0.25,
+      "jointPenetrationUm": 10.174836630933864,
+      "rapierPoseAtPreviousDrumUm": 10.174836630933864
+    },
+    {
+      "fraction": 0.375,
+      "jointPenetrationUm": 10.262535441974862,
+      "rapierPoseAtPreviousDrumUm": 10.262535441974862
+    },
+    {
+      "fraction": 0.5,
+      "jointPenetrationUm": 10.350131569825917,
+      "rapierPoseAtPreviousDrumUm": 10.350131569825917
+    },
+    {
+      "fraction": 0.625,
+      "jointPenetrationUm": 10.437624804764264,
+      "rapierPoseAtPreviousDrumUm": 10.437624804764264
+    },
+    {
+      "fraction": 0.75,
+      "jointPenetrationUm": 10.52501493781347,
+      "rapierPoseAtPreviousDrumUm": 10.52501493781347
+    },
+    {
+      "fraction": 0.875,
+      "jointPenetrationUm": 10.612301760746883,
+      "rapierPoseAtPreviousDrumUm": 10.612301760746883
+    },
+    {
+      "fraction": 1,
+      "jointPenetrationUm": 10.699485066085844,
+      "rapierPoseAtPreviousDrumUm": 10.699485066085844
+    }
+  ]
+}

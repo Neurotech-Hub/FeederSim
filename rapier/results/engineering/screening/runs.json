@@ -1,0 +1,356 @@
+[
+  {
+    "design": "Failure Mode",
+    "pellets": 150,
+    "debris": 100,
+    "seed": 1,
+    "cycles": 1,
+    "pelletCollider": "spheres-38",
+    "timestepS": 0.000125,
+    "wallTimeS": 1257.931256333,
+    "singlePelletSuccess": "1/1",
+    "dispensingEfficiency": 1,
+    "misses": 0,
+    "doubleDispenses": 0,
+    "pocketOccupancy": [
+      2
+    ],
+    "motorTravelDegPerSuccessfulReward": 179.98547915630704,
+    "debrisRecovery": "0/100",
+    "debrisRecoveryMassMg": 0,
+    "rewardContamination": 3,
+    "rewardContaminationMassMg": 0.02959444230119466,
+    "interfaceRetention": 10,
+    "interfaceRetentionMassMg": 1.1268785100408096,
+    "retainedInHopper": 71,
+    "invalidDebris": 16,
+    "invalidDebrisMassMg": 1.445040164699394,
+    "debrisBySize": [
+      {
+        "rangeMm": [
+          0,
+          0.6
+        ],
+        "total": 30,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 3,
+            "massMg": 0.02959444230119466
+          },
+          "interface": {
+            "count": 3,
+            "massMg": 0.050837646956500476
+          },
+          "hopper": {
+            "count": 16,
+            "massMg": 0.30493003223900594
+          },
+          "invalid": {
+            "count": 8,
+            "massMg": 0.1288006003140462
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          0.6,
+          1
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 5,
+            "massMg": 0.32283648470662807
+          },
+          "hopper": {
+            "count": 24,
+            "massMg": 3.477656797931709
+          },
+          "invalid": {
+            "count": 6,
+            "massMg": 0.49436212148380576
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          1,
+          1.5
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 2,
+            "massMg": 0.7532043783776812
+          },
+          "hopper": {
+            "count": 31,
+            "massMg": 11.434540062889955
+          },
+          "invalid": {
+            "count": 2,
+            "massMg": 0.8218774429015417
+          }
+        }
+      }
+    ],
+    "exceededLimit": true,
+    "runtime": ">120 s"
+  },
+  {
+    "design": "Crowned - Loose Fit",
+    "pellets": 150,
+    "debris": 100,
+    "seed": 1,
+    "cycles": 1,
+    "pelletCollider": "spheres-38",
+    "timestepS": 0.0005,
+    "wallTimeS": 475.50492875,
+    "singlePelletSuccess": "1/1",
+    "dispensingEfficiency": 1,
+    "misses": 0,
+    "doubleDispenses": 0,
+    "pocketOccupancy": [
+      1
+    ],
+    "motorTravelDegPerSuccessfulReward": 179.93509736058473,
+    "debrisRecovery": "24/100",
+    "debrisRecoveryMassMg": 3.165015063838227,
+    "rewardContamination": 10,
+    "rewardContaminationMassMg": 0.2174107959034139,
+    "interfaceRetention": 12,
+    "interfaceRetentionMassMg": 2.2176853492782618,
+    "retainedInHopper": 38,
+    "invalidDebris": 16,
+    "invalidDebrisMassMg": 2.470694725448335,
+    "debrisBySize": [
+      {
+        "rangeMm": [
+          0,
+          0.6
+        ],
+        "total": 30,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 10,
+            "massMg": 0.1561317273758678
+          },
+          "rewardOutlet": {
+            "count": 8,
+            "massMg": 0.12102694043079659
+          },
+          "interface": {
+            "count": 1,
+            "massMg": 0.026059637324683544
+          },
+          "hopper": {
+            "count": 5,
+            "massMg": 0.12200440280206065
+          },
+          "invalid": {
+            "count": 6,
+            "massMg": 0.0889400138773387
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          0.6,
+          1
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 8,
+            "massMg": 0.961548054336875
+          },
+          "rewardOutlet": {
+            "count": 2,
+            "massMg": 0.0963838554726173
+          },
+          "interface": {
+            "count": 7,
+            "massMg": 0.6726806416877437
+          },
+          "hopper": {
+            "count": 13,
+            "massMg": 1.8425384760547994
+          },
+          "invalid": {
+            "count": 5,
+            "massMg": 0.7217043765701074
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          1,
+          1.5
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 6,
+            "massMg": 2.047335282125484
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 4,
+            "massMg": 1.5189450702658347
+          },
+          "hopper": {
+            "count": 20,
+            "massMg": 7.78329119677697
+          },
+          "invalid": {
+            "count": 5,
+            "massMg": 1.660050335000889
+          }
+        }
+      }
+    ],
+    "exceededLimit": true,
+    "runtime": ">120 s"
+  },
+  {
+    "design": "Crowned - Loose Heavy",
+    "pellets": 150,
+    "debris": 100,
+    "seed": 1,
+    "cycles": 1,
+    "pelletCollider": "spheres-38",
+    "timestepS": 0.0005,
+    "wallTimeS": 593.637935417,
+    "singlePelletSuccess": "1/1",
+    "dispensingEfficiency": 1,
+    "misses": 0,
+    "doubleDispenses": 0,
+    "pocketOccupancy": [
+      1
+    ],
+    "motorTravelDegPerSuccessfulReward": 179.9428377146135,
+    "debrisRecovery": "29/100",
+    "debrisRecoveryMassMg": 4.843872711786318,
+    "rewardContamination": 3,
+    "rewardContaminationMassMg": 0.12349168098573785,
+    "interfaceRetention": 13,
+    "interfaceRetentionMassMg": 1.112989108980844,
+    "retainedInHopper": 45,
+    "invalidDebris": 10,
+    "invalidDebrisMassMg": 0.9654002021245313,
+    "debrisBySize": [
+      {
+        "rangeMm": [
+          0,
+          0.6
+        ],
+        "total": 30,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 12,
+            "massMg": 0.18958920534102705
+          },
+          "rewardOutlet": {
+            "count": 2,
+            "massMg": 0.048533609962227595
+          },
+          "interface": {
+            "count": 5,
+            "massMg": 0.056305670822556914
+          },
+          "hopper": {
+            "count": 7,
+            "massMg": 0.1465534164243398
+          },
+          "invalid": {
+            "count": 4,
+            "massMg": 0.07318081926059591
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          0.6,
+          1
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 7,
+            "massMg": 0.8367060555485859
+          },
+          "rewardOutlet": {
+            "count": 1,
+            "massMg": 0.07495807102351025
+          },
+          "interface": {
+            "count": 7,
+            "massMg": 0.8270508552075025
+          },
+          "hopper": {
+            "count": 16,
+            "massMg": 2.196595799778893
+          },
+          "invalid": {
+            "count": 4,
+            "massMg": 0.3595446225636507
+          }
+        }
+      },
+      {
+        "rangeMm": [
+          1,
+          1.5
+        ],
+        "total": 35,
+        "outcomes": {
+          "debrisOutlet": {
+            "count": 10,
+            "massMg": 3.8175774508967057
+          },
+          "rewardOutlet": {
+            "count": 0,
+            "massMg": 0
+          },
+          "interface": {
+            "count": 1,
+            "massMg": 0.22963258295078448
+          },
+          "hopper": {
+            "count": 22,
+            "massMg": 8.429737090021403
+          },
+          "invalid": {
+            "count": 2,
+            "massMg": 0.5326747603002846
+          }
+        }
+      }
+    ],
+    "exceededLimit": true,
+    "runtime": ">120 s"
+  }
+]

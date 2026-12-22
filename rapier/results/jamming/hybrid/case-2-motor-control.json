@@ -1,0 +1,2336 @@
+{
+  "locked": {
+    "condition": "locked fragment",
+    "predictedLimitDeg": 0.219573974609375,
+    "initialClearanceUm": 6.527965863056433,
+    "maximumPenetrationUm": 9.998999999978503,
+    "maximumFragmentDisplacementUm": 0.0002778589754599974,
+    "finalFragmentPositionMm": [
+      -6.750000175088644,
+      -2.0000000949949026,
+      4.4999998062849045
+    ],
+    "maximumForwardAngleDeg": 0.1056859394366902,
+    "holdAngleRangeDeg": [
+      0.10628129951624662,
+      0.21957245985652585
+    ],
+    "holdMaximumPenetrationUm": 9.998999999978503,
+    "minimumAngleDuringReverseDeg": -0.5485692108045771,
+    "finalAngleDeg": -0.19044126312384607,
+    "constrainedSteps": 1058,
+    "obstructionDurationS": 0.13224999999999998,
+    "obstructionFlagAtEnd": false,
+    "events": [
+      {
+        "type": "obstruction detected",
+        "timeS": 0.129,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985491397,
+        "proposedAngleDeg": 0.2196506431484119,
+        "penetrationUm": 9.99899999985718,
+        "motorTorqueMicroNm": 262.83277054939435
+      },
+      {
+        "type": "obstruction released",
+        "timeS": 0.26125,
+        "phase": "reverse",
+        "durationS": 0.13224999999999998,
+        "commandedAngleDeg": 0.9987500000000019,
+        "actualAngleDeg": 0.21941961750888306,
+        "penetrationUm": 9.987474841689933,
+        "motorTorqueMicroNm": -984.6527894465027
+      }
+    ],
+    "maximumMotorTorqueMicroNm": 1967.8442848914844,
+    "torqueLimitMicroNm": 34300,
+    "timeAtTorqueLimitS": 0,
+    "wallTimeS": 3.2601233749999996,
+    "samples": [
+      {
+        "timeS": 0.000125,
+        "phase": "forward",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 0.00019356784872632486,
+        "proposedAngleDeg": 0.00019356784872632486,
+        "motorTorqueMicroNm": 1256.6370614359173,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.005,
+        "phase": "forward",
+        "commandedAngleDeg": 0.4387499999999999,
+        "actualAngleDeg": 0.05131137527537282,
+        "proposedAngleDeg": 0.05131137527537282,
+        "motorTorqueMicroNm": 1365.5112059837666,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.01,
+        "phase": "forward",
+        "commandedAngleDeg": 0.8887499999999998,
+        "actualAngleDeg": 0.09893469394761834,
+        "proposedAngleDeg": 0.09893469394761834,
+        "motorTorqueMicroNm": 1452.719063710858,
+        "penetrationUm": 0.9112778307692739,
+        "proposedPenetrationUm": 0.9112778307692739,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.015,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.11126496693720811,
+        "proposedAngleDeg": 0.11126496693720811,
+        "motorTorqueMicroNm": 294.59123723034764,
+        "penetrationUm": 1.8392949441400144,
+        "proposedPenetrationUm": 1.8392949441400144,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.02,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.11705142150998017,
+        "proposedAngleDeg": 0.11705142150998017,
+        "motorTorqueMicroNm": 292.7900303265165,
+        "penetrationUm": 2.274867877634693,
+        "proposedPenetrationUm": 2.274867877634693,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.025,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.1227455012413777,
+        "proposedAngleDeg": 0.1227455012413777,
+        "motorTorqueMicroNm": 291.00692954477523,
+        "penetrationUm": 2.7035280042900207,
+        "proposedPenetrationUm": 2.7035280042900207,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.03,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.12834713472093376,
+        "proposedAngleDeg": 0.12834713472093376,
+        "motorTorqueMicroNm": 289.3399563730057,
+        "penetrationUm": 3.12526797986018,
+        "proposedPenetrationUm": 3.12526797986018,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.035,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.13384744745341778,
+        "proposedAngleDeg": 0.13384744745341778,
+        "motorTorqueMicroNm": 287.7031070896533,
+        "penetrationUm": 3.539417626205002,
+        "proposedPenetrationUm": 3.539417626205002,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.04,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.13925835679964865,
+        "proposedAngleDeg": 0.13925835679964865,
+        "motorTorqueMicroNm": 286.0496118917906,
+        "penetrationUm": 3.946872306095797,
+        "proposedPenetrationUm": 3.946872306095797,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.045,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.14457862958014026,
+        "proposedAngleDeg": 0.14457862958014026,
+        "motorTorqueMicroNm": 284.439480541984,
+        "penetrationUm": 4.347537337011235,
+        "proposedPenetrationUm": 4.347537337011235,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.05,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.14981763775868695,
+        "proposedAngleDeg": 0.14981763775868695,
+        "motorTorqueMicroNm": 282.79749452834096,
+        "penetrationUm": 4.742116802588479,
+        "proposedPenetrationUm": 4.742116802588479,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.055,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.1549692897867928,
+        "proposedAngleDeg": 0.1549692897867928,
+        "motorTorqueMicroNm": 281.2411872636906,
+        "penetrationUm": 5.130150263138778,
+        "proposedPenetrationUm": 5.130150263138778,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.06,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.1600399452423171,
+        "proposedAngleDeg": 0.1600399452423171,
+        "motorTorqueMicroNm": 279.6981528879496,
+        "penetrationUm": 5.512115114174714,
+        "proposedPenetrationUm": 5.512115114174714,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.065,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.16502721869839174,
+        "proposedAngleDeg": 0.16502721869839174,
+        "motorTorqueMicroNm": 278.1939938893713,
+        "penetrationUm": 5.887830107794982,
+        "proposedPenetrationUm": 5.887830107794982,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.07,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.16993716532751407,
+        "proposedAngleDeg": 0.16993716532751407,
+        "motorTorqueMicroNm": 276.66997090784594,
+        "penetrationUm": 6.257749910745918,
+        "proposedPenetrationUm": 6.257749910745918,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.075,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.17476661025446272,
+        "proposedAngleDeg": 0.17476661025446272,
+        "motorTorqueMicroNm": 275.19105370781483,
+        "penetrationUm": 6.621633877647586,
+        "proposedPenetrationUm": 6.621633877647586,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.08,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.17951999683017716,
+        "proposedAngleDeg": 0.17951999683017716,
+        "motorTorqueMicroNm": 273.7509320327801,
+        "penetrationUm": 6.979815388663953,
+        "proposedPenetrationUm": 6.979815388663953,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.085,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.18419652243316428,
+        "proposedAngleDeg": 0.18419652243316428,
+        "motorTorqueMicroNm": 272.27130271788394,
+        "penetrationUm": 7.332232606354402,
+        "proposedPenetrationUm": 7.332232606354402,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.09,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.18879819142633888,
+        "proposedAngleDeg": 0.18879819142633888,
+        "motorTorqueMicroNm": 270.9046260273147,
+        "penetrationUm": 7.679035251824699,
+        "proposedPenetrationUm": 7.679035251824699,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.095,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.19332685002420555,
+        "proposedAngleDeg": 0.19332685002420555,
+        "motorTorqueMicroNm": 269.51268346630786,
+        "penetrationUm": 8.020361193399552,
+        "proposedPenetrationUm": 8.020361193399552,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.1,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.19770440783088422,
+        "proposedAngleDeg": 0.19770440783088422,
+        "motorTorqueMicroNm": 269.1948422853245,
+        "penetrationUm": 8.35032285874568,
+        "proposedPenetrationUm": 8.35032285874568,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.105,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.20169744476189594,
+        "proposedAngleDeg": 0.20169744476189594,
+        "motorTorqueMicroNm": 268.05698420919197,
+        "penetrationUm": 8.651321741831252,
+        "proposedPenetrationUm": 8.651321741831252,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.11,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.20559975767675087,
+        "proposedAngleDeg": 0.20559975767675087,
+        "motorTorqueMicroNm": 266.91488708415517,
+        "penetrationUm": 8.945500901701047,
+        "proposedPenetrationUm": 8.945500901701047,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.115,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.20940811344431398,
+        "proposedAngleDeg": 0.20940811344431398,
+        "motorTorqueMicroNm": 265.8118557407368,
+        "penetrationUm": 9.232615262068204,
+        "proposedPenetrationUm": 9.232615262068204,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.12,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21313929792507755,
+        "proposedAngleDeg": 0.21313929792507755,
+        "motorTorqueMicroNm": 264.7374105090278,
+        "penetrationUm": 9.513929102194624,
+        "proposedPenetrationUm": 9.513929102194624,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.125,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.2167898797026509,
+        "proposedAngleDeg": 0.2167898797026509,
+        "motorTorqueMicroNm": 263.71136390400113,
+        "penetrationUm": 9.789182611657576,
+        "proposedPenetrationUm": 9.789182611657576,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.13,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.135,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.14,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.145,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.15,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.155,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.16,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.165,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.17,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.17500000000000002,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.18,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.185,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.19,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.195,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.2,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.20500000000000002,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.21,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.215,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.22,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.225,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.23,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.23500000000000001,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.24,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.245,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.25,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.255,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.26,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 0.21957245985652585,
+        "proposedAngleDeg": 0.21959742888701286,
+        "motorTorqueMicroNm": 272.4206043024125,
+        "penetrationUm": 9.998999999978503,
+        "proposedPenetrationUm": 10.000882805722119,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": true
+      },
+      {
+        "timeS": 0.265,
+        "phase": "reverse",
+        "commandedAngleDeg": 0.661249999999999,
+        "actualAngleDeg": 0.1179372048485026,
+        "proposedAngleDeg": 0.1179372048485026,
+        "motorTorqueMicroNm": -440.5017332740468,
+        "penetrationUm": 2.3415485228762325,
+        "proposedPenetrationUm": 2.3415485228762325,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.27,
+        "phase": "reverse",
+        "commandedAngleDeg": 0.2112499999999988,
+        "actualAngleDeg": -0.18117678248258526,
+        "proposedAngleDeg": -0.18117678248258526,
+        "motorTorqueMicroNm": -155.95307858527642,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.275,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.4841768025578041,
+        "proposedAngleDeg": -0.4841768025578041,
+        "motorTorqueMicroNm": 638.1099682126334,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.28,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.5485689440033737,
+        "proposedAngleDeg": -0.5485689440033737,
+        "motorTorqueMicroNm": 194.81205824674745,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.28500000000000003,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.518986385829671,
+        "proposedAngleDeg": -0.518986385829671,
+        "motorTorqueMicroNm": 49.51877559520958,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.29,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.46483118526815087,
+        "proposedAngleDeg": -0.46483118526815087,
+        "motorTorqueMicroNm": 3.156086279365849,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.295,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.40832871675338295,
+        "proposedAngleDeg": -0.40832871675338295,
+        "motorTorqueMicroNm": -10.526702655862437,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.3,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.3561125010593612,
+        "proposedAngleDeg": -0.3561125010593612,
+        "motorTorqueMicroNm": -13.557432877819831,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.305,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.30972389913213993,
+        "proposedAngleDeg": -0.30972389913213993,
+        "motorTorqueMicroNm": -13.241196665133442,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.31,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.2690968364951765,
+        "proposedAngleDeg": -0.2690968364951765,
+        "motorTorqueMicroNm": -11.986762522518017,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.315,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.2337048370810092,
+        "proposedAngleDeg": -0.2337048370810092,
+        "motorTorqueMicroNm": -10.571770180364245,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.32,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.20293616165927755,
+        "proposedAngleDeg": -0.20293616165927755,
+        "motorTorqueMicroNm": -9.234038621159277,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.32225,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": -0.19044126312384607,
+        "proposedAngleDeg": -0.19044126312384607,
+        "motorTorqueMicroNm": -8.676059436632247,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000000949949026,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.0002778589754599974,
+        "obstruction": false
+      }
+    ]
+  },
+  "unlocked": {
+    "condition": "unlocked fragment",
+    "predictedLimitDeg": 0.219573974609375,
+    "initialClearanceUm": 6.527965863056433,
+    "maximumPenetrationUm": 0.4859098587965471,
+    "maximumFragmentDisplacementUm": 415069.4279190663,
+    "finalFragmentPositionMm": [
+      16.819067299365997,
+      -416.33737087249756,
+      11.688334867358208
+    ],
+    "maximumForwardAngleDeg": 1.1600926043490758,
+    "holdAngleRangeDeg": [
+      1.193702603302285,
+      10.07605900823563
+    ],
+    "holdMaximumPenetrationUm": 0.4859098587965471,
+    "minimumAngleDuringReverseDeg": 8.896217709788889,
+    "finalAngleDeg": 9.7218361127767,
+    "constrainedSteps": 0,
+    "obstructionDurationS": 0,
+    "obstructionFlagAtEnd": false,
+    "events": [],
+    "maximumMotorTorqueMicroNm": 10510.306705285622,
+    "torqueLimitMicroNm": 34300,
+    "timeAtTorqueLimitS": 0,
+    "wallTimeS": 4.745298499999999,
+    "samples": [
+      {
+        "timeS": 0.000125,
+        "phase": "forward",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 0.00019356784872632486,
+        "proposedAngleDeg": 0.00019356784872632486,
+        "motorTorqueMicroNm": 1256.6370614359173,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.0000862423330545,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 0.08624272835119332,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.005,
+        "phase": "forward",
+        "commandedAngleDeg": 0.4387499999999999,
+        "actualAngleDeg": 0.19914111986203237,
+        "proposedAngleDeg": 0.19914111986203237,
+        "motorTorqueMicroNm": 418.79763397231375,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.1230080164968967,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 123.00801649718079,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.01,
+        "phase": "forward",
+        "commandedAngleDeg": 0.8887499999999998,
+        "actualAngleDeg": 0.8682265988610223,
+        "proposedAngleDeg": 0.8682265988610223,
+        "motorTorqueMicroNm": -2178.972627795579,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.750000175088644,
+          -2.4912646040320396,
+          4.4999998062849045
+        ],
+        "fragmentDisplacementUm": 491.2646040321159,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.015,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 2.17995928307244,
+        "proposedAngleDeg": 2.17995928307244,
+        "motorTorqueMicroNm": -3941.8682448805057,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.647773087024689,
+          -2.978450385853648,
+          4.496528301388025
+        ],
+        "fragmentDisplacementUm": 983.7822685965024,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.02,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 3.4931386925288117,
+        "proposedAngleDeg": 3.4931386925288117,
+        "motorTorqueMicroNm": -4250.729674607527,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -6.304488983005285,
+          -3.4779238048940897,
+          4.477497190237045
+        ],
+        "fragmentDisplacementUm": 1543.7762842405425,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.025,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 4.754682375219417,
+        "proposedAngleDeg": 4.754682375219417,
+        "motorTorqueMicroNm": -4790.565933632343,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -5.988645367324352,
+          -4.242515657097101,
+          4.459165036678314
+        ],
+        "fragmentDisplacementUm": 2368.587098515026,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.03,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 6.05815610716473,
+        "proposedAngleDeg": 6.05815610716473,
+        "motorTorqueMicroNm": -5101.461796896272,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -5.442537367343903,
+          -4.839414265006781,
+          4.467245656996965
+        ],
+        "fragmentDisplacementUm": 3126.1485491098474,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.035,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 7.288477810212685,
+        "proposedAngleDeg": 7.288477810212685,
+        "motorTorqueMicroNm": -5489.621750030019,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -4.861094988882542,
+          -5.627208389341831,
+          4.482160788029432
+        ],
+        "fragmentDisplacementUm": 4089.6113602908754,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.04,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.525497447294189,
+        "proposedAngleDeg": 8.525497447294189,
+        "motorTorqueMicroNm": -5877.539679025587,
+        "penetrationUm": 0.48058507684989227,
+        "proposedPenetrationUm": 0.48058507684989227,
+        "fragmentPositionMm": [
+          -4.13594301789999,
+          -6.253859028220177,
+          4.485866986215115
+        ],
+        "fragmentDisplacementUm": 4992.875952766583,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.045,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.560640240594129,
+        "proposedAngleDeg": 9.560640240594129,
+        "motorTorqueMicroNm": -4047.161417133559,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -3.519567893818021,
+          -6.7173815332353115,
+          4.5593674294650555
+        ],
+        "fragmentDisplacementUm": 5717.770948056789,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.05,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.294501901356913,
+        "proposedAngleDeg": 9.294501901356913,
+        "motorTorqueMicroNm": -1099.190966010506,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -3.1441228929907084,
+          -7.446380332112312,
+          4.678515251725912
+        ],
+        "fragmentDisplacementUm": 6534.315276138148,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.055,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.37502829237561,
+        "proposedAngleDeg": 9.37502829237561,
+        "motorTorqueMicroNm": -5923.741737064181,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -2.7890605852007866,
+          -8.388879708945751,
+          4.823652561753988
+        ],
+        "fragmentDisplacementUm": 7524.066451315982,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.06,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.496022670864761,
+        "proposedAngleDeg": 9.496022670864761,
+        "motorTorqueMicroNm": -1712.0861934176146,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -2.4013917427510023,
+          -9.592190384864807,
+          4.941286984831095
+        ],
+        "fragmentDisplacementUm": 8760.50699549,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.065,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.832413884086131,
+        "proposedAngleDeg": 8.832413884086131,
+        "motorTorqueMicroNm": -343.8880600020056,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -2.036487916484475,
+          -11.034672148525715,
+          5.079369992017746
+        ],
+        "fragmentDisplacementUm": 10206.770624465109,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.07,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 10.026152560945727,
+        "proposedAngleDeg": 10.026152560945727,
+        "motorTorqueMicroNm": -4455.730492985985,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -1.6815386479720473,
+          -12.719841673970222,
+          5.211420822888613
+        ],
+        "fragmentDisplacementUm": 11878.990932702549,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.075,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.782137286407641,
+        "proposedAngleDeg": 9.782137286407641,
+        "motorTorqueMicroNm": -1220.0675861282914,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -1.3069607084617019,
+          -14.670916832983494,
+          5.323249381035566
+        ],
+        "fragmentDisplacementUm": 13815.08413513974,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.08,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.939919525346415,
+        "proposedAngleDeg": 8.939919525346415,
+        "motorTorqueMicroNm": -177.2769871330065,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -0.9587231907062232,
+          -16.844626516103745,
+          5.4647899232804775
+        ],
+        "fragmentDisplacementUm": 15963.478414197138,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.085,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.648704283934558,
+        "proposedAngleDeg": 9.648704283934558,
+        "motorTorqueMicroNm": -3302.4338112238997,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -0.575817481148988,
+          -19.269028678536415,
+          5.576882045716047
+        ],
+        "fragmentDisplacementUm": 18371.160992615147,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.09,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.227144779295513,
+        "proposedAngleDeg": 9.227144779295513,
+        "motorTorqueMicroNm": -855.6103106834262,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          -0.2135441027348861,
+          -21.94226160645485,
+          5.729402415454388
+        ],
+        "fragmentDisplacementUm": 21022.14270659155,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.095,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.531737447546778,
+        "proposedAngleDeg": 9.531737447546778,
+        "motorTorqueMicroNm": -4972.991060003245,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          0.16078754561021924,
+          -24.85431917011738,
+          5.853370297700167
+        ],
+        "fragmentDisplacementUm": 23914.650329721597,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.1,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.448901165195595,
+        "proposedAngleDeg": 9.448901165195595,
+        "motorTorqueMicroNm": -1400.0168399732686,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          0.5304221413098276,
+          -28.019778430461884,
+          5.97030483186245
+        ],
+        "fragmentDisplacementUm": 27059.105905861008,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.105,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.197676636592002,
+        "proposedAngleDeg": 9.197676636592002,
+        "motorTorqueMicroNm": -7292.292282093293,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          0.8770678541623056,
+          -31.427249312400818,
+          6.112575531005859
+        ],
+        "fragmentDisplacementUm": 30442.33180933073,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.11,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.606596397857261,
+        "proposedAngleDeg": 9.606596397857261,
+        "motorTorqueMicroNm": -2160.1657744376475,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          1.2525662314146757,
+          -35.08007153868675,
+          6.2194583006203175
+        ],
+        "fragmentDisplacementUm": 34077.686778013325,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.115,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.968454804034819,
+        "proposedAngleDeg": 8.968454804034819,
+        "motorTorqueMicroNm": -486.38490800583963,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          1.6132809687405825,
+          -38.98705169558525,
+          6.368780508637428
+        ],
+        "fragmentDisplacementUm": 37966.81185303103,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.12,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.663901434835205,
+        "proposedAngleDeg": 9.663901434835205,
+        "motorTorqueMicroNm": -3255.8232036725967,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          1.9925807137042284,
+          -43.11322793364525,
+          6.485364865511656
+        ],
+        "fragmentDisplacementUm": 42079.35244640428,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.125,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.231437195506189,
+        "proposedAngleDeg": 9.231437195506189,
+        "motorTorqueMicroNm": -840.1185554611818,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          2.3614182136952877,
+          -47.50693961977959,
+          6.624505389481783
+        ],
+        "fragmentDisplacementUm": 46458.72381558776,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.13,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.57058212206314,
+        "proposedAngleDeg": 9.57058212206314,
+        "motorTorqueMicroNm": -4830.835587430847,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          2.7195890434086323,
+          -52.145108580589294,
+          6.7592463456094265
+        ],
+        "fragmentDisplacementUm": 51081.39803549121,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.135,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.455364317498764,
+        "proposedAngleDeg": 9.455364317498764,
+        "motorTorqueMicroNm": -1352.9631296416403,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          3.090038662776351,
+          -57.01959505677223,
+          6.865204311907291
+        ],
+        "fragmentDisplacementUm": 55942.61696178679,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.14,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.253650606879022,
+        "proposedAngleDeg": 9.253650606879022,
+        "motorTorqueMicroNm": -7091.108105122288,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          3.4432406537234783,
+          -62.156226485967636,
+          7.009653374552727
+        ],
+        "fragmentDisplacementUm": 61065.31012052718,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.145,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.616628472100489,
+        "proposedAngleDeg": 9.616628472100489,
+        "motorTorqueMicroNm": -2093.55264358968,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          3.8151585031300783,
+          -67.50800460577011,
+          7.125095929950476
+        ],
+        "fragmentDisplacementUm": 66406.41814062331,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.15,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.964321472487569,
+        "proposedAngleDeg": 8.964321472487569,
+        "motorTorqueMicroNm": -464.5421543011657,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          4.188419785350561,
+          -73.1402263045311,
+          7.270353846251965
+        ],
+        "fragmentDisplacementUm": 72029.54731562523,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.155,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.681097743398682,
+        "proposedAngleDeg": 9.681097743398682,
+        "motorTorqueMicroNm": -3160.0764737987406,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          4.55959839746356,
+          -78.98683100938797,
+          7.396975997835398
+        ],
+        "fragmentDisplacementUm": 77867.01249381543,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.16,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.227936603901762,
+        "proposedAngleDeg": 9.227936603901762,
+        "motorTorqueMicroNm": -808.647012310104,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          4.925528075546026,
+          -85.08889377117157,
+          7.5179762206971645
+        ],
+        "fragmentDisplacementUm": 83959.45690884734,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.165,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.599705278318835,
+        "proposedAngleDeg": 9.599705278318835,
+        "motorTorqueMicroNm": -4693.261723296717,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          5.28148515149951,
+          -91.45618975162506,
+          7.657884154468775
+        ],
+        "fragmentDisplacementUm": 90316.87966356316,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.17,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.454202946157235,
+        "proposedAngleDeg": 9.454202946157235,
+        "motorTorqueMicroNm": -1307.6541096970077,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          5.64689701423049,
+          -98.03753346204758,
+          7.76710407808423
+        ],
+        "fragmentDisplacementUm": 96889.4465775937,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.17500000000000002,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.301239025863918,
+        "proposedAngleDeg": 9.301239025863918,
+        "motorTorqueMicroNm": -6892.229714362197,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          6.016249302774668,
+          -104.89848256111145,
+          7.906586863100529
+        ],
+        "fragmentDisplacementUm": 103743.33553870246,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.18,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.619755812701824,
+        "proposedAngleDeg": 9.619755812701824,
+        "motorTorqueMicroNm": -2027.914658315192,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          6.382846273481846,
+          -111.96012049913406,
+          8.0341761931777
+        ],
+        "fragmentDisplacementUm": 110797.96998497497,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.185,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.954321915507618,
+        "proposedAngleDeg": 8.954321915507618,
+        "motorTorqueMicroNm": -443.18625154667836,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          6.760117132216692,
+          -119.30418759584427,
+          8.170169778168201
+        ],
+        "fragmentDisplacementUm": 118136.64054241522,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.19,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.691859822283734,
+        "proposedAngleDeg": 9.691859822283734,
+        "motorTorqueMicroNm": -3065.882131433685,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          7.124518975615501,
+          -126.88493728637695,
+          8.300761692225933
+        ],
+        "fragmentDisplacementUm": 125710.76177984172,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.195,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.219081754161992,
+        "proposedAngleDeg": 9.219081754161992,
+        "motorTorqueMicroNm": -777.8574625105176,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          7.485237903892994,
+          -134.69283282756805,
+          8.41576885432005
+        ],
+        "fragmentDisplacementUm": 133511.65914520653,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.2,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.622319634163041,
+        "proposedAngleDeg": 9.622319634163041,
+        "motorTorqueMicroNm": -4556.52017518594,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          7.8469812870025635,
+          -142.78386533260345,
+          8.55188351124525
+        ],
+        "fragmentDisplacementUm": 141596.5619662795,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.20500000000000002,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.447491641780129,
+        "proposedAngleDeg": 9.447491641780129,
+        "motorTorqueMicroNm": -1262.7688964113229,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          8.207874372601509,
+          -151.07597410678864,
+          8.675075136125088
+        ],
+        "fragmentDisplacementUm": 149882.67182708858,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.21,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.342239753578895,
+        "proposedAngleDeg": 9.342239753578895,
+        "motorTorqueMicroNm": -6697.356505300359,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          8.589522913098335,
+          -159.6536636352539,
+          8.80634319037199
+        ],
+        "fragmentDisplacementUm": 158456.6919145181,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.215,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.617854510338091,
+        "proposedAngleDeg": 9.617854510338091,
+        "motorTorqueMicroNm": -1963.7258021022044,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          8.954394608736038,
+          -168.4373915195465,
+          8.941936306655407
+        ],
+        "fragmentDisplacementUm": 167235.65440422713,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.22,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.9401955200471,
+        "proposedAngleDeg": 8.9401955200471,
+        "motorTorqueMicroNm": -422.4271340476844,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          9.323153644800186,
+          -177.48703062534332,
+          9.069466032087803
+        ],
+        "fragmentDisplacementUm": 176280.81065620258,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.225,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.697514701559712,
+        "proposedAngleDeg": 9.697514701559712,
+        "motorTorqueMicroNm": -2972.7785227093677,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          9.688609279692173,
+          -186.7990642786026,
+          9.198809042572975
+        ],
+        "fragmentDisplacementUm": 185588.25620096773,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.23,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.20596202403262,
+        "proposedAngleDeg": 9.20596202403262,
+        "motorTorqueMicroNm": -747.5428397609937,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          10.04392746835947,
+          -196.3188648223877,
+          9.317160584032536
+        ],
+        "fragmentDisplacementUm": 195102.69670552033,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.23500000000000001,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.64019348038688,
+        "proposedAngleDeg": 9.64019348038688,
+        "motorTorqueMicroNm": -4423.801984549279,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          10.416224598884583,
+          -206.1256766319275,
+          9.445884265005589
+        ],
+        "fragmentDisplacementUm": 204905.9123075379,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.24,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.437402843416606,
+        "proposedAngleDeg": 9.437402843416606,
+        "motorTorqueMicroNm": -1219.305668026418,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          10.774356313049793,
+          -216.13505482673645,
+          9.58317518234253
+        ],
+        "fragmentDisplacementUm": 214911.05937054646,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.245,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.378942663147726,
+        "proposedAngleDeg": 9.378942663147726,
+        "motorTorqueMicroNm": -6505.07568152649,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          11.160244233906269,
+          -226.42388939857483,
+          9.709365665912628
+        ],
+        "fragmentDisplacementUm": 225197.68309630346,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.25,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.61235306986043,
+        "proposedAngleDeg": 9.61235306986043,
+        "motorTorqueMicroNm": -1900.4877629752525,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          11.525414884090424,
+          -236.9377613067627,
+          9.843646548688412
+        ],
+        "fragmentDisplacementUm": 235708.07588085806,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.255,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 8.92309850698778,
+        "proposedAngleDeg": 8.92309850698778,
+        "motorTorqueMicroNm": -402.0716981364171,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          11.883245781064034,
+          -247.69409000873566,
+          9.96943935751915
+        ],
+        "fragmentDisplacementUm": 246460.33855459138,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.26,
+        "phase": "hold",
+        "commandedAngleDeg": 1,
+        "actualAngleDeg": 9.699931897426739,
+        "proposedAngleDeg": 9.699931897426739,
+        "motorTorqueMicroNm": -2882.434360642269,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          12.252428568899632,
+          -258.72883200645447,
+          10.094806551933289
+        ],
+        "fragmentDisplacementUm": 257491.91702899727,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.265,
+        "phase": "reverse",
+        "commandedAngleDeg": 0.661249999999999,
+        "actualAngleDeg": 9.06194747890477,
+        "proposedAngleDeg": 9.06194747890477,
+        "motorTorqueMicroNm": -1259.3297164149917,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          12.604747898876667,
+          -269.9662744998932,
+          10.222083888947964
+        ],
+        "fragmentDisplacementUm": 268725.2738013553,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.27,
+        "phase": "reverse",
+        "commandedAngleDeg": 0.2112499999999988,
+        "actualAngleDeg": 9.609129297880692,
+        "proposedAngleDeg": 9.609129297880692,
+        "motorTorqueMicroNm": -4091.2958224531135,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          12.986503541469574,
+          -281.48359060287476,
+          10.343915782868862
+        ],
+        "fragmentDisplacementUm": 280240.53657526954,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.275,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 8.995447531709218,
+        "proposedAngleDeg": 8.995447531709218,
+        "motorTorqueMicroNm": -9213.528174136616,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          13.344612903892994,
+          -293.21393370628357,
+          10.489222593605518
+        ],
+        "fragmentDisplacementUm": 291967.8397353393,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.28,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.67943692816263,
+        "proposedAngleDeg": 9.67943692816263,
+        "motorTorqueMicroNm": -2763.3650189287623,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          13.725669123232365,
+          -305.2119314670563,
+          10.614489205181599
+        ],
+        "fragmentDisplacementUm": 303964.0034416365,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.28500000000000003,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.02658124969698,
+        "proposedAngleDeg": 9.02658124969698,
+        "motorTorqueMicroNm": -655.2507696491352,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          14.092749916017056,
+          -317.45558977127075,
+          10.74131578207016
+        ],
+        "fragmentDisplacementUm": 316205.0021183938,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.29,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.711440451817497,
+        "proposedAngleDeg": 9.711440451817497,
+        "motorTorqueMicroNm": -3318.3668835830836,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          14.443899504840374,
+          -329.923540353775,
+          10.869788937270641
+        ],
+        "fragmentDisplacementUm": 328669.4447396663,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.295,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.162402157171035,
+        "proposedAngleDeg": 9.162402157171035,
+        "motorTorqueMicroNm": -834.3647429033783,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          14.816688373684883,
+          -342.67422556877136,
+          10.990223847329617
+        ],
+        "fragmentDisplacementUm": 341417.88620381063,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.3,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.707654266306776,
+        "proposedAngleDeg": 9.707654266306776,
+        "motorTorqueMicroNm": -3995.633667640636,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          15.169721096754074,
+          -355.6324541568756,
+          11.128081940114498
+        ],
+        "fragmentDisplacementUm": 354373.134247193,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.305,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.29056370025332,
+        "proposedAngleDeg": 9.29056370025332,
+        "motorTorqueMicroNm": -1053.984126682183,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          15.5562749132514,
+          -368.86003613471985,
+          11.245444416999817
+        ],
+        "fragmentDisplacementUm": 367599.4518952066,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.31,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.664939434840218,
+        "proposedAngleDeg": 9.664939434840218,
+        "motorTorqueMicroNm": -4794.764315404336,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          15.917124226689339,
+          -382.31268525123596,
+          11.391853913664818
+        ],
+        "fragmentDisplacementUm": 381049.9110800069,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.315,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.408252446848175,
+        "proposedAngleDeg": 9.408252446848175,
+        "motorTorqueMicroNm": -1314.07964187643,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          16.287043690681458,
+          -396.0217237472534,
+          11.518656276166439
+        ],
+        "fragmentDisplacementUm": 394756.9957615523,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.32,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.57519472434496,
+        "proposedAngleDeg": 9.57519472434496,
+        "motorTorqueMicroNm": -5738.650104964846,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          16.65778085589409,
+          -409.9898636341095,
+          11.638731695711613
+        ],
+        "fragmentDisplacementUm": 408723.151439945,
+        "obstruction": false
+      },
+      {
+        "timeS": 0.32225,
+        "phase": "hold after reverse",
+        "commandedAngleDeg": 0,
+        "actualAngleDeg": 9.7218361127767,
+        "proposedAngleDeg": 9.7218361127767,
+        "motorTorqueMicroNm": -3321.435936905242,
+        "penetrationUm": 0,
+        "proposedPenetrationUm": 0,
+        "fragmentPositionMm": [
+          16.819067299365997,
+          -416.33737087249756,
+          11.688334867358208
+        ],
+        "fragmentDisplacementUm": 415069.4279190663,
+        "obstruction": false
+      }
+    ]
+  },
+  "lockedPass": true,
+  "unlockedPass": false,
+  "passed": false,
+  "acceptance": {
+    "trackingToleranceDeg": 0.5,
+    "unlockedSettledHoldErrorDeg": 8.699931897426739,
+    "unlockedRequires": "settled hold tracks the +1 degree command, drum does not exceed 1 degree by more than the tolerance, final angle returns within tolerance of 0 degrees after reversal, and penetration stays at or below 10 micrometres",
+    "previousUnlockedCheck": "The earlier check only required penetration at or below 10 micrometres, forward angle above 0.9 degrees, and no constrained steps."
+  }
+}

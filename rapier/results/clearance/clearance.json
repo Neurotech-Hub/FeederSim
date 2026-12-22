@@ -1,0 +1,172 @@
+{
+  "generated": "2026-12-22T19:54:31.737Z",
+  "method": "Triangle-mesh intersection, coplanar overlap, solid containment, and surface distance between the drum and hopper, sampled through a full 360° rotation. Intervals between samples are accepted when the sampled clearance exceeds the greatest distance the drum surface can move within the interval; otherwise the interval is subdivided.",
+  "passed": true,
+  "pairs": [
+    {
+      "id": "crowned-loose-fit",
+      "name": "Crowned - Loose Fit",
+      "drumSha256": "024f4f95d716047da507c6655cd2350047fcdb89eaabc05f4b04b064a212023f",
+      "hopperSha256": "7692d78e7e24639b67734a1679a9574966f8b3b1671a3240c09c2197e8721924",
+      "rotorColliderSha256": null,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivotMm": [
+        0,
+        0,
+        0
+      ],
+      "axialClosuresIncluded": true,
+      "clear": true,
+      "minimumDistanceMm": 0.2429,
+      "minimumDistanceAngleDeg": 23.75,
+      "minimumDistanceLocationMm": [
+        -4.117,
+        -5.66,
+        0.514
+      ],
+      "anglesChecked": 289,
+      "anglesWithIntersection": [],
+      "anglesWithContainment": [],
+      "unresolvedIntervals": 0,
+      "collisionMesh": null,
+      "cached": true,
+      "durationMs": 80256
+    },
+    {
+      "id": "crowned-loose-heavy",
+      "name": "Crowned - Loose Heavy",
+      "drumSha256": "4e8b391f7ab7eb4ea4d3047ca0530d6eb5d2a07a90f26bb416517d3e317c9ccb",
+      "hopperSha256": "8397d066d6b42fd16ce06bb827292aaefea3a6b5a6b69d121384a94eed2d3196",
+      "rotorColliderSha256": null,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivotMm": [
+        0,
+        0,
+        0
+      ],
+      "axialClosuresIncluded": true,
+      "clear": true,
+      "minimumDistanceMm": 0.0929,
+      "minimumDistanceAngleDeg": 85.625,
+      "minimumDistanceLocationMm": [
+        -3.931,
+        -5.787,
+        -0.534
+      ],
+      "anglesChecked": 577,
+      "anglesWithIntersection": [],
+      "anglesWithContainment": [],
+      "unresolvedIntervals": 0,
+      "collisionMesh": null,
+      "cached": false,
+      "durationMs": 157002
+    },
+    {
+      "id": "crowned-tight-fit",
+      "name": "Crowned - Tight Fit",
+      "drumSha256": "b7351bfcee6288ba087fa4b44400b3317529897db13e2a0afeacd0102a0c4c8a",
+      "hopperSha256": "5e391652c7813950165dfa9f2d6db7fbef09f79a2fd222e119fa834d5ca1d126",
+      "rotorColliderSha256": null,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivotMm": [
+        0,
+        0,
+        0
+      ],
+      "axialClosuresIncluded": true,
+      "clear": true,
+      "minimumDistanceMm": 0.0929,
+      "minimumDistanceAngleDeg": 67.5,
+      "minimumDistanceLocationMm": [
+        5.551,
+        4.266,
+        -2.125
+      ],
+      "anglesChecked": 577,
+      "anglesWithIntersection": [],
+      "anglesWithContainment": [],
+      "unresolvedIntervals": 0,
+      "collisionMesh": null,
+      "cached": true,
+      "durationMs": 159280
+    },
+    {
+      "id": "crowned-tight-heavy",
+      "name": "Crowned - Tight Heavy",
+      "drumSha256": "9f8f0dcd459a2edd9b5587e659d0622e47318f33dec08dd0278a4f69e10d6c8e",
+      "hopperSha256": "aebb6eb8399791ae32f1ac10be9ff848f37857d24b228260996346644bce6034",
+      "rotorColliderSha256": null,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivotMm": [
+        0,
+        0,
+        0
+      ],
+      "axialClosuresIncluded": true,
+      "clear": true,
+      "minimumDistanceMm": 0.0929,
+      "minimumDistanceAngleDeg": 85.625,
+      "minimumDistanceLocationMm": [
+        -3.997,
+        -5.745,
+        -0.374
+      ],
+      "anglesChecked": 577,
+      "anglesWithIntersection": [],
+      "anglesWithContainment": [],
+      "unresolvedIntervals": 0,
+      "collisionMesh": null,
+      "cached": true,
+      "durationMs": 162914
+    },
+    {
+      "id": "failure-mode",
+      "name": "Failure Mode",
+      "drumSha256": "099722067e95dea56155000fd6e9ec59937653a93aaafcc53224170891c10c77",
+      "hopperSha256": "f892645cd7ab3fcd572ae619bf28e44256205f551f8771da2dab86140a7f3a17",
+      "rotorColliderSha256": null,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "pivotMm": [
+        0,
+        -0.56,
+        0
+      ],
+      "axialClosuresIncluded": false,
+      "clear": true,
+      "minimumDistanceMm": 0.1317,
+      "minimumDistanceAngleDeg": 178.125,
+      "minimumDistanceLocationMm": [
+        0.154,
+        -7.587,
+        25.433
+      ],
+      "anglesChecked": 447,
+      "anglesWithIntersection": [],
+      "anglesWithContainment": [],
+      "unresolvedIntervals": 0,
+      "collisionMesh": null,
+      "cached": true,
+      "durationMs": 274361
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "timeS": 0.5108749999999871,
+  "previousDrumDeg": 0.6484527773535059,
+  "proposedDrumDeg": 0.659453569898549,
+  "acceptedDrumDeg": 0.6484527534123243,
+  "rapierMoveUm": 0.8553214249761768,
+  "rapierRotationDeg": 0.7131581695931547,
+  "acceptedMoveUm": 0,
+  "acceptedRotationDeg": 0,
+  "rapierMovementApplied": false,
+  "previousPenetrationUm": 9.999132228187177,
+  "previousAtProposedPenetrationUm": 10.013595070250537,
+  "rapierAtProposedPenetrationUm": 10.699481079114662,
+  "escape": {
+    "outcome": "escapable",
+    "reason": "A feasible displacement reaches a pose within the penetration limit without crossing a surface.",
+    "displacementUm": 0,
+    "rotationDeg": 14.999994161179977,
+    "clearanceUm": -2.469170879699096,
+    "positionMm": [
+      -1.182628097012639,
+      -7.527951151132584,
+      -18.3387603610754
+    ],
+    "applied": false
+  },
+  "coordinatedPath": {
+    "pathValid": true,
+    "worstPenetrationUm": 9.999132228187177,
+    "worstNeighborUm": 0,
+    "neighborCount": 0,
+    "samples": [
+      {
+        "t": 0,
+        "angleDeg": 0.6484527773535059,
+        "penetrationUm": 9.999132228187177,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.0625,
+        "angleDeg": 0.649140326887571,
+        "penetrationUm": 9.619823511260686,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.125,
+        "angleDeg": 0.6498278764216363,
+        "penetrationUm": 9.22779973756103,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.1875,
+        "angleDeg": 0.6505154259557013,
+        "penetrationUm": 8.823165861253212,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.25,
+        "angleDeg": 0.6512029754897666,
+        "penetrationUm": 8.406030212523863,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.3125,
+        "angleDeg": 0.6518905250238319,
+        "penetrationUm": 7.97650446858654,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.375,
+        "angleDeg": 0.6525780745578972,
+        "penetrationUm": 7.534703623779622,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.4375,
+        "angleDeg": 0.6532656240919622,
+        "penetrationUm": 7.080745958782029,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.5,
+        "angleDeg": 0.6539531736260276,
+        "penetrationUm": 6.614753008940508,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.5625,
+        "angleDeg": 0.6546407231600926,
+        "penetrationUm": 6.136849531740328,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.625,
+        "angleDeg": 0.6553282726941577,
+        "penetrationUm": 5.647163473398448,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.6875,
+        "angleDeg": 0.656015822228223,
+        "penetrationUm": 5.145825934610959,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.75,
+        "angleDeg": 0.6567033717622882,
+        "penetrationUm": 4.632971135456793,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.8125,
+        "angleDeg": 0.6573909212963535,
+        "penetrationUm": 4.108736379459589,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.875,
+        "angleDeg": 0.6580784708304186,
+        "penetrationUm": 3.5732620168288753,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 0.9375,
+        "angleDeg": 0.6587660203644838,
+        "penetrationUm": 3.026691406890191,
+        "neighborPenetrationUm": 0
+      },
+      {
+        "t": 1,
+        "angleDeg": 0.659453569898549,
+        "penetrationUm": 2.469170879699096,
+        "neighborPenetrationUm": 0
+      }
+    ]
+  },
+  "constraint": "Drum rotation was limited because the previous particle pose exceeded 10 µm at the proposed drum angle, and neither the Rapier proposal nor a local sliding correction realized the escape rotation."
+}

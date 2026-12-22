@@ -1,0 +1,921 @@
+diff --git a/rapier/src/cli/pinch-gate-a.ts b/rapier/src/cli/pinch-gate-a.ts
+index 5e06fd4..546a212 100644
+--- a/rapier/src/cli/pinch-gate-a.ts
++++ b/rapier/src/cli/pinch-gate-a.ts
+@@ -243,11 +243,22 @@ function run(r: Rig, driveForceN: number, options: RunOptions = {}) {
+   let peakCeiling = 0;
+   let maxFrontX = -Infinity;
+   let maxStepTravel = 0;
++  let maxLinearizations = 0;
++  let maxFrictionRatio = 0;
++  const unresolvedReasons: Record<string, number> = {};
+   let finished = false;
+   for (steps = 1; steps <= maxSteps; steps++) {
+     last = step(r, driveForceN);
+     const res = last.result;
+-    if (!res.converged) unconverged++;
++    if (!res.converged) {
++      unconverged++;
++      for (const reason of res.validation.reasons) {
++        const key = reason.replace(/[\d.]+ µm/, "N µm");
++        unresolvedReasons[key] = (unresolvedReasons[key] ?? 0) + 1;
++      }
++    }
++    maxLinearizations = Math.max(maxLinearizations, res.linearizations);
++    maxFrictionRatio = Math.max(maxFrictionRatio, res.validation.maxFrictionRatio);
+     maxIterations = Math.max(maxIterations, res.iterations);
+     maxPenetration = Math.max(maxPenetration, res.maxPenetrationM);
+     maxRelativeForce = Math.max(maxRelativeForce, last.balance.relativeForce);
+@@ -269,7 +280,10 @@ function run(r: Rig, driveForceN: number, options: RunOptions = {}) {
+     finished,
+     steps,
+     unconverged,
++    unresolvedReasons,
+     maxIterations,
++    maxLinearizations,
++    maxFrictionRatio,
+     maxPenetrationUm: maxPenetration * 1e6,
+     maxRelativeForceImbalance: maxRelativeForce,
+     maxRelativeMomentImbalance: maxRelativeMoment,
+@@ -283,8 +297,10 @@ function run(r: Rig, driveForceN: number, options: RunOptions = {}) {
+ 
+ function summarize(result: PinchSolveResult) {
+   return {
+-    converged: result.converged,
++    status: result.status,
++    validation: result.validation,
+     iterations: result.iterations,
++    linearizations: result.linearizations,
+     activeContacts: result.activeContacts,
+     constraintRank: result.constraintRank,
+     indeterminate: result.indeterminate,
+@@ -329,7 +345,7 @@ function sphereWedge(loadN: number, gravity: number, kn = defaultPinchSettings.n
+   const independentPenetrationUm = Math.max(0, -clearance, -floorClearance) * 1e6;
+   const checks = {
+     settled: out.finished,
+-    allConverged: out.unconverged === 0,
++    allResolved: out.unconverged === 0,
+     ceilingWithin5pct: rel(f.ceiling, analyticCeiling) <= REACTION_TOLERANCE,
+     floorWithin5pct: rel(f.floor, analyticFloor) <= REACTION_TOLERANCE,
+     actuatorWithin5pct: rel(f.actuator, loadN) <= REACTION_TOLERANCE,
+@@ -376,7 +392,7 @@ function directCompression(loadN: number, gravity: number) {
+   const weight = SPHERE_MASS * gravity;
+   const checks = {
+     settled: out.finished,
+-    allConverged: out.unconverged === 0,
++    allResolved: out.unconverged === 0,
+     floorWithin5pct: rel(f.floor, loadN + weight) <= REACTION_TOLERANCE,
+     actuatorWithin5pct: rel(f.actuator, loadN) <= REACTION_TOLERANCE,
+     forceBalance: out.final.balance.relativeForce <= BALANCE_TOLERANCE,
+@@ -409,7 +425,7 @@ function largerGap(minGapMm: number) {
+   const act = actuator([1, 0, 0], [x0 - RADIUS, RADIUS, 0], 0);
+   const r = rig([sphere], [...surfaces, act.surface], act.driver, settings(G));
+   const out = run(r, FULL_LOAD, { maxSteps: 4000, done: (rr) => extentX(rr.bodies[0])[0] > CHANNEL_LENGTH });
+-  const checks = { passedThroat: out.finished, allConverged: out.unconverged === 0, penetrationUnder10um: out.maxPenetrationUm < PENETRATION_LIMIT * 1e6 };
++  const checks = { passedThroat: out.finished, allResolved: out.unconverged === 0, penetrationUnder10um: out.maxPenetrationUm < PENETRATION_LIMIT * 1e6 };
+   return { control: "larger-gap-passes", minGapMm, loadN: FULL_LOAD, finalXMm: sphere.position[0] / MM, run: { ...out, final: undefined }, checks, passed: Object.values(checks).every(Boolean) };
+ }
+ 
+@@ -424,7 +440,7 @@ function lateralEscape() {
+   const r = rig([sphere], [...surfaces, act.surface], act.driver, settings(G));
+   const out = run(r, FULL_LOAD, { maxSteps: 4000, done: (rr) => extentX(rr.bodies[0])[0] > CHANNEL_LENGTH });
+   const clearedLaterally = Math.abs(sphere.position[2]) - RADIUS > halfWidth - 1e-9;
+-  const checks = { escapedPastThroat: out.finished, clearedLaterally, allConverged: out.unconverged === 0, penetrationUnder10um: out.maxPenetrationUm < PENETRATION_LIMIT * 1e6 };
++  const checks = { escapedPastThroat: out.finished, clearedLaterally, allResolved: out.unconverged === 0, penetrationUnder10um: out.maxPenetrationUm < PENETRATION_LIMIT * 1e6 };
+   return {
+     control: "lateral-escape",
+     ceilingHalfWidthMm: halfWidth / MM,
+@@ -452,7 +468,7 @@ function unloadAndReverse() {
+   const weight = SPHERE_MASS * G;
+   const checks = {
+     loadedSettled: loaded.finished,
+-    allConverged: loaded.unconverged + unloaded.unconverged + reversed.unconverged === 0,
++    allResolved: loaded.unconverged + unloaded.unconverged + reversed.unconverged === 0,
+     unloadReleasesCeiling: unloadedForces.ceiling <= 1e-6 * loadedForces.ceiling,
+     reverseReleasesCeiling: reversedForces.ceiling === 0,
+     reverseSeparatesActuator: reversedForces.actuator === 0,
+@@ -482,7 +498,7 @@ function immovableBlocker() {
+   const weight = SPHERE_MASS * G;
+   const checks = {
+     settled: out.finished,
+-    allConverged: out.unconverged === 0,
++    allResolved: out.unconverged === 0,
+     blockerReactionWithin5pct: rel(f.fragment, FULL_LOAD) <= REACTION_TOLERANCE,
+     floorCarriesWeight: rel(f.floor, weight) <= REACTION_TOLERANCE,
+     blockerNotMoved: blocker.position.every((v, i) => v === blockerStart[i]),
+@@ -523,10 +539,10 @@ function emptyRuns() {
+   const expectedY = height - (G * DT * DT * fallSteps * (fallSteps + 1)) / 2;
+   const checks = {
+     actuatorNoContacts: contacts === 0,
+-    actuatorConverged: unconverged === 0,
++    actuatorResolved: unconverged === 0,
+     actuatorKinematics: rel(empty.s, expectedS) < 1e-9,
+     freeSphereNoContacts: freeContacts === 0,
+-    freeSphereConverged: freeUnconverged === 0,
++    freeSphereResolved: freeUnconverged === 0,
+     freeSphereKinematics: Math.abs(sphere.position[1] - expectedY) < 1e-12,
+   };
+   return {
+@@ -606,7 +622,7 @@ function fragmentRun(name: string, blocked: boolean, loadN: number, overrides: P
+   const frontReach = Math.max(...bodies.map((b) => extentX(b)[1]));
+   const common = {
+     noInitialOverlap: initialOverlap < 1e-12,
+-    allConverged: out.unconverged === 0,
++    allResolved: out.unconverged === 0,
+     forceBalance: out.maxRelativeForceImbalance <= BALANCE_TOLERANCE,
+     momentBalance: out.maxRelativeMomentImbalance <= BALANCE_TOLERANCE,
+     penetrationUnder10um: out.maxPenetrationUm < PENETRATION_LIMIT * 1e6,
+@@ -774,7 +790,7 @@ function main() {
+   console.log(`inertia check | max error ${inertia.maxRelativeError.toExponential(2)} | ${inertia.passed ? "PASS" : "FAIL"}`);
+   for (const f of fragments) {
+     console.log(
+-      `${f.arrangement} ${f.channel.padEnd(19)} ${String(f.loadN).padEnd(18)} N | travel ≤ ${f.run.maxStepTravelUm.toFixed(2)} µm/step | unconverged ${f.run.unconverged} | ceiling ${f.ceilingN.toExponential(3)} (×${f.ceilingOverLoad.toFixed(2)}) | floor ${f.floorN.toExponential(3)} | act ${f.actuatorN.toExponential(3)} | pen ${f.run.maxPenetrationUm.toFixed(3)} µm | bal F ${f.run.maxRelativeForceImbalance.toExponential(1)} M ${f.run.maxRelativeMomentImbalance.toExponential(1)} | rank ${f.solve.constraintRank}${f.solve.indeterminate ? " indeterminate" : ""} | steps ${f.run.steps} | ${f.run.meanSolveUs.toFixed(0)} µs/step | ${f.passed ? "PASS" : "FAIL " + JSON.stringify(f.checks)}`,
++      `${f.arrangement} ${f.channel.padEnd(19)} ${String(f.loadN).padEnd(18)} N | travel ≤ ${f.run.maxStepTravelUm.toFixed(2)} µm/step | unconverged ${f.run.unconverged} | ceiling ${f.ceilingN.toExponential(3)} (×${f.ceilingOverLoad.toFixed(2)}) | floor ${f.floorN.toExponential(3)} | act ${f.actuatorN.toExponential(3)} | pen ${f.run.maxPenetrationUm.toFixed(3)} µm | bal F ${f.run.maxRelativeForceImbalance.toExponential(1)} M ${f.run.maxRelativeMomentImbalance.toExponential(1)} | rank ${f.solve.constraintRank}${f.solve.indeterminate ? " indeterminate" : ""} | steps ${f.run.steps} | ${f.run.meanSolveUs.toFixed(0)} µs/step | ${f.passed ? "PASS" : "FAIL " + JSON.stringify(f.checks)}${f.run.unconverged ? " " + JSON.stringify(f.run.unresolvedReasons) : ""}`,
+     );
+   }
+   for (const s of fragmentSensitivity as any[]) {
+diff --git a/rapier/src/core/pinch/solve.ts b/rapier/src/core/pinch/solve.ts
+index 6c48ad6..6f61101 100644
+--- a/rapier/src/core/pinch/solve.ts
++++ b/rapier/src/core/pinch/solve.ts
+@@ -21,6 +21,15 @@ import { driverPointRate, type PinchDriver, type PinchSurface } from "./surfaces
+  * - The driver was already advanced by a predictor (Rapier's step for the drum, or the fixture
+  *   controller) under the motor torque limit. The solve applies the pinch contact impulse to the
+  *   driver implicitly: I (s − s_pred) / dt² equals the generalized contact force.
++ * - Each solve freezes the contact features: which point of a body touches which surface plane,
++ *   fragment face or sphere. Their gaps, normals and Jacobians follow the bodies with exact
++ *   rigid-body kinematics, so contacts still separate, stick or slide during the solve, and on
++ *   planar features the frozen model equals the actual geometry. A Newton step is accepted only
++ *   if it reduces the residual of that model.
++ * - After each solve the contacts are regenerated from the actual geometry at the result, and the
++ *   step is validated: force and moment balance, the friction cone, no tension, and penetration
++ *   within a limit. Failed balance re-linearizes at the result and solves again, a bounded number
++ *   of times. A step that still fails is returned as unresolved with its reasons.
+  */
+ 
+ export interface PinchBody {
+@@ -58,12 +67,17 @@ export interface PinchSettings {
+   margin: number;
+   /** Friction between two fragments. Fragment–surface friction comes from the surface. */
+   bodyFriction: number;
++  /** Newton iterations per linearization. */
+   maxIterations: number;
++  /** Solves with re-generated contact geometry before the step is declared unresolved. */
++  maxLinearizations: number;
+   /**
+    * Relative residual tolerance, against the largest contact force. The residual is also accepted
+    * at the round-off floor of the penalty force: 16 ε × stiffness × coordinate magnitude.
+    */
+   relativeTolerance: number;
++  /** Largest actual penetration a resolved step may have. */
++  maxPenetration: number;
+ }
+ 
+ export const defaultPinchSettings: Omit<PinchSettings, "dt" | "gravity" | "bodyFriction"> = {
+@@ -71,7 +85,9 @@ export const defaultPinchSettings: Omit<PinchSettings, "dt" | "gravity" | "bodyF
+   tangentialStiffness: 1e8,
+   margin: 20e-6,
+   maxIterations: 40,
++  maxLinearizations: 6,
+   relativeTolerance: 1e-6,
++  maxPenetration: 10e-6,
+ };
+ 
+ export interface TangentialState {
+@@ -93,9 +109,27 @@ export interface PinchContactReport {
+   sliding: boolean;
+ }
+ 
++export interface PinchValidation {
++  /** Force, moment and driver balance with contacts regenerated from the actual geometry. */
++  equilibrium: boolean;
++  /** Largest |f_t| / (μ f_n) is at most 1, and frictionless contacts carry no tangential force. */
++  friction: boolean;
++  /** No contact pulls. */
++  noTension: boolean;
++  /** Actual penetration is within maxPenetration. */
++  penetration: boolean;
++  maxFrictionRatio: number;
++  reasons: string[];
++}
++
+ export interface PinchSolveResult {
++  /** True only when the step is resolved: every validation check passed. */
+   converged: boolean;
++  status: "resolved" | "unresolved";
++  validation: PinchValidation;
++  /** Newton iterations over all linearizations. */
+   iterations: number;
++  linearizations: number;
+   bodies: { id: number; position: Vec3; rotation: Quat; linvel: Vec3; angvel: Vec3 }[];
+   driverCoordinate: number;
+   driverRate: number;
+@@ -104,6 +138,7 @@ export interface PinchSolveResult {
+   /** Generalized contact force on the driver: N·m about the axis for rotation, N for translation. */
+   driverContactForce: number;
+   contacts: PinchContactReport[];
++  /** Actual penetration at the result, from contacts regenerated from the geometry. */
+   maxPenetrationM: number;
+   residual: { force: number; torque: number; driver: number; scale: number; roundoff: number };
+   /** Largest |m a| over the fragments. Small against the contact forces means quasi-static. */
+@@ -115,6 +150,15 @@ export interface PinchSolveResult {
+   states: TangentialState[];
+ }
+ 
++/** What body A's contact point touches, frozen for one solve. */
++type Feature =
++  /** A surface's tangent plane at the driver coordinate s0. */
++  | { kind: "surface"; q0: Vec3; n0: Vec3; s0: number }
++  /** A face plane of polyhedron B, in B's body frame. */
++  | { kind: "face"; lq: Vec3; ln: Vec3 }
++  /** A sphere of B, in B's body frame. */
++  | { kind: "sphere"; lb: Vec3; rb: number };
++
+ interface Contact {
+   key: string;
+   a: number;
+@@ -124,10 +168,15 @@ interface Contact {
+   normal: Vec3;
+   gap: number;
+   friction: number;
++  /** Body A's sphere centre or polyhedron point in A's body frame, and its radius. */
++  la: Vec3;
++  ra: number;
++  feature: Feature;
+ }
+ 
+ interface Evaluated {
+   contact: Contact;
++  gap: number;
+   /** Contact force on body A. */
+   force: Vec3;
+   fn: number;
+@@ -137,6 +186,15 @@ interface Evaluated {
+   K: number[];
+ }
+ 
++interface Linearized {
++  /** The frozen contact posed at a configuration. */
++  contact: Contact;
++  /** Rows of the contact Jacobian at that configuration: dδ = J du. */
++  J: number[][];
++  /** Relative displacement of the contact point from the start of the step. */
++  rel: Vec3;
++}
++
+ function sub(a: Vec3, b: Vec3): Vec3 {
+   return [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
+ }
+@@ -245,16 +303,17 @@ export function solvePinch(
+   if (driverFree) n += 1;
+   const driver = driverInput?.driver ?? null;
+ 
+-  const X: Configuration = {
+-    positions: bodies.map((b) => [...b.position] as Vec3),
+-    rotations: bodies.map((b) => [...b.rotation] as Quat),
+-    s: driverInput ? driverInput.proposed : 0,
+-  };
+   const start: Configuration = {
+     positions: bodies.map((b) => [...b.position] as Vec3),
+     rotations: bodies.map((b) => [...b.rotation] as Quat),
+     s: driverInput ? driverInput.start : 0,
+   };
++  // Predictor: free bodies coast for one step, the driver starts at its predicted coordinate.
++  let X: Configuration = {
++    positions: bodies.map((b, i) => (free[i] ? addv(b.position, scalev(b.linvel, dt)) : ([...b.position] as Vec3))),
++    rotations: bodies.map((b, i) => (free[i] ? applyRotation([...b.rotation] as Quat, scalev(b.angvel, dt)) : ([...b.rotation] as Quat))),
++    s: driverInput ? driverInput.proposed : 0,
++  };
+   const previous = new Map<string, TangentialState[]>();
+   for (const state of previousStates) {
+     const list = previous.get(state.key) ?? [];
+@@ -269,17 +328,25 @@ export function solvePinch(
+     }
+     return Math.max(...b.shape.vertices.map(norm));
+   });
++  // Penalty forces cannot resolve below the stiffness times the round-off of the contact coordinates.
++  let coordinateScale = driverInput && driver?.kind === "translation" ? Math.abs(driverInput.proposed) : 0;
++  bodies.forEach((b, i) => (coordinateScale = Math.max(coordinateScale, norm(b.position) + lengths[i])));
++  const roundoffForce = 16 * Number.EPSILON * coordinateScale * Math.max(settings.normalStiffness, settings.tangentialStiffness);
++  const weights = bodies.reduce((s, b) => s + (b.locked ? 0 : b.massKg * norm(settings.gravity)), 0);
+ 
+-  const contactPointsOf = (i: number, conf: Configuration): { center: Vec3; radius: number; index: number }[] => {
++  const contactPointsOf = (i: number, conf: Configuration): { center: Vec3; local: Vec3; radius: number; index: number }[] => {
+     const b = bodies[i];
+-    const out: { center: Vec3; radius: number; index: number }[] = [];
++    const out: { center: Vec3; local: Vec3; radius: number; index: number }[] = [];
+     const P = conf.positions[i];
+     const Q = conf.rotations[i];
+     if (b.shape.kind === "spheres") {
+       const s = b.shape.spheres;
+-      for (let k = 0; k < s.length; k += 4) out.push({ center: addv(P, rotateByQuat(Q, [s[k], s[k + 1], s[k + 2]])), radius: s[k + 3], index: k / 4 });
++      for (let k = 0; k < s.length; k += 4) {
++        const local: Vec3 = [s[k], s[k + 1], s[k + 2]];
++        out.push({ center: addv(P, rotateByQuat(Q, local)), local, radius: s[k + 3], index: k / 4 });
++      }
+     } else {
+-      b.shape.contactPoints.forEach((p, k) => out.push({ center: addv(P, rotateByQuat(Q, p)), radius: 0, index: k }));
++      b.shape.contactPoints.forEach((p, k) => out.push({ center: addv(P, rotateByQuat(Q, p)), local: p, radius: 0, index: k }));
+     }
+     return out;
+   };
+@@ -293,7 +360,19 @@ export function solvePinch(
+           // A locked body against a fixed surface moves nothing; against a driven surface it still loads the driver.
+           if (!free[i] && !surface.driven) continue;
+           for (const hit of surface.query(p.center, p.radius, settings.margin, conf.s)) {
+-            contacts.push({ key: `${bodies[i].id}:${p.index}:${surface.name}`, a: i, b: null, surface, point: hit.point, normal: hit.normal, gap: hit.gap, friction: surface.friction });
++            contacts.push({
++              key: `${bodies[i].id}:${p.index}:${surface.name}`,
++              a: i,
++              b: null,
++              surface,
++              point: hit.point,
++              normal: hit.normal,
++              gap: hit.gap,
++              friction: surface.friction,
++              la: p.local,
++              ra: p.radius,
++              feature: { kind: "surface", q0: hit.point, n0: hit.normal, s0: conf.s },
++            });
+           }
+         }
+       }
+@@ -312,16 +391,43 @@ export function solvePinch(
+               const gap = dist - pa.radius - pb.radius;
+               if (gap > settings.margin || dist < 1e-15) continue;
+               const normal = scalev(d, 1 / dist);
+-              contacts.push({ key: `${A.id}:${pa.index}:b${B.id}:${pb.index}`, a: i, b: j, surface: null, point: addv(pb.center, scalev(normal, pb.radius + gap / 2)), normal, gap, friction: settings.bodyFriction });
++              contacts.push({
++                key: `${A.id}:${pa.index}:b${B.id}:${pb.index}`,
++                a: i,
++                b: j,
++                surface: null,
++                point: addv(pb.center, scalev(normal, pb.radius + gap / 2)),
++                normal,
++                gap,
++                friction: settings.bodyFriction,
++                la: pa.local,
++                ra: pa.radius,
++                feature: { kind: "sphere", lb: pb.local, rb: pb.radius },
++              });
+             }
+           }
+         } else if (B.shape.kind === "polyhedron") {
+           // Points of A against the faces of B.
++          const inverse = quatConjugate(conf.rotations[j]);
+           for (const pa of points[i]) {
+             const sd = polyhedronSignedDistance(B.shape, conf.positions[j], conf.rotations[j], pa.center);
+             const gap = sd.distance - pa.radius;
+             if (gap > settings.margin) continue;
+-            contacts.push({ key: `${A.id}:${pa.index}:b${B.id}`, a: i, b: j, surface: null, point: sub(pa.center, scalev(sd.normal, pa.radius)), normal: sd.normal, gap, friction: settings.bodyFriction });
++            const localB = rotateByQuat(inverse, sub(pa.center, conf.positions[j]));
++            const ln = rotateByQuat(inverse, sd.normal);
++            contacts.push({
++              key: `${A.id}:${pa.index}:b${B.id}`,
++              a: i,
++              b: j,
++              surface: null,
++              point: sub(pa.center, scalev(sd.normal, pa.radius)),
++              normal: sd.normal,
++              gap,
++              friction: settings.bodyFriction,
++              la: pa.local,
++              ra: pa.radius,
++              feature: { kind: "face", lq: sub(localB, scalev(ln, sd.distance)), ln },
++            });
+           }
+         }
+       }
+@@ -329,31 +435,31 @@ export function solvePinch(
+     return contacts;
+   };
+ 
+-  /** Displacement of the material point p of body i over the step. */
++  /** Displacement of the material point p of body i from the start of the step to conf. */
+   const bodyDisplacement = (i: number, conf: Configuration, p: Vec3): Vec3 => {
+     if (!free[i]) return [0, 0, 0];
+     const phi = rotationVector(quatMul(conf.rotations[i], quatConjugate(start.rotations[i])));
+     return addv(sub(conf.positions[i], start.positions[i]), cross(phi, sub(p, conf.positions[i])));
+   };
+ 
+-  const evaluate = (contact: Contact, conf: Configuration, gapShift = 0, delta: Vec3 | null = null): Evaluated => {
++  const relativeDisplacement = (contact: Contact, conf: Configuration): Vec3 => {
++    let rel = bodyDisplacement(contact.a, conf, contact.point);
++    if (contact.b !== null) rel = sub(rel, bodyDisplacement(contact.b, conf, contact.point));
++    else if (contact.surface?.driven && driver) rel = sub(rel, scalev(driverPointRate(driver, contact.point), conf.s - start.s));
++    return rel;
++  };
++
++  /** Contact law at a gap and a relative displacement over the step. */
++  const evaluateAt = (contact: Contact, gap: number, rel: Vec3): Evaluated => {
+     const n = contact.normal;
+-    const gap = contact.gap + gapShift;
+     const kn = settings.normalStiffness;
+     const kt = settings.tangentialStiffness;
+     const fn = kn * Math.max(0, -gap);
+     const K = new Array<number>(9).fill(0);
+-    if (fn <= 0) return { contact, force: [0, 0, 0], fn: 0, sliding: false, spring: [0, 0, 0], K };
++    if (fn <= 0) return { contact, gap, force: [0, 0, 0], fn: 0, sliding: false, spring: [0, 0, 0], K };
+     for (let r = 0; r < 3; r++) for (let c = 0; c < 3; c++) K[r * 3 + c] = kn * n[r] * n[c];
+     // A frictionless contact carries no tangential force or stiffness and adds no sticking constraint rows.
+-    if (contact.friction <= 0) return { contact, force: scalev(n, fn), fn, sliding: true, spring: [0, 0, 0], K };
+-    // Relative displacement of A against B (or the surface) over the step.
+-    let rel = delta;
+-    if (!rel) {
+-      rel = bodyDisplacement(contact.a, conf, contact.point);
+-      if (contact.b !== null) rel = sub(rel, bodyDisplacement(contact.b, conf, contact.point));
+-      else if (contact.surface?.driven && driver) rel = sub(rel, scalev(driverPointRate(driver, contact.point), conf.s - start.s));
+-    }
++    if (contact.friction <= 0) return { contact, gap, force: scalev(n, fn), fn, sliding: true, spring: [0, 0, 0], K };
+     const prior = (previous.get(contact.key) ?? []).find((state) => dot(state.normal, n) > Math.cos((30 * Math.PI) / 180));
+     let spring: Vec3 = prior ? prior.spring : [0, 0, 0];
+     spring = sub(spring, scalev(n, dot(spring, n)));
+@@ -382,7 +488,7 @@ export function solvePinch(
+           K[r * 3 + c] -= contact.friction * kn * dir[r] * n[c];
+         }
+     }
+-    return { contact, force: addv(scalev(n, fn), ft), fn, sliding, spring: stored, K };
++    return { contact, gap, force: addv(scalev(n, fn), ft), fn, sliding, spring: stored, K };
+   };
+ 
+   /** Rows of the contact Jacobian: dδ = J dX, as three rows of length n. */
+@@ -412,7 +518,50 @@ export function solvePinch(
+     return J;
+   };
+ 
+-  const residualOf = (conf: Configuration, evaluated: Evaluated[]) => {
++  /** Plane of a frozen surface feature at driver coordinate s. */
++  const surfacePlaneAt = (surface: PinchSurface, f: Extract<Feature, { kind: "surface" }>, s: number): [Vec3, Vec3] => {
++    const ds = s - f.s0;
++    if (!surface.driven || !driver || ds === 0) return [f.q0, f.n0];
++    if (driver.kind === "translation") return [addv(f.q0, scalev(driver.axis, ds)), f.n0];
++    const q = quatFromAxisAngle(driver.axis, ds);
++    return [addv(driver.pivot, rotateByQuat(q, sub(f.q0, driver.pivot))), rotateByQuat(q, f.n0)];
++  };
++
++  /** A frozen contact feature pair posed at conf with exact rigid-body kinematics. */
++  const posed = (c: Contact, conf: Configuration): Contact => {
++    const pA = addv(conf.positions[c.a], rotateByQuat(conf.rotations[c.a], c.la));
++    const f = c.feature;
++    if (f.kind === "sphere") {
++      const B = c.b!;
++      const pB = addv(conf.positions[B], rotateByQuat(conf.rotations[B], f.lb));
++      const d = sub(pA, pB);
++      const dist = norm(d);
++      const normal = dist > 1e-15 ? scalev(d, 1 / dist) : c.normal;
++      const gap = dist - c.ra - f.rb;
++      return { ...c, point: addv(pB, scalev(normal, f.rb + gap / 2)), normal, gap };
++    }
++    let q: Vec3;
++    let normal: Vec3;
++    if (f.kind === "face") {
++      const B = c.b!;
++      q = addv(conf.positions[B], rotateByQuat(conf.rotations[B], f.lq));
++      normal = rotateByQuat(conf.rotations[B], f.ln);
++    } else {
++      [q, normal] = surfacePlaneAt(c.surface!, f, conf.s);
++    }
++    return { ...c, point: sub(pA, scalev(normal, c.ra)), normal, gap: dot(normal, sub(pA, q)) - c.ra };
++  };
++
++  /** The frozen contacts posed at conf, with their Jacobians and slip over the step. */
++  const frozenAt = (frozen: Contact[], conf: Configuration): Linearized[] =>
++    frozen.map((c) => {
++      const contact = posed(c, conf);
++      return { contact, J: jacobian(contact, conf), rel: relativeDisplacement(contact, conf) };
++    });
++
++  const evaluateAll = (lin: Linearized[]): Evaluated[] => lin.map((l) => evaluateAt(l.contact, l.contact.gap, l.rel));
++
++  const residualOf = (conf: Configuration, lin: Linearized[], evaluated: Evaluated[]) => {
+     const R = new Array<number>(n).fill(0);
+     let maxForce = 0;
+     let inertial = 0;
+@@ -432,156 +581,248 @@ export function solvePinch(
+       }
+     });
+     let driverForce = 0;
+-    for (const e of evaluated) {
++    evaluated.forEach((e, c) => {
++      if (e.fn <= 0) return;
+       maxForce = Math.max(maxForce, norm(e.force));
+-      const add = (i: number, sign: number) => {
+-        const o = offsets[i];
+-        if (o < 0) return;
+-        const r = sub(e.contact.point, conf.positions[i]);
+-        const t = cross(r, e.force);
+-        for (let k = 0; k < 3; k++) {
+-          R[o + k] += sign * e.force[k];
+-          R[o + 3 + k] += sign * t[k];
+-        }
+-      };
+-      add(e.contact.a, 1);
+-      if (e.contact.b !== null) add(e.contact.b, -1);
+-      else if (e.contact.surface?.driven && driver) driverForce -= dot(driverPointRate(driver, e.contact.point), e.force);
+-    }
+-    if (driverIndex >= 0 && driverInput) R[driverIndex] = driverForce - (driver!.inertia * (conf.s - driverInput.proposed)) / (dt * dt);
++      // Generalized contact force Jᵀ f: f on A, −f on B, and −v·f on the driver.
++      const J = lin[c].J;
++      for (let col = 0; col < n; col++) R[col] += J[0][col] * e.force[0] + J[1][col] * e.force[1] + J[2][col] * e.force[2];
++      if (e.contact.b === null && e.contact.surface?.driven && driver) driverForce -= dot(driverPointRate(driver, e.contact.point), e.force);
++    });
++    if (driverIndex >= 0 && driverInput) R[driverIndex] -= (driver!.inertia * (conf.s - driverInput.proposed)) / (dt * dt);
+     return { R, maxForce, inertial, driverForce };
+   };
+ 
++  let driverLever = 1;
++  const updateLever = (lin: Linearized[]) => {
++    if (driver?.kind !== "rotation") return;
++    const levers = lin.filter((l) => l.contact.surface?.driven).map((l) => norm(cross(driver.axis, sub(l.contact.point, driver.pivot))));
++    driverLever = levers.length ? Math.max(...levers) : 1;
++  };
++  /** Residual in force units: torques over the body size, driver torque over its lever. */
++  const scaled = (R: number[]) => {
++    const out = [...R];
++    bodies.forEach((_, i) => {
++      const o = offsets[i];
++      if (o < 0) return;
++      for (let k = 0; k < 3; k++) out[o + 3 + k] /= Math.max(lengths[i], 1e-9);
++    });
++    if (driverIndex >= 0 && driver!.kind === "rotation") out[driverIndex] /= driverLever;
++    return out;
++  };
+   const measure = (R: number[]) => {
++    const s = scaled(R);
+     let force = 0;
+     let torque = 0;
+-    let drv = 0;
+     bodies.forEach((_, i) => {
+       const o = offsets[i];
+       if (o < 0) return;
+       for (let k = 0; k < 3; k++) {
+-        force = Math.max(force, Math.abs(R[o + k]));
+-        torque = Math.max(torque, Math.abs(R[o + 3 + k]) / Math.max(lengths[i], 1e-9));
++        force = Math.max(force, Math.abs(s[o + k]));
++        torque = Math.max(torque, Math.abs(s[o + 3 + k]));
+       }
+     });
+-    if (driverIndex >= 0) drv = Math.abs(R[driverIndex]) / (driver!.kind === "rotation" ? driverLever : 1);
++    const drv = driverIndex >= 0 ? Math.abs(s[driverIndex]) : 0;
+     return { force, torque, driver: drv, max: Math.max(force, torque, drv) };
+   };
++  const merit = (R: number[]) => scaled(R).reduce((sum, v) => sum + v * v, 0);
++  const tolerance = (maxForce: number) => settings.relativeTolerance * Math.max(maxForce, weights, 1e-12) + Math.max(roundoffForce, 1e-12);
+ 
+-  // Penalty forces cannot resolve below the stiffness times the round-off of the contact coordinates.
+-  let coordinateScale = driverInput && driver?.kind === "translation" ? Math.abs(driverInput.proposed) : 0;
+-  bodies.forEach((b, i) => (coordinateScale = Math.max(coordinateScale, norm(b.position) + lengths[i])));
+-  const roundoffForce = 16 * Number.EPSILON * coordinateScale * Math.max(settings.normalStiffness, settings.tangentialStiffness);
+-  let driverLever = 1;
+-  let iterations = 0;
+-  let converged = false;
+-  let contacts = generate(X);
+-  let evaluated = contacts.map((c) => evaluate(c, X));
+-  let residual = residualOf(X, evaluated);
+-  let scale = 0;
+-  for (iterations = 0; iterations < settings.maxIterations; iterations++) {
+-    if (driver?.kind === "rotation") {
+-      const levers = contacts.filter((c) => c.surface?.driven).map((c) => norm(cross(driver.axis, sub(c.point, driver.pivot))));
+-      driverLever = levers.length ? Math.max(...levers) : 1;
+-    }
+-    const weights = bodies.reduce((s, b) => s + (b.locked ? 0 : b.massKg * norm(settings.gravity)), 0);
+-    scale = Math.max(residual.maxForce, weights, 1e-12);
+-    const m = measure(residual.R);
+-    if (m.max <= settings.relativeTolerance * scale + Math.max(roundoffForce, 1e-12)) {
+-      converged = true;
+-      break;
+-    }
+-    if (n === 0) {
+-      converged = true;
+-      break;
+-    }
+-    // Tangent matrix: −dR/dX = Σ Jᵀ K J + M/dt².
+-    const A = Array.from({ length: n }, () => new Array<number>(n).fill(0));
+-    bodies.forEach((b, i) => {
++  const advance = (conf: Configuration, du: number[]): Configuration => {
++    const next: Configuration = { positions: conf.positions.map((p) => [...p] as Vec3), rotations: conf.rotations.map((q) => [...q] as Quat), s: conf.s };
++    bodies.forEach((_, i) => {
+       const o = offsets[i];
+       if (o < 0) return;
+-      const Iw = worldInertia(b.inertia, X.rotations[i]);
+-      for (let k = 0; k < 3; k++) {
+-        A[o + k][o + k] += b.massKg / (dt * dt);
+-        for (let m2 = 0; m2 < 3; m2++) A[o + 3 + k][o + 3 + m2] += Iw[k * 3 + m2] / (dt * dt);
++      next.positions[i] = addv(conf.positions[i], [du[o], du[o + 1], du[o + 2]]);
++      next.rotations[i] = applyRotation(conf.rotations[i], [du[o + 3], du[o + 4], du[o + 5]]);
++    });
++    if (driverIndex >= 0) next.s = conf.s + du[driverIndex];
++    return next;
++  };
++
++  const addStiffness = (A: number[][], J: number[][], K: number[]) => {
++    const KJ = [0, 1, 2].map((r) => {
++      const row = new Array<number>(n).fill(0);
++      for (let q = 0; q < 3; q++) {
++        const k = K[r * 3 + q];
++        if (k === 0) continue;
++        for (let col = 0; col < n; col++) row[col] += k * J[q][col];
+       }
++      return row;
+     });
+-    if (driverIndex >= 0) A[driverIndex][driverIndex] += driver!.inertia / (dt * dt);
+-    const jacobians = evaluated.map((e) => jacobian(e.contact, X));
+-    evaluated.forEach((e, c) => {
+-      if (e.fn <= 0) return;
+-      const J = jacobians[c];
+-      const KJ = [0, 1, 2].map((r) => {
+-        const row = new Array<number>(n).fill(0);
+-        for (let q = 0; q < 3; q++) {
+-          const k = e.K[r * 3 + q];
+-          if (k === 0) continue;
+-          for (let col = 0; col < n; col++) row[col] += k * J[q][col];
++    for (let r = 0; r < 3; r++)
++      for (let i = 0; i < n; i++) {
++        const jr = J[r][i];
++        if (jr === 0) continue;
++        for (let col = 0; col < n; col++) A[i][col] += jr * KJ[r][col];
++      }
++  };
++  const addForce = (R: number[], J: number[][], f: Vec3) => {
++    for (let col = 0; col < n; col++) R[col] += J[0][col] * f[0] + J[1][col] * f[1] + J[2][col] * f[2];
++  };
++
++  /**
++   * Newton step on the piecewise-linear contact model. Penalty contacts are far stiffer than the
++   * bodies' inertia, so each contact is taken as closed or open by the prediction of the step
++   * itself: an open contact the step would close enters with its normal stiffness and gap, and a
++   * closed contact the step would open leaves with its force. Contacts can therefore still close,
++   * open, stick or slide; the line search judges the step on the frozen-feature model.
++   */
++  const contactStep = (inertia: number[][], R: number[], lin: Linearized[], evaluated: Evaluated[]): number[] | null => {
++    const kn = settings.normalStiffness;
++    const closedNow = evaluated.map((e) => e.fn > 0);
++    const closed = [...closedNow];
++    let step: number[] | null = null;
++    for (let pass = 0; pass <= evaluated.length; pass++) {
++      const A = inertia.map((row) => [...row]);
++      const rhs = [...R];
++      evaluated.forEach((e, c) => {
++        const J = lin[c].J;
++        const nrm = e.contact.normal;
++        if (closed[c] && closedNow[c]) addStiffness(A, J, e.K);
++        else if (closed[c]) {
++          addStiffness(A, J, [0, 1, 2].flatMap((r) => [0, 1, 2].map((q) => kn * nrm[r] * nrm[q])));
++          addForce(rhs, J, scalev(nrm, -kn * e.gap));
++        } else if (closedNow[c]) addForce(rhs, J, scalev(e.force, -1));
++      });
++      step = solveDense(A, rhs);
++      if (!step) return null;
++      let changed = false;
++      evaluated.forEach((e, c) => {
++        const J = lin[c].J;
++        const nrm = e.contact.normal;
++        let dg = 0;
++        for (let k = 0; k < 3; k++) for (let col = 0; col < n; col++) if (J[k][col] !== 0) dg += nrm[k] * J[k][col] * step![col];
++        const close = e.contact.gap + dg < 0;
++        if (close !== closed[c]) {
++          closed[c] = close;
++          changed = true;
+         }
+-        return row;
+       });
+-      for (let r = 0; r < 3; r++)
+-        for (let i = 0; i < n; i++) {
+-          const jr = J[r][i];
+-          if (jr === 0) continue;
+-          for (let col = 0; col < n; col++) A[i][col] += jr * KJ[r][col];
++      if (!changed) break;
++    }
++    return step;
++  };
++
++  let iterations = 0;
++  let linearizations = 0;
++  let frozen = generate(X);
++  let lin = frozenAt(frozen, X);
++  let exact = evaluateAll(lin);
++  let exactResidual = residualOf(X, lin, exact);
++  let validation: PinchValidation = { equilibrium: false, friction: false, noTension: false, penetration: false, maxFrictionRatio: 0, reasons: [] };
++  let maxPenetration = 0;
++  while (linearizations < settings.maxLinearizations) {
++    linearizations++;
++    updateLever(lin);
++    // Newton on the contact features frozen at X.
++    let conf = X;
++    let evaluated = exact;
++    let res = exactResidual;
++    let stalled = false;
++    let exhausted = n > 0;
++    const history = [merit(res.R)];
++    let best = { conf, merit: history[0] };
++    for (let it = 0; it < settings.maxIterations && n > 0; it++) {
++      if (measure(res.R).max <= tolerance(res.maxForce)) {
++        exhausted = false;
++        break;
++      }
++      iterations++;
++      // Inertia part of the tangent matrix −dR/du = Σ Jᵀ K J + M/dt².
++      const inertia = Array.from({ length: n }, () => new Array<number>(n).fill(0));
++      bodies.forEach((b, i) => {
++        const o = offsets[i];
++        if (o < 0) return;
++        const Iw = worldInertia(b.inertia, conf.rotations[i]);
++        for (let k = 0; k < 3; k++) {
++          inertia[o + k][o + k] += b.massKg / (dt * dt);
++          for (let m2 = 0; m2 < 3; m2++) inertia[o + 3 + k][o + 3 + m2] += Iw[k * 3 + m2] / (dt * dt);
+         }
+-    });
+-    const step = solveDense(A, residual.R);
+-    if (!step) break;
+-    // Backtracking on the linearized contact model around the current configuration.
+-    const norm0 = m.max;
+-    let alpha = 1;
+-    let accepted: Configuration | null = null;
+-    for (let tries = 0; tries < 12; tries++) {
+-      const trial = advance(X, step, alpha);
+-      const linear = evaluated.map((e, c) => {
+-        const J = jacobians[c];
+-        const dd: Vec3 = [0, 0, 0];
+-        for (let k = 0; k < 3; k++) for (let col = 0; col < n; col++) dd[k] += J[k][col] * step[col] * alpha;
+-        const prior = relativeDisplacement(e.contact, X);
+-        return evaluate(e.contact, trial, dot(dd, e.contact.normal), addv(prior, dd));
+       });
+-      const trialResidual = residualOf(trial, linear);
+-      if (measure(trialResidual.R).max < norm0 || tries === 11) {
+-        accepted = trial;
++      if (driverIndex >= 0) inertia[driverIndex][driverIndex] += driver!.inertia / (dt * dt);
++      const step = contactStep(inertia, res.R, lin, evaluated);
++      if (!step) {
++        stalled = true;
++        exhausted = false;
++        break;
++      }
++      // Non-monotone Armijo backtracking on the residual of the frozen-feature model, against the
++      // largest merit of the last few iterates: a full step that pivots a body about a stiff
++      // contact can raise the residual once before Newton removes the second-order gap error.
++      const phi0 = Math.max(...history.slice(-5));
++      let accepted = false;
++      let alpha = 1;
++      for (let tries = 0; tries < 30; tries++, alpha /= 2) {
++        const trialConf = advance(conf, step.map((v) => alpha * v));
++        const trialLin = frozenAt(frozen, trialConf);
++        const trialEvaluated = evaluateAll(trialLin);
++        const trialRes = residualOf(trialConf, trialLin, trialEvaluated);
++        if (merit(trialRes.R) <= (1 - 1e-4 * alpha) * phi0) {
++          conf = trialConf;
++          lin = trialLin;
++          evaluated = trialEvaluated;
++          res = trialRes;
++          accepted = true;
++          history.push(merit(res.R));
++          if (history[history.length - 1] < best.merit) best = { conf, merit: history[history.length - 1] };
++          break;
++        }
++      }
++      if (!accepted) {
++        stalled = true;
++        exhausted = false;
+         break;
+       }
+-      alpha /= 2;
+     }
+-    X.positions = accepted!.positions;
+-    X.rotations = accepted!.rotations;
+-    X.s = accepted!.s;
+-    contacts = generate(X);
+-    evaluated = contacts.map((c) => evaluate(c, X));
+-    residual = residualOf(X, evaluated);
+-  }
+ 
+-  function relativeDisplacement(contact: Contact, conf: Configuration): Vec3 {
+-    let rel = bodyDisplacement(contact.a, conf, contact.point);
+-    if (contact.b !== null) rel = sub(rel, bodyDisplacement(contact.b, conf, contact.point));
+-    else if (contact.surface?.driven && driver) rel = sub(rel, scalev(driverPointRate(driver, contact.point), conf.s - start.s));
+-    return rel;
+-  }
+-
+-  function advance(conf: Configuration, step: number[], alpha: number): Configuration {
+-    const next: Configuration = { positions: conf.positions.map((p) => [...p] as Vec3), rotations: conf.rotations.map((q) => [...q] as Quat), s: conf.s };
+-    bodies.forEach((_, i) => {
+-      const o = offsets[i];
+-      if (o < 0) return;
+-      next.positions[i] = addv(conf.positions[i], [step[o] * alpha, step[o + 1] * alpha, step[o + 2] * alpha]);
+-      next.rotations[i] = applyRotation(conf.rotations[i], [step[o + 3] * alpha, step[o + 4] * alpha, step[o + 5] * alpha]);
+-    });
+-    if (driverIndex >= 0) next.s = conf.s + step[driverIndex] * alpha;
+-    return next;
++    // Validate against contacts regenerated from the actual geometry at the best iterate.
++    X = best.conf;
++    frozen = generate(X);
++    lin = frozenAt(frozen, X);
++    updateLever(lin);
++    exact = evaluateAll(lin);
++    exactResidual = residualOf(X, lin, exact);
++    maxPenetration = Math.max(0, ...lin.map((l) => -l.contact.gap));
++    let maxFrictionRatio = 0;
++    let frictionless = true;
++    let noTension = true;
++    for (const e of exact) {
++      if (e.fn <= 0) continue;
++      if (dot(e.force, e.contact.normal) < 0) noTension = false;
++      const ft = norm(sub(e.force, scalev(e.contact.normal, e.fn)));
++      if (e.contact.friction > 0) maxFrictionRatio = Math.max(maxFrictionRatio, ft / (e.contact.friction * e.fn));
++      else if (ft > 1e-12 * e.fn) frictionless = false;
++    }
++    const equilibrium = measure(exactResidual.R).max <= tolerance(exactResidual.maxForce);
++    validation = {
++      equilibrium,
++      friction: maxFrictionRatio <= 1 + 1e-9 && frictionless,
++      noTension,
++      penetration: maxPenetration <= settings.maxPenetration,
++      maxFrictionRatio,
++      reasons: [],
++    };
++    if (!validation.equilibrium)
++      validation.reasons.push(
++        stalled ? "balance not reached: Newton step rejected" : exhausted ? `balance not reached in ${settings.maxIterations} iterations` : "balance not reached at the actual geometry",
++      );
++    if (!validation.friction) validation.reasons.push("friction cone violated");
++    if (!validation.noTension) validation.reasons.push("tensile contact force");
++    if (!validation.penetration) validation.reasons.push(`penetration ${(maxPenetration * 1e6).toFixed(3)} µm above the limit`);
++    // Only balance can improve by re-linearizing.
++    if (validation.equilibrium || !validation.friction || !validation.noTension || !validation.penetration) break;
+   }
++  if (!validation.equilibrium && linearizations >= settings.maxLinearizations) validation.reasons.push(`no balance after ${linearizations} linearizations`);
++  const resolved = validation.equilibrium && validation.friction && validation.noTension && validation.penetration;
+ 
+-  const active = evaluated.filter((e) => e.fn > 0);
++  const active = exact.filter((e) => e.fn > 0);
+   // Constraint rows: the normal of every active contact, plus both tangents of sticking contacts.
+   // More rows than independent directions means the force distribution depends on the compliance.
+   const constraintRows: number[][] = [];
+-  for (const e of active) {
+-    const J = jacobian(e.contact, X);
++  exact.forEach((e, c) => {
++    if (e.fn <= 0) return;
++    const J = lin[c].J;
+     const project = (d: Vec3) => J[0].map((_, col) => d[0] * J[0][col] + d[1] * J[1][col] + d[2] * J[2][col]);
+     constraintRows.push(project(e.contact.normal));
+     if (!e.sliding) {
+@@ -590,14 +831,17 @@ export function solvePinch(
+       const t1n = scalev(t1, 1 / norm(t1));
+       constraintRows.push(project(t1n), project(cross(e.contact.normal, t1n)));
+     }
+-  }
++  });
+   const movable = constraintRows.filter((row) => row.some((v) => v !== 0));
+   const constraintRank = movable.length ? rank(movable) : 0;
+-  const final = measure(residual.R);
++  const final = measure(exactResidual.R);
+   const driverRate = driverInput ? driverInput.rate + (X.s - driverInput.proposed) / dt : 0;
+   return {
+-    converged,
++    converged: resolved,
++    status: resolved ? "resolved" : "unresolved",
++    validation,
+     iterations,
++    linearizations,
+     bodies: bodies.map((b, i) => {
+       if (!free[i]) return { id: b.id, position: b.position, rotation: b.rotation, linvel: [0, 0, 0] as Vec3, angvel: [0, 0, 0] as Vec3 };
+       const phi = rotationVector(quatMul(X.rotations[i], quatConjugate(start.rotations[i])));
+@@ -606,24 +850,22 @@ export function solvePinch(
+     driverCoordinate: driverFree ? X.s : driverInput ? driverInput.start : 0,
+     driverRate: driverFree ? driverRate : 0,
+     driverCorrection: driverInput ? X.s - driverInput.proposed : 0,
+-    driverContactForce: residual.driverForce,
+-    contacts: evaluated
+-      .filter((e) => e.fn > 0)
+-      .map((e) => ({
+-        bodyA: bodies[e.contact.a].id,
+-        bodyB: e.contact.b === null ? null : bodies[e.contact.b].id,
+-        surface: e.contact.surface?.name ?? null,
+-        role: e.contact.surface?.role ?? "fragment",
+-        point: e.contact.point,
+-        normal: e.contact.normal,
+-        gap: e.contact.gap,
+-        normalForceN: e.fn,
+-        tangentialForceN: sub(e.force, scalev(e.contact.normal, e.fn)),
+-        sliding: e.sliding,
+-      })),
+-    maxPenetrationM: Math.max(0, ...contacts.map((c) => -c.gap)),
+-    residual: { force: final.force, torque: final.torque, driver: final.driver, scale, roundoff: roundoffForce },
+-    inertialForceN: residual.inertial,
++    driverContactForce: exactResidual.driverForce,
++    contacts: active.map((e) => ({
++      bodyA: bodies[e.contact.a].id,
++      bodyB: e.contact.b === null ? null : bodies[e.contact.b].id,
++      surface: e.contact.surface?.name ?? null,
++      role: e.contact.surface?.role ?? "fragment",
++      point: e.contact.point,
++      normal: e.contact.normal,
++      gap: e.contact.gap,
++      normalForceN: e.fn,
++      tangentialForceN: sub(e.force, scalev(e.contact.normal, e.fn)),
++      sliding: e.sliding,
++    })),
++    maxPenetrationM: maxPenetration,
++    residual: { force: final.force, torque: final.torque, driver: final.driver, scale: Math.max(exactResidual.maxForce, weights, 1e-12), roundoff: roundoffForce },
++    inertialForceN: exactResidual.inertial,
+     activeContacts: active.length,
+     constraintRank,
+     indeterminate: movable.length > constraintRank,

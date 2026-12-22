@@ -1,0 +1,198 @@
+{
+  "status": "Phase 4 reviewed and accepted",
+  "phase4_review": {
+    "pellet_shape": "confirmed: cylinder 3.5 mm diameter x 2.5 mm height with a 1 mm fillet",
+    "dispensing_motion": "confirmed: reasonable, one pellet through the reward outlet on each of four indexes",
+    "torque_spike": "confirmed as a real binding event: the pellet recess held more than one pellet, about 1.5 pellets, and the second pellet caught on the lip of the hopper. This is the kind of issue the simulation needs to identify.",
+    "outlet_counts_and_mass_balance": "confirmed as suitable for later phases"
+  },
+  "viewing": {
+    "method": "Blender replay",
+    "file": "results/phase2/assembly_replay.blend",
+    "open_command": "open -a Blender results/phase2/assembly_replay.blend",
+    "status": "confirmed: the Blender view looks good",
+    "phase3_animation": "results/phase3/settling_replay.blend",
+    "phase3_video": "results/phase3/settling_replay.mp4",
+    "phase3_open_command": "scripts/view_phase3_blender.sh",
+    "phase3_display_orientation": "Display only: simulation +X, the hopper opening, points along Blender +Y and upward in the saved view. Simulation coordinates remain in the CAD axes.",
+    "phase3_settling_review": "confirmed: settling motion looks very plausible"
+  },
+  "environment": {
+    "docker_image": "fed4-yade:2023.02a-1",
+    "docker_image_id": "sha256:06b04863d367d036de836148ffbc04beca643d8a7538976b4378f35cce94224d",
+    "base_image": "debian:bookworm@sha256:1d04200c2ece1d4d75a2a6f8e11ebce7d86a2ae28b34bb2c9cbb3ee9f4953e75",
+    "yade_version": "2023.02a-1",
+    "architecture": "linux/arm64",
+    "run_command": "scripts/run_phase2.sh",
+    "phase3_run_command": "scripts/run_phase3.sh"
+  },
+  "units": {
+    "cad_length_unit": "mm",
+    "simulation_units": "SI (m, kg, s)",
+    "cad_to_si_length_scale": 0.001,
+    "note": "STL files do not store units. Millimetres are inferred from the geometry: the drum is 14 mm in diameter and the pockets are sized for pellets about 3 mm across."
+  },
+  "geometry": {
+    "rotor_stl": "3d/Drum.stl",
+    "hopper_stl": "3d/Hopper.stl",
+    "collision_meshes": {
+      "rotor_stl": "3d/collision/Drum.stl",
+      "hopper_stl": "3d/collision/Hopper.stl",
+      "source": "Blender collapse decimation of the original STL files, retaining 25% of the triangles",
+      "rotor_triangles": 3262,
+      "hopper_triangles": 5646,
+      "original_rotor_triangles": 13050,
+      "original_hopper_triangles": 22590,
+      "surface_deviation_mm": {
+        "drum_max": 0.0137,
+        "drum_99th_percentile": 0.0090,
+        "hopper_max": 0.0355,
+        "hopper_99th_percentile": 0.0246
+      },
+      "purpose": "Trial for reducing simulation time. The original STL files are unchanged and are used for the Blender display.",
+      "default": "original meshes",
+      "trial_result": "The reduced-mesh trial finished in 19.6 minutes, compared with about 104 minutes for the original meshes. It changed the dispensing result: 2 reward pellets instead of 4, with missed rewards on indexes 1 and 3, and the binding torque peak of 2644 µN·m was absent. The reduced meshes are therefore not used by default. The trial is saved in results/phase4/reduced_mesh_run."
+    },
+    "openmp_threads": 8,
+    "spec_rotor_name": "rotor.stl",
+    "spec_hopper_name": "hopper.stl",
+    "preserve_assembled_cad_coordinates": true,
+    "rotation_axis": {
+      "direction": [0, 0, 1],
+      "point_mm": [0, 0, 0],
+      "status": "measured from drum"
+    },
+    "drum_support": {
+      "model": "ideal kinematic support",
+      "constrain_translation": true,
+      "allow_rotation_about": "Z",
+      "note": "The motor at the +Z end and the bearing at the -Z end are not in the export, so the drum is held on the Z axis by constraint."
+    },
+    "axial_end_openings": {
+      "treatment": "close",
+      "status": "confirmed: the motor and bearing close these openings in the physical device",
+      "bearing_end_opening": "circular opening through the hopper at z = -31 mm, diameter about 12.4 mm",
+      "motor_end_opening": "circular opening through the hopper at z = 28.9 mm, diameter about 15.5 mm",
+      "closure": "Add stationary collision surfaces across the axial openings at the outer faces of the hopper, representing the motor and bearing closures.",
+      "bearing_end_closure": {"z_mm": -31.0, "diameter_mm": 13.2},
+      "motor_end_closure": {"z_mm": 28.9, "diameter_mm": 16.4},
+      "small_motor_end_holes": "Two holes about 4.8 mm across near (x, y) = (8, +/-17.5) remain open. Closing them was deferred as not important right now.",
+      "count_escaping_particles_separately": true
+    }
+  },
+  "gravity": {
+    "magnitude_m_s2": 9.81,
+    "direction": [-1, 0, 0],
+    "status": "confirmed",
+    "basis": "The reservoir lies on the +X side of the drum and opens at x = 50 mm. The outlet openings are on the -X face. Gravity toward -X moves pellets from the reservoir toward the drum and outlets."
+  },
+  "outlets": {
+    "status": "confirmed",
+    "reward_outlet": {
+      "name": "middle_opening",
+      "face_x_mm": -10.0,
+      "y_range_mm": [-4.0, 4.0],
+      "z_range_mm": [-4.0, 4.0],
+      "counting_plane_x_mm": -10.0
+    },
+    "debris_outlets": [
+      {
+        "name": "lower_slot",
+        "face_x_mm": -10.0,
+        "y_range_mm": [-4.0, 4.0],
+        "z_range_mm": [-23.0, -7.0],
+        "counting_plane_x_mm": -10.0
+      },
+      {
+        "name": "upper_slot",
+        "face_x_mm": -10.0,
+        "y_range_mm": [-4.0, 4.0],
+        "z_range_mm": [7.0, 23.0],
+        "counting_plane_x_mm": -10.0
+      }
+    ],
+    "note": "The three openings are separate on the outer face at x = -10 mm and join into one internal channel near x = -7.5 mm. Counting planes belong at the outer face."
+  },
+  "motion": {
+    "drive": "prescribed rotation",
+    "axis": "Z",
+    "direction": "positive, right-hand rule about +Z",
+    "direction_status": "confirmed: either direction is acceptable initially",
+    "reversal_comparison": "Later runs may reverse the direction to check whether reversing loosens debris.",
+    "initial_angle_deg": 0,
+    "initial_angle_note": "At 0 degrees, as exported, one pocket faces the reservoir (+X) and the opposite pocket faces the middle outlet (-X).",
+    "indexing_angle_deg": 180,
+    "indexing_angle_status": "confirmed",
+    "angular_speed_rpm": 15,
+    "angular_speed_deg_s": 90,
+    "angular_speed_status": "confirmed: 15 rpm at the 28BYJ-48 output shaft; a 180 degree index takes 2 seconds",
+    "pause_between_indexes_s": 0,
+    "pause_status": "confirmed: no pause; rotate continuously",
+    "motor": "28BYJ-48 geared stepper",
+    "torque_limit": null,
+    "torque_limit_note": "Torque-limited drive is deferred until available running torque is measured."
+  },
+  "pellets": {
+    "type": "20 mg sucrose pellets",
+    "mass_mg": 20,
+    "nominal_size_mm": 3.5,
+    "shape": "cylinder with filleted edges, represented by a rigid clump of overlapping spheres",
+    "spheres_per_pellet": 62,
+    "nominal_diameter_mm": 3.5,
+    "nominal_height_mm": 2.5,
+    "fillet_radius_mm": 1.0,
+    "dimension_source": "Supplied during Phase 4 review: pellets are 3.5 mm diameter x 2.5 mm height (cylinder) with a 1 mm fillet on the cylinder.",
+    "clump_surface_approximation": "62 spheres per pellet. The sphere union matches the 3.5 mm diameter and 2.5 mm height. The distance from the target surface to the sphere union has a mean of 0.007 mm and a maximum of 0.037 mm.",
+    "shape_variation": "all dimensions scale together by up to +/-5%",
+    "phase3_shape": "Phase 3 used a provisional pill-like clump of five spheres, nominally 3.0 mm long and 2.4 mm in diameter.",
+    "phase3_pellet_count": 15,
+    "shape_review": "confirmed: reasonable",
+    "later_requirements": "Add dust and debris shapes later. Use more pellets to cover the drum sufficiently when checking whether dispensing works.",
+    "shape_status": "dimensions supplied during Phase 4 review",
+    "size_variation_fraction": 0.05,
+    "randomize_orientation": true,
+    "status": "provisional"
+  },
+  "debris": {
+    "size_range_mm": [0.2, 1.5],
+    "shape": "irregular fragments",
+    "separate_particle_class": true,
+    "status": "provisional initial sweep from the specification"
+  },
+  "contacts": {
+    "status": "provisional and unmeasured; all values adjustable",
+    "contact_law": "Hertz-Mindlin, Law2_ScGeom_MindlinPhys_Mindlin, with pair-specific friction and restitution",
+    "rolling_resistance_applied": false,
+    "rolling_resistance_note": "The configured rolling-friction coefficients are not applied by the Hertz-Mindlin law used in Phase 3. Review: the pellet shape is sufficient for now.",
+    "phase3_contact_review": "provisional contact values accepted for Phase 4 rotation runs",
+    "phase3_timestep_s": 8.354926666447078e-06,
+    "pellet_pellet": {
+      "friction_coefficient": 0.6,
+      "restitution": 0.3,
+      "young_modulus_pa": 1.0e7,
+      "poisson_ratio": 0.3,
+      "rolling_friction_coefficient": 0.1,
+      "cohesion_pa": 0
+    },
+    "pellet_pla": {
+      "friction_coefficient": 0.5,
+      "restitution": 0.3,
+      "young_modulus_pa": 1.0e7,
+      "poisson_ratio": 0.3,
+      "rolling_friction_coefficient": 0.05,
+      "cohesion_pa": 0
+    },
+    "debris": {
+      "friction_coefficient": 0.6,
+      "restitution": 0.2,
+      "young_modulus_pa": 1.0e7,
+      "poisson_ratio": 0.3,
+      "rolling_friction_coefficient": 0.1,
+      "cohesion_pa": 0
+    },
+    "pla_density_kg_m3": 1240,
+    "crushing_force_threshold_n": null,
+    "crushing_note": "High-force contacts will be flagged as possible crushing events once a threshold is chosen."
+  },
+  "random_seed": 1
+}

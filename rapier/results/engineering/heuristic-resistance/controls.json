@@ -1,0 +1,109 @@
+{
+  "checks": [
+    {
+      "name": "1. Empty drum",
+      "passed": true,
+      "detail": "budget 0, applied 0, angle difference 0 rad"
+    },
+    {
+      "name": "2. Fragment near only one surface",
+      "passed": true,
+      "detail": "position mm 16.00, -14.00, 20.00, budget 0, eligible 0, fragments [[\"invalid\",0,\"Infinity\",\"-13.0\"]]"
+    },
+    {
+      "name": "3. Fragment near opposing surfaces",
+      "passed": true,
+      "detail": "score 0.9208, budget 658.29 µN·m, brake with positive angular velocity -658.29 µN·m"
+    },
+    {
+      "name": "4. Multiple fragments and collider count",
+      "passed": true,
+      "detail": "two fragments: eligible 2, budget 1316.57 µN·m, sum of contributions 1316.57 µN·m; one sphere score 0.920751, four-sphere fragment score 0.920751"
+    },
+    {
+      "name": "5. Embedded fragment",
+      "passed": true,
+      "detail": "centre clearance to drum -1000.0 µm, invalid 1, budget 0, status [[\"invalid\",\"surface penetration exceeds 10 µm\"]]"
+    },
+    {
+      "name": "6. Separation and reversal",
+      "passed": true,
+      "detail": "budget before separation 658.29 µN·m, after 0; brake cases [{\"omega\":0,\"motor\":0,\"brake\":0,\"predicted\":0,\"reversed\":false,\"faster\":false},{\"omega\":0,\"motor\":0.01,\"brake\":-0.01,\"predicted\":0,\"reversed\":false,\"faster\":false},{\"omega\":0,\"motor\":-0.01,\"brake\":0.01,\"predicted\":0,\"reversed\":false,\"faster\":false},{\"omega\":0.5,\"motor\":0,\"brake\":-0.001337,\"predicted\":0,\"reversed\":false,\"faster\":false},{\"omega\":-0.5,\"motor\":0,\"brake\":0.001337,\"predicted\":0,\"reversed\":false,\"faster\":false},{\"omega\":0.001,\"motor\":-0.02,\"brake\":0.02,\"predicted\":2.168e-19,\"reversed\":false,\"faster\":false}]; reversed motor torque -686.0 µN·m, applied brake 671.4 µN·m"
+    },
+    {
+      "name": "7. Disabled model or zero force",
+      "passed": true,
+      "detail": "disabled matches baseline: true; zero force matches baseline: true; disabled summary omits heuristic output: true"
+    }
+  ],
+  "results": {
+    "confinedFragment": [
+      {
+        "id": 0,
+        "score": 0.9207508424958627,
+        "drumClearanceM": 0.000001981228937603433,
+        "hopperClearanceM": -0.0000045196222717885156,
+        "radiusM": 0.00714944948139075,
+        "status": "eligible",
+        "reason": "opposing drum and hopper surfaces"
+      }
+    ],
+    "brakeCases": [
+      {
+        "omega": 0,
+        "motor": 0,
+        "brake": 0,
+        "free": 0,
+        "predicted": 0,
+        "reversed": false,
+        "faster": false
+      },
+      {
+        "omega": 0,
+        "motor": 0.01,
+        "brake": -0.01,
+        "free": 3.738854337292101,
+        "predicted": 0,
+        "reversed": false,
+        "faster": false
+      },
+      {
+        "omega": 0,
+        "motor": -0.01,
+        "brake": 0.01,
+        "free": -3.738854337292101,
+        "predicted": 0,
+        "reversed": false,
+        "faster": false
+      },
+      {
+        "omega": 0.5,
+        "motor": 0,
+        "brake": -0.0013373080491874139,
+        "free": 0.5,
+        "predicted": 0,
+        "reversed": false,
+        "faster": false
+      },
+      {
+        "omega": -0.5,
+        "motor": 0,
+        "brake": 0.0013373080491874139,
+        "free": -0.5,
+        "predicted": 0,
+        "reversed": false,
+        "faster": false
+      },
+      {
+        "omega": 0.001,
+        "motor": -0.02,
+        "brake": 0.019997325383901626,
+        "free": -7.476708674584201,
+        "predicted": 2.168404344971009e-19,
+        "reversed": false,
+        "faster": false
+      }
+    ]
+  },
+  "passed": true
+}

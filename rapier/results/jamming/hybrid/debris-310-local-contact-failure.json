@@ -1,0 +1,27 @@
+{
+  "timeS": 0.5114999999999873,
+  "beforeAngleDeg": 0.7037288413872962,
+  "acceptedAngleDeg": 0.7039316621457018,
+  "solves": 4,
+  "failures": 1,
+  "solverPenetrationUm": 9.999205735702235,
+  "contactCount": 3,
+  "beforePenetrationUm": 9.993606600024318,
+  "solvedDrumUm": 9.971630484363288,
+  "solvedHopperUm": 9.999030926151631,
+  "drumContacts": [
+    {
+      "sphere": 0,
+      "clearanceUm": -9.971630484363288
+    }
+  ],
+  "hopperContacts": [
+    {
+      "sphere": 1,
+      "clearanceUm": -9.999030926151631
+    }
+  ],
+  "constrained": [
+    310
+  ]
+}

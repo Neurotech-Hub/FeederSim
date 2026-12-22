@@ -1,0 +1,1086 @@
+{
+  "generated": "2026-12-21T22:48:17.236Z",
+  "passed": true,
+  "forceCrossCheckNote": "Contact-force events report forces applied by the solver. Each event is compared with the contact-manifold impulses of the same collider pair. A nonzero event force with zero manifold impulse means the manifold impulse query did not show that force.",
+  "checks": [
+    {
+      "name": "Collision groups: drum and hopper do not collide directly; pellets and debris collide with both and with each other; blocker collides with the drum",
+      "passed": true,
+      "details": {
+        "drumHopper": false,
+        "drumPelletOrDebris": true,
+        "hopperPelletOrDebris": true,
+        "particleParticle": true,
+        "drumBlocker": true,
+        "hopperBlocker": false
+      }
+    },
+    {
+      "name": "Geometric clearance: every imported pair stays separated from its hopper through a full rotation",
+      "passed": true,
+      "details": [
+        {
+          "name": "Crowned - Loose Fit",
+          "clear": true,
+          "minimumDistanceMm": 0.2429,
+          "minimumDistanceAngleDeg": 23.75,
+          "anglesWithIntersection": [],
+          "drumSha256": "024f4f95d716047da507c6655cd2350047fcdb89eaabc05f4b04b064a212023f",
+          "hopperSha256": "7692d78e7e24639b67734a1679a9574966f8b3b1671a3240c09c2197e8721924"
+        },
+        {
+          "name": "Crowned - Loose Heavy",
+          "clear": true,
+          "minimumDistanceMm": 0.0929,
+          "minimumDistanceAngleDeg": 85.625,
+          "anglesWithIntersection": [],
+          "drumSha256": "9f8f0dcd459a2edd9b5587e659d0622e47318f33dec08dd0278a4f69e10d6c8e",
+          "hopperSha256": "ffe1d28ee6a9eadfcdda962feb36e6813a566d8da50ce1d6e41d446d03ca07db"
+        },
+        {
+          "name": "Crowned - Tight Fit",
+          "clear": true,
+          "minimumDistanceMm": 0.0929,
+          "minimumDistanceAngleDeg": 67.5,
+          "anglesWithIntersection": [],
+          "drumSha256": "b7351bfcee6288ba087fa4b44400b3317529897db13e2a0afeacd0102a0c4c8a",
+          "hopperSha256": "5e391652c7813950165dfa9f2d6db7fbef09f79a2fd222e119fa834d5ca1d126"
+        },
+        {
+          "name": "Crowned - Tight Heavy",
+          "clear": true,
+          "minimumDistanceMm": 0.0929,
+          "minimumDistanceAngleDeg": 85.625,
+          "anglesWithIntersection": [],
+          "drumSha256": "9f8f0dcd459a2edd9b5587e659d0622e47318f33dec08dd0278a4f69e10d6c8e",
+          "hopperSha256": "aebb6eb8399791ae32f1ac10be9ff848f37857d24b228260996346644bce6034"
+        },
+        {
+          "name": "Failure Mode",
+          "clear": true,
+          "minimumDistanceMm": 0.1317,
+          "minimumDistanceAngleDeg": 178.125,
+          "anglesWithIntersection": [],
+          "drumSha256": "099722067e95dea56155000fd6e9ec59937653a93aaafcc53224170891c10c77",
+          "hopperSha256": "f892645cd7ab3fcd572ae619bf28e44256205f551f8771da2dab86140a7f3a17"
+        }
+      ]
+    },
+    {
+      "name": "Crowned - Loose Fit: empty drum completes the rotation without a stall, lag, or drum-hopper contact force",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.11,
+        "peakResistanceMicroNm": 0,
+        "maxPenetrationMm": 0,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": []
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "hopperParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 0,
+          "hopperParticle": 0,
+          "particleParticle": 0
+        }
+      }
+    },
+    {
+      "name": "Crowned - Loose Fit: 15 pellets and 5 debris fragments produce contact forces with the drum and with the hopper, and none directly between drum and hopper",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.1,
+        "peakResistanceMicroNm": 31.7,
+        "maxPenetrationMm": 0.203,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": [
+            "0x0002000f"
+          ]
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 95662,
+            "eventsWithForce": 95662,
+            "peakEventForceN": 0.06998071074485779,
+            "peakEventVectorForceN": 0.06998071096492509,
+            "eventImpulseNs": 0.003940117872129831,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 141292,
+            "eventsWithForceAndZeroManifoldImpulse": 95662,
+            "eventsWithForceAndNoSolverContacts": 95662,
+            "agreement": "95662 of 95662 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "hopperParticle": {
+            "events": 329925,
+            "eventsWithForce": 329925,
+            "peakEventForceN": 0.06002485752105713,
+            "peakEventVectorForceN": 0.0600248839757371,
+            "eventImpulseNs": 0.007797617537678483,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 387448,
+            "eventsWithForceAndZeroManifoldImpulse": 329925,
+            "eventsWithForceAndNoSolverContacts": 329925,
+            "agreement": "329925 of 329925 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 109223,
+            "eventsWithForce": 109223,
+            "peakEventForceN": 0.015411168336868286,
+            "peakEventVectorForceN": 0.015411166888085599,
+            "eventImpulseNs": 0.0026051580008618668,
+            "peakManifoldImpulseNs": 0.000003954193289246177,
+            "manifoldImpulseNs": 0.002575830969252564,
+            "solverContacts": 109223,
+            "geometricContacts": 109223,
+            "eventsWithForceAndZeroManifoldImpulse": 24,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "24 of 109223 contact-force events with nonzero force had zero manifold impulse"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 95662,
+          "hopperParticle": 329925,
+          "particleParticle": 109223
+        }
+      }
+    },
+    {
+      "name": "Crowned - Loose Heavy: empty drum completes the rotation without a stall, lag, or drum-hopper contact force",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.07,
+        "peakResistanceMicroNm": 0,
+        "maxPenetrationMm": 0,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": []
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "hopperParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 0,
+          "hopperParticle": 0,
+          "particleParticle": 0
+        }
+      }
+    },
+    {
+      "name": "Crowned - Loose Heavy: 15 pellets and 5 debris fragments produce contact forces with the drum and with the hopper, and none directly between drum and hopper",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.06,
+        "peakResistanceMicroNm": 38.8,
+        "maxPenetrationMm": 0.3386,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": [
+            "0x0002000f"
+          ]
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 89468,
+            "eventsWithForce": 89468,
+            "peakEventForceN": 0.05126223340630531,
+            "peakEventVectorForceN": 0.05126222760449206,
+            "eventImpulseNs": 0.003365157467164252,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 127020,
+            "eventsWithForceAndZeroManifoldImpulse": 89468,
+            "eventsWithForceAndNoSolverContacts": 89468,
+            "agreement": "89468 of 89468 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "hopperParticle": {
+            "events": 240591,
+            "eventsWithForce": 240591,
+            "peakEventForceN": 0.05874161422252655,
+            "peakEventVectorForceN": 0.05874161139553226,
+            "eventImpulseNs": 0.007791651249143871,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 290448,
+            "eventsWithForceAndZeroManifoldImpulse": 240591,
+            "eventsWithForceAndNoSolverContacts": 240591,
+            "agreement": "240591 of 240591 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 168260,
+            "eventsWithForce": 168260,
+            "peakEventForceN": 0.013266179710626602,
+            "peakEventVectorForceN": 0.013266178586790047,
+            "eventImpulseNs": 0.0032835277205400296,
+            "peakManifoldImpulseNs": 0.0000060304937505861744,
+            "manifoldImpulseNs": 0.003247360663553449,
+            "solverContacts": 168260,
+            "geometricContacts": 168260,
+            "eventsWithForceAndZeroManifoldImpulse": 16,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "16 of 168260 contact-force events with nonzero force had zero manifold impulse"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 89468,
+          "hopperParticle": 240591,
+          "particleParticle": 168260
+        }
+      }
+    },
+    {
+      "name": "Crowned - Tight Fit: empty drum completes the rotation without a stall, lag, or drum-hopper contact force",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.15,
+        "peakResistanceMicroNm": 0,
+        "maxPenetrationMm": 0,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": []
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "hopperParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 0,
+          "hopperParticle": 0,
+          "particleParticle": 0
+        }
+      }
+    },
+    {
+      "name": "Crowned - Tight Fit: 15 pellets and 5 debris fragments produce contact forces with the drum and with the hopper, and none directly between drum and hopper",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.14,
+        "peakResistanceMicroNm": 26.9,
+        "maxPenetrationMm": 0.3846,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": [
+            "0x0002000f"
+          ]
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 79018,
+            "eventsWithForce": 79018,
+            "peakEventForceN": 0.03128168359398842,
+            "peakEventVectorForceN": 0.03128168422800125,
+            "eventImpulseNs": 0.0035890428283272143,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 264486,
+            "eventsWithForceAndZeroManifoldImpulse": 79018,
+            "eventsWithForceAndNoSolverContacts": 79018,
+            "agreement": "79018 of 79018 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "hopperParticle": {
+            "events": 327378,
+            "eventsWithForce": 327378,
+            "peakEventForceN": 0.05764700099825859,
+            "peakEventVectorForceN": 0.05764700263026056,
+            "eventImpulseNs": 0.006075263358447267,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 374284,
+            "eventsWithForceAndZeroManifoldImpulse": 327378,
+            "eventsWithForceAndNoSolverContacts": 327378,
+            "agreement": "327378 of 327378 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 98006,
+            "eventsWithForce": 98006,
+            "peakEventForceN": 0.01786196604371071,
+            "peakEventVectorForceN": 0.017861966688068873,
+            "eventImpulseNs": 0.0021086255990178633,
+            "peakManifoldImpulseNs": 0.000006803519227105426,
+            "manifoldImpulseNs": 0.002038333934595741,
+            "solverContacts": 98006,
+            "geometricContacts": 98006,
+            "eventsWithForceAndZeroManifoldImpulse": 25,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "25 of 98006 contact-force events with nonzero force had zero manifold impulse"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 79018,
+          "hopperParticle": 327378,
+          "particleParticle": 98006
+        }
+      }
+    },
+    {
+      "name": "Crowned - Tight Heavy: empty drum completes the rotation without a stall, lag, or drum-hopper contact force",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.07,
+        "peakResistanceMicroNm": 0,
+        "maxPenetrationMm": 0,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": []
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "hopperParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 0,
+          "hopperParticle": 0,
+          "particleParticle": 0
+        }
+      }
+    },
+    {
+      "name": "Crowned - Tight Heavy: 15 pellets and 5 debris fragments produce contact forces with the drum and with the hopper, and none directly between drum and hopper",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.06,
+        "peakResistanceMicroNm": 36.2,
+        "maxPenetrationMm": 0.4187,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002",
+            "0x00040002",
+            "0x00040002"
+          ],
+          "particles": [
+            "0x0002000f"
+          ]
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 99965,
+            "eventsWithForce": 99965,
+            "peakEventForceN": 0.014355395920574665,
+            "peakEventVectorForceN": 0.014355395986521614,
+            "eventImpulseNs": 0.003743025141765754,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 137878,
+            "eventsWithForceAndZeroManifoldImpulse": 99965,
+            "eventsWithForceAndNoSolverContacts": 99965,
+            "agreement": "99965 of 99965 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "hopperParticle": {
+            "events": 350863,
+            "eventsWithForce": 350863,
+            "peakEventForceN": 0.060116976499557495,
+            "peakEventVectorForceN": 0.06011700818907494,
+            "eventImpulseNs": 0.006778330919324117,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 424904,
+            "eventsWithForceAndZeroManifoldImpulse": 350863,
+            "eventsWithForceAndNoSolverContacts": 350863,
+            "agreement": "350863 of 350863 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 121329,
+            "eventsWithForce": 121329,
+            "peakEventForceN": 0.018983401358127594,
+            "peakEventVectorForceN": 0.018983400125588336,
+            "eventImpulseNs": 0.0036767616262948786,
+            "peakManifoldImpulseNs": 0.000005854244591319002,
+            "manifoldImpulseNs": 0.0036579660848234294,
+            "solverContacts": 121329,
+            "geometricContacts": 121329,
+            "eventsWithForceAndZeroManifoldImpulse": 3,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "3 of 121329 contact-force events with nonzero force had zero manifold impulse"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 99965,
+          "hopperParticle": 350863,
+          "particleParticle": 121329
+        }
+      }
+    },
+    {
+      "name": "Failure Mode: empty drum completes the rotation without a stall, lag, or drum-hopper contact force",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.3,
+        "peakResistanceMicroNm": 0,
+        "maxPenetrationMm": 0,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002"
+          ],
+          "particles": []
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "hopperParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 0,
+          "hopperParticle": 0,
+          "particleParticle": 0
+        }
+      }
+    },
+    {
+      "name": "Failure Mode: 15 pellets and 5 debris fragments produce contact forces with the drum and with the hopper, and none directly between drum and hopper",
+      "passed": true,
+      "details": {
+        "finalAngleDeg": 180,
+        "commandedAngleDeg": 180,
+        "stalls": 0,
+        "maxLagDeg": 0.3,
+        "peakResistanceMicroNm": 5.5,
+        "maxPenetrationMm": 0.1103,
+        "groups": {
+          "drum": [
+            "0x0001000a"
+          ],
+          "hopper": [
+            "0x00040002"
+          ],
+          "particles": [
+            "0x0002000f"
+          ]
+        },
+        "forceCrossCheck": {
+          "drumHopper": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "drumParticle": {
+            "events": 113513,
+            "eventsWithForce": 113513,
+            "peakEventForceN": 0.0932917445898056,
+            "peakEventVectorForceN": 0.0932917314246467,
+            "eventImpulseNs": 0.001825938729587891,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 125649,
+            "eventsWithForceAndZeroManifoldImpulse": 113513,
+            "eventsWithForceAndNoSolverContacts": 113513,
+            "agreement": "113513 of 113513 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "hopperParticle": {
+            "events": 1360832,
+            "eventsWithForce": 1360832,
+            "peakEventForceN": 0.13385945558547974,
+            "peakEventVectorForceN": 0.13385944760445898,
+            "eventImpulseNs": 0.008753893910632419,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 1415055,
+            "eventsWithForceAndZeroManifoldImpulse": 1360832,
+            "eventsWithForceAndNoSolverContacts": 1360832,
+            "agreement": "1360832 of 1360832 contact-force events with nonzero force had zero manifold impulse"
+          },
+          "drumBlocker": {
+            "events": 0,
+            "eventsWithForce": 0,
+            "peakEventForceN": 0,
+            "peakEventVectorForceN": 0,
+            "eventImpulseNs": 0,
+            "peakManifoldImpulseNs": 0,
+            "manifoldImpulseNs": 0,
+            "solverContacts": 0,
+            "geometricContacts": 0,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "no contact-force events with nonzero force"
+          },
+          "particleParticle": {
+            "events": 551768,
+            "eventsWithForce": 551768,
+            "peakEventForceN": 0.03321610763669014,
+            "peakEventVectorForceN": 0.03321611366898528,
+            "eventImpulseNs": 0.0031446461421094063,
+            "peakManifoldImpulseNs": 0.00000415201384385,
+            "manifoldImpulseNs": 0.003144646333899136,
+            "solverContacts": 551768,
+            "geometricContacts": 551768,
+            "eventsWithForceAndZeroManifoldImpulse": 0,
+            "eventsWithForceAndNoSolverContacts": 0,
+            "agreement": "manifold impulses accompany the contact-force events"
+          }
+        },
+        "forceEvents": {
+          "drumHopper": 0,
+          "drumParticle": 113513,
+          "hopperParticle": 1360832,
+          "particleParticle": 551768
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pair": "Crowned - Loose Fit",
+  "model": "on",
+  "pellets": 15,
+  "debris": 100,
+  "seed": 1,
+  "pelletCollider": "spheres-38",
+  "phase": "finished",
+  "incomplete": false,
+  "wallS": 19.83076075,
+  "runtime": "19.8 s",
+  "simulatedTimeS": 3.000000000000169,
+  "peakMotorTorqueMicroNm": 1911.3084517549705,
+  "peakTotalResistanceMicroNm": 2066.2120731901778,
+  "peakHeuristicResistanceMicroNm": 2050.160406434208,
+  "peakBudgetMicroNm": 2050.160406434208,
+  "peakRapierResidualMicroNm": 23.248468080485633,
+  "peakConfinedFragments": 3,
+  "peakInvalidCandidates": 59,
+  "finalAngleDeg": 179.99783776133683,
+  "commandedAngleDeg": 180,
+  "stalls": 0,
+  "torqueLimitedStall": false,
+  "singlePelletSuccess": "0/1",
+  "debrisCleared": 62,
+  "debrisOutcomes": {
+    "debrisOutlet": 44,
+    "rewardOutlet": 18,
+    "interface": 17,
+    "hopper": 6,
+    "invalid": 15
+  },
+  "outletCounts": {
+    "reward_outlet": {
+      "pellets": 0,
+      "debris": 18
+    },
+    "lower_slot": {
+      "pellets": 0,
+      "debris": 15
+    },
+    "upper_slot": {
+      "pellets": 0,
+      "debris": 20
+    },
+    "outside_outlet_openings": {
+      "pellets": 0,
+      "debris": 9
+    }
+  },
+  "heuristic": {
+    "enabled": true,
+    "budgetNm": 0,
+    "appliedTorqueNm": 0,
+    "appliedResistanceNm": 0,
+    "eligibleFragments": 0,
+    "invalidCandidates": 38,
+    "peakScore": 1,
+    "queryMs": 626.8249079999641,
+    "rapierResidualResistanceNm": 7.588612414927174e-7,
+    "peakEligibleFragments": 16,
+    "peakInvalidCandidates": 60,
+    "peakBudgetNm": 0.01038493277320183,
+    "peakAppliedResistanceNm": 0.002050160406434208,
+    "confinementThresholdUm": 25,
+    "effectiveForceN": 0.1,
+    "label": "Uncalibrated confinement-based resistance estimate",
+    "peakMotorTorqueNm": 0.0019113084517549705,
+    "peakRapierResidualResistanceNm": 0.00006056611034616561
+  },
+  "heuristicQueryMs": 626.8249079999641,
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 5000,
+    "durationS": 2.500000000000002,
+    "meanResistanceNm": 0.00010589343915999899,
+    "percentile95ResistanceNm": 0.0007241585825582454,
+    "resistingWorkJ": 0.000286537331202167,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0.2930000000000002,
+    "confinedFragmentExposureFragmentS": 0.43700000000000033,
+    "confinedFragmentExposureDefinition": "Integral of the number of eligible confined fragments over rotation time, in fragment-seconds.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "generated": "2026-12-22T13:08:01.987Z",
+  "pair": "Crowned - Loose Fit",
+  "params": {
+    "pelletCount": 150,
+    "debrisCount": 100,
+    "hybridJamming": false,
+    "seed": 2,
+    "timestepS": 0.0005,
+    "contactNaturalFrequency": 120,
+    "pelletRingCount": 12,
+    "pelletCollider": "spheres-38",
+    "ccd": true,
+    "solverIterations": 8
+  },
+  "bodies": {
+    "bodies": 253,
+    "colliders": 6104,
+    "particles": 250
+  },
+  "colliders": 6104,
+  "placementWarnings": 0,
+  "buildMs": 717.316583,
+  "totalWallS": 291.0166907980007,
+  "wallCapS": null,
+  "wallCapped": false,
+  "settle": {
+    "name": "settle",
+    "steps": 1000,
+    "simulatedS": 0.5000000000000003,
+    "wallS": 39.29753429799996,
+    "simSecondsPerWallSecond": 0.01272344458582094,
+    "msPerStep": 39.29753429799996,
+    "rapierMsPerStep": 35.48397471000014,
+    "hybridMsPerStep": 0,
+    "otherMsPerStep": 3.813559587999819
+  },
+  "settledPacking": {
+    "pellet": {
+      "count": 150,
+      "minMm": 2.1437020041048527,
+      "p10Mm": 4.0165092796087265,
+      "p50Mm": 6.92096957936883,
+      "meanMm": 6.617233686459561,
+      "p90Mm": 9.072289802134037,
+      "maxMm": 10.0767333060503
+    },
+    "debris": {
+      "count": 79,
+      "minMm": -230.98228871822357,
+      "p10Mm": 0.5598082789219916,
+      "p50Mm": 3.5123275592923164,
+      "meanMm": 0.579063633613029,
+      "p90Mm": 6.5565272234380245,
+      "maxMm": 8.881404995918274
+    }
+  },
+  "rotate": {
+    "name": "rotate",
+    "steps": 5000,
+    "simulatedS": 2.5000000000001688,
+    "wallS": 250.73811945900104,
+    "simSecondsPerWallSecond": 0.009970562136280803,
+    "msPerStep": 50.14762389180018,
+    "rapierMsPerStep": 40.589250910200875,
+    "hybridMsPerStep": 0,
+    "otherMsPerStep": 9.55837298159932
+  },
+  "profile": {
+    "settle": {
+      "steps": 1000,
+      "step": {
+        "totalMs": 39222.184371000156,
+        "meanMs": 39.222184371000154,
+        "p50Ms": 28.13658299999952,
+        "p95Ms": 101.17295900000317,
+        "p99Ms": 215.82079199999862,
+        "maxMs": 574.204041
+      },
+      "phases": {
+        "command": {
+          "totalMs": 17.2448330000243,
+          "meanMs": 0.0172448330000243,
+          "p50Ms": 0.012792000008630566,
+          "p95Ms": 0.03745800000615418,
+          "p99Ms": 0.13058399999863468,
+          "maxMs": 0.36312500000349246
+        },
+        "worldStep": {
+          "totalMs": 35485.67124800023,
+          "meanMs": 35.48567124800023,
+          "p50Ms": 27.88149999998859,
+          "p95Ms": 94.75075000000288,
+          "p99Ms": 118.04920800000036,
+          "maxMs": 318.15162499999997
+        },
+        "crossings": {
+          "totalMs": 41.46356799999012,
+          "meanMs": 0.04146356799999012,
+          "p50Ms": 0.03545799999847077,
+          "p95Ms": 0.06437500000174623,
+          "p99Ms": 0.17662499999278225,
+          "maxMs": 0.8065829999977723
+        },
+        "stall": {
+          "totalMs": 1.6804409998301253,
+          "meanMs": 0.0016804409998301252,
+          "p50Ms": 0.0014579999988200143,
+          "p95Ms": 0.0031670000025769696,
+          "p99Ms": 0.006917000006069429,
+          "maxMs": 0.05287500000008549
+        },
+        "contactLoads": {
+          "totalMs": 74.97074400006773,
+          "meanMs": 0.07497074400006773,
+          "p50Ms": 0.017665999999735504,
+          "p95Ms": 0.6339580000058049,
+          "p99Ms": 0.9170420000009472,
+          "maxMs": 1.5022919999901205
+        },
+        "torqueSample": {
+          "totalMs": 2635.200047000053,
+          "meanMs": 2.635200047000053,
+          "p50Ms": 0.0020000000004074536,
+          "p95Ms": 0.009749999999257852,
+          "p99Ms": 8.746916000000056,
+          "maxMs": 347.2440829999978
+        },
+        "replay": {
+          "totalMs": 0.27579000006153365,
+          "meanMs": 0.00027579000006153366,
+          "p50Ms": 0.00020900000527035445,
+          "p95Ms": 0.000375000003259629,
+          "p99Ms": 0.0019160000083502382,
+          "maxMs": 0.027749999999286956
+        }
+      },
+      "counters": {
+        "sampledSteps": 100,
+        "forceEvents": 86872,
+        "manifoldQueries": 5
+      }
+    },
+    "rotate": {
+      "steps": 5000,
+      "step": {
+        "totalMs": 249520.02709400374,
+        "meanMs": 49.90400541880075,
+        "p50Ms": 35.07754199998453,
+        "p95Ms": 79.27012499980628,
+        "p99Ms": 439.22133299999405,
+        "maxMs": 3635.518708000018
+      },
+      "phases": {
+        "command": {
+          "totalMs": 151.86912299899268,
+          "meanMs": 0.030373824599798534,
+          "p50Ms": 0.016750000009778887,
+          "p95Ms": 0.042167000006884336,
+          "p99Ms": 0.26579199987463653,
+          "maxMs": 12.05950000003213
+        },
+        "worldStep": {
+          "totalMs": 202958.50935000792,
+          "meanMs": 40.591701870001586,
+          "p50Ms": 34.38304199997219,
+          "p95Ms": 55.103708000155166,
+          "p99Ms": 195.4538749998901,
+          "maxMs": 3622.55008299998
+        },
+        "crossings": {
+          "totalMs": 227.69984500193095,
+          "meanMs": 0.04553996900038619,
+          "p50Ms": 0.03670799999963492,
+          "p95Ms": 0.0633330000564456,
+          "p99Ms": 0.18058300006669015,
+          "maxMs": 3.1753330000210553
+        },
+        "stall": {
+          "totalMs": 16.908094997517765,
+          "meanMs": 0.0033816189995035527,
+          "p50Ms": 0.0025840001180768013,
+          "p95Ms": 0.005874999973457307,
+          "p99Ms": 0.026166999945417047,
+          "maxMs": 0.5596670000231825
+        },
+        "contactLoads": {
+          "totalMs": 14754.360483003009,
+          "meanMs": 2.9508720966006017,
+          "p50Ms": 0.02283300005365163,
+          "p95Ms": 27.800540999975055,
+          "p99Ms": 32.84483299986459,
+          "maxMs": 142.883582999988
+        },
+        "torqueSample": {
+          "totalMs": 27371.293301000944,
+          "meanMs": 5.474258660200189,
+          "p50Ms": 0.0022089999984018505,
+          "p95Ms": 0.012500000069849193,
+          "p99Ms": 327.398457999996,
+          "maxMs": 1792.3249590000487
+        },
+        "replay": {
+          "totalMs": 1.713385001377901,
+          "meanMs": 0.00034267700027558023,
+          "p50Ms": 0.0002500000118743628,
+          "p95Ms": 0.0004579999949783087,
+          "p99Ms": 0.00245800000266172,
+          "maxMs": 0.08599999998114072
+        }
+      },
+      "counters": {
+        "sampledSteps": 500,
+        "forceEvents": 597394,
+        "manifoldQueries": 597394
+      }
+    }
+  },
+  "viewerSnapshots": {
+    "everyMs": 50,
+    "count": 3188,
+    "totalMs": 1254.890520998995
+  },
+  "rotor": {
+    "commandedDeg": 180,
+    "actualDeg": 179.95305463169723
+  },
+  "crossings": {
+    "pellets": 1,
+    "debris": 44
+  },
+  "peakContactResistanceNm": 0.00005613757560702105,
+  "rapierMaxPenetrationUm": 326.16889802739024,
+  "stlAudit": {
+    "everyMs": 10,
+    "settle": {
+      "samples": 50,
+      "maxUm": 503.47308445849893,
+      "maxDrumUm": 503.47308445849893,
+      "maxHopperUm": 339.03565880079464,
+      "overLimitSamples": 46,
+      "particleSamplesOver10": 5489,
+      "particleSamplesOver25": 3614,
+      "particleSamplesOver50": 1615,
+      "particleSamplesOverGap": 76,
+      "centresInsideSolid": 102,
+      "byKind": {
+        "pellet": {
+          "particleSamples": 7500,
+          "maxUm": 163.91366916561583,
+          "over50": 1045,
+          "centresInsideSolid": 0,
+          "worst": {
+            "timeS": 0.04050000000000003,
+            "id": 126,
+            "um": 163.91366916561583,
+            "surface": "drum",
+            "drumAngleDeg": 0.0021373391552512023
+          }
+        },
+        "debris": {
+          "particleSamples": 4756,
+          "maxUm": 503.47308445849893,
+          "over50": 570,
+          "centresInsideSolid": 102,
+          "worst": {
+            "timeS": 0.07050000000000005,
+            "id": 240,
+            "um": 503.47308445849893,
+            "surface": "drum",
+            "drumAngleDeg": -0.0010740750738040701
+          }
+        }
+      },
+      "worst": {
+        "timeS": 0.07050000000000005,
+        "id": 240,
+        "kind": "debris",
+        "um": 503.47308445849893,
+        "surface": "drum"
+      }
+    },
+    "overall": {
+      "samples": 300,
+      "maxUm": 2254.328188020736,
+      "maxDrumUm": 503.47308445849893,
+      "maxHopperUm": 2254.328188020736,
+      "overLimitSamples": 296,
+      "particleSamplesOver10": 41333,
+      "particleSamplesOver25": 32725,
+      "particleSamplesOver50": 22243,
+      "particleSamplesOverGap": 1844,
+      "centresInsideSolid": 1480,
+      "byKind": {
+        "pellet": {
+          "particleSamples": 44932,
+          "maxUm": 178.55238713263097,
+          "over50": 11461,
+          "centresInsideSolid": 0,
+          "worst": {
+            "timeS": 1.4904999999998914,
+            "id": 55,
+            "um": 178.55238713263097,
+            "surface": "hopper",
+            "drumAngleDeg": 89.02609437885984
+          }
+        },
+        "debris": {
+          "particleSamples": 20798,
+          "maxUm": 2254.328188020736,
+          "over50": 10782,
+          "centresInsideSolid": 1480,
+          "worst": {
+            "timeS": 1.630499999999876,
+            "id": 211,
+            "um": 2254.328188020736,
+            "surface": "hopper",
+            "drumAngleDeg": 101.62701467851868
+          }
+        }
+      },
+      "worst": {
+        "timeS": 1.630499999999876,
+        "id": 211,
+        "kind": "debris",
+        "um": 2254.328188020736,
+        "surface": "hopper"
+      }
+    }
+  },
+  "cycles": [
+    {
+      "cycle": 1,
+      "rewardPellets": 1,
+      "classification": "single-pellet reward",
+      "stalled": false,
+      "peakContactResistanceNm": 0.00005613757560702105
+    }
+  ],
+  "stallEvents": 0,
+  "obstruction": {
+    "geometricObstruction": false,
+    "numericalFailure": false,
+    "torqueLimitedStall": false,
+    "motorStall": false,
+    "motorLagStall": false,
+    "motorStallEvents": 0,
+    "unresolvedContacts": 0,
+    "reactionTorqueNm": 0,
+    "reactionTorquePeakNm": 0,
+    "drumConstrained": false
+  },
+  "hybrid": null
+}

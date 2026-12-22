@@ -1,0 +1,18 @@
+{
+  "atCommand": {
+    "timeS": 0.5223749999999909,
+    "actualAngleDeg": 1.7273359414616785,
+    "commandedAngleDeg": 2
+  },
+  "reached": {
+    "timeS": 0.5253749999999919,
+    "actualAngleDeg": 2.008739651307764,
+    "commandedAngleDeg": 2
+  },
+  "solves": 115,
+  "maxPen": 9.999000000110124,
+  "auditMaxUm": 9.999150831588983,
+  "auditId": 310,
+  "above10": 0,
+  "unresolved": []
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Crowned - Loose Fit",
+  "drum": "Drum.stl",
+  "hopper": "Hopper.stl",
+  "description": "Current crowned drum and hopper, loose fit.",
+  "settings": {
+    "cadUnits": "mm",
+    "rotorAxis": [0, 0, 1],
+    "rotorPivotMm": [0, 0, 0],
+    "gravityDirection": [-1, 0, 0],
+    "closeAxialEnds": true,
+    "rotorCollider": "trimesh",
+    "outlets": [
+      { "name": "reward_outlet", "role": "reward", "planeXmm": -10, "yRangeMm": [-4, 4], "zRangeMm": [-4, 4] },
+      { "name": "lower_slot", "role": "debris", "planeXmm": -10, "yRangeMm": [-4, 4], "zRangeMm": [-23, -7] },
+      { "name": "upper_slot", "role": "debris", "planeXmm": -10, "yRangeMm": [-4, 4], "zRangeMm": [7, 23] }
+    ]
+  }
+}

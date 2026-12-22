@@ -1,0 +1,38 @@
+{
+  "generated": "2026-12-21T13:28:19.138Z",
+  "results": [
+    {
+      "mode": "normal",
+      "steps": 100,
+      "particles": 500,
+      "colliders": 8802,
+      "totalMs": 283.1794590000002,
+      "msPerStep": 2.8317945900000017,
+      "physicsStepMs": 278.40387600000076,
+      "physicsMsPerStep": 2.7840387600000076,
+      "otherMsPerStep": 0.04775582999999415
+    },
+    {
+      "mode": "without contact-load collection",
+      "steps": 100,
+      "particles": 500,
+      "colliders": 8802,
+      "totalMs": 242.90933399999994,
+      "msPerStep": 2.4290933399999997,
+      "physicsStepMs": 239.27357599999777,
+      "physicsMsPerStep": 2.3927357599999777,
+      "otherMsPerStep": 0.0363575800000217
+    },
+    {
+      "mode": "without contact-force events",
+      "steps": 100,
+      "particles": 500,
+      "colliders": 8802,
+      "totalMs": 239.684667,
+      "msPerStep": 2.39684667,
+      "physicsStepMs": 236.18916900000158,
+      "physicsMsPerStep": 2.3618916900000158,
+      "otherMsPerStep": 0.034954979999984065
+    }
+  ]
+}

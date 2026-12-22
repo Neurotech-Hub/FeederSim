@@ -1,0 +1,32 @@
+{
+  "timeS": 0.49999999999998346,
+  "drumAngleRad": -0.000008132724360576244,
+  "audit": {
+    "label": "settling 0.500 s",
+    "timeS": 0.49999999999998346,
+    "drumAngleDeg": -0.0004659707818042499,
+    "maximumPenetrationUm": 7.774727663217114,
+    "maximumParticle": {
+      "id": 384,
+      "kind": "debris",
+      "penetrationUm": 7.774727663217114,
+      "positionMm": [
+        -6.880444940179586,
+        1.6631032340228558,
+        13.415717519819736
+      ]
+    },
+    "particlesAbove10Um": [],
+    "disabled": [
+      303,
+      415
+    ],
+    "classifications": {
+      "Free": 498
+    },
+    "escapes": {},
+    "escapableDebris": [],
+    "geometricObstruction": [],
+    "unresolved": []
+  }
+}

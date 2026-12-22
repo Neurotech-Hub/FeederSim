@@ -1,0 +1,250 @@
+{
+  "pair": "Crowned - Loose Fit",
+  "model": "on",
+  "pellets": 15,
+  "debris": 100,
+  "seed": 1,
+  "pelletCollider": "spheres-38",
+  "phase": "finished",
+  "incomplete": false,
+  "runtime": "27.2 s",
+  "auditSampleIntervalS": 0.01,
+  "auditSamples": 294,
+  "penetrationToleranceUm": 10,
+  "definitions": {
+    "sphereCentreInsideSolid": "At least one collision-sphere centre of the invalid fragment lies inside the drum or hopper solid.",
+    "surfacePenetrationBeyond10umWithCentreOutside": "The collision-sphere surface penetrates a surface by more than 10 µm, while every sphere centre remains outside the solid.",
+    "penetrationDepth": "Largest overlap of any collision sphere of the fragment with the drum or hopper surface: minus the minimum signed clearance."
+  },
+  "wholeRun": {
+    "observations": 13262,
+    "sphereCentreInsideSolid": 2038,
+    "surfacePenetrationBeyond10umWithCentreOutside": 11224,
+    "uncertainContainment": 0,
+    "uniqueFragments": 78,
+    "uniqueFragmentsWithSphereCentreInsideSolid": 36,
+    "uniqueFragmentsOnlySurfacePenetration": 42,
+    "penetration": {
+      "observations": 13262,
+      "minimumUm": 0,
+      "percentile25Um": 51.831323761952255,
+      "medianUm": 75.79533644583583,
+      "percentile75Um": 159.76755538419985,
+      "percentile95Um": 430.991745207173,
+      "maximumUm": 6113.427565482058,
+      "bins": {
+        "10–20 µm": 351,
+        "20–50 µm": 2494,
+        "50–100 µm": 5298,
+        "100–250 µm": 3541,
+        "250–500 µm": 1138,
+        "500–1000 µm": 396,
+        ">1000 µm": 29
+      }
+    },
+    "penetrationWithCentreInside": {
+      "observations": 2038,
+      "minimumUm": 95.30024683446024,
+      "percentile25Um": 232.70461456374693,
+      "medianUm": 379.1089323713602,
+      "percentile75Um": 460.6420566405799,
+      "percentile95Um": 697.3781926744601,
+      "maximumUm": 6113.427565482058,
+      "bins": {
+        "10–20 µm": 0,
+        "20–50 µm": 0,
+        "50–100 µm": 1,
+        "100–250 µm": 794,
+        "250–500 µm": 818,
+        "500–1000 µm": 396,
+        ">1000 µm": 29
+      }
+    },
+    "penetrationWithCentreOutside": {
+      "observations": 11224,
+      "minimumUm": 0,
+      "percentile25Um": 49.59838808601528,
+      "medianUm": 68.07477170851311,
+      "percentile75Um": 106.0507167649583,
+      "percentile95Um": 234.13021102118083,
+      "maximumUm": 392.081035361225,
+      "bins": {
+        "10–20 µm": 351,
+        "20–50 µm": 2494,
+        "50–100 µm": 5297,
+        "100–250 µm": 2747,
+        "250–500 µm": 320,
+        "500–1000 µm": 0,
+        ">1000 µm": 0
+      }
+    },
+    "surfaceOfPenetration": {
+      "drum": 393,
+      "hopper": 12859
+    },
+    "nearBothSurfaces": 6489,
+    "depthCensoredBySearchLimit": 0,
+    "penetrationAtOrBelow10um": 15,
+    "penetrationAtOrBelow10umReasons": {
+      "surface penetration exceeds 10 µm": 15
+    }
+  },
+  "rotation": {
+    "observations": 11324,
+    "sphereCentreInsideSolid": 1893,
+    "surfacePenetrationBeyond10umWithCentreOutside": 9431,
+    "uncertainContainment": 0,
+    "uniqueFragments": 59,
+    "uniqueFragmentsWithSphereCentreInsideSolid": 24,
+    "uniqueFragmentsOnlySurfacePenetration": 35,
+    "penetration": {
+      "observations": 11324,
+      "minimumUm": 0,
+      "percentile25Um": 56.39164420308812,
+      "medianUm": 80.16784736448247,
+      "percentile75Um": 179.21286262325611,
+      "percentile95Um": 431.4575523784894,
+      "maximumUm": 3620.563544291382,
+      "bins": {
+        "10–20 µm": 134,
+        "20–50 µm": 1554,
+        "50–100 µm": 4886,
+        "100–250 µm": 3332,
+        "250–500 µm": 1063,
+        "500–1000 µm": 340,
+        ">1000 µm": 13
+      }
+    },
+    "penetrationWithCentreInside": {
+      "observations": 1893,
+      "minimumUm": 95.30024683446024,
+      "percentile25Um": 230.54500149666484,
+      "medianUm": 374.1724056495497,
+      "percentile75Um": 457.34686546449205,
+      "percentile95Um": 694.9099116726507,
+      "maximumUm": 3620.563544291382,
+      "bins": {
+        "10–20 µm": 0,
+        "20–50 µm": 0,
+        "50–100 µm": 1,
+        "100–250 µm": 766,
+        "250–500 µm": 773,
+        "500–1000 µm": 340,
+        ">1000 µm": 13
+      }
+    },
+    "penetrationWithCentreOutside": {
+      "observations": 9431,
+      "minimumUm": 0,
+      "percentile25Um": 53.97770036683927,
+      "medianUm": 70.98334886232374,
+      "percentile75Um": 115.4875934064147,
+      "percentile95Um": 237.53713480992292,
+      "maximumUm": 392.081035361225,
+      "bins": {
+        "10–20 µm": 134,
+        "20–50 µm": 1554,
+        "50–100 µm": 4885,
+        "100–250 µm": 2566,
+        "250–500 µm": 290,
+        "500–1000 µm": 0,
+        ">1000 µm": 0
+      }
+    },
+    "surfaceOfPenetration": {
+      "drum": 263,
+      "hopper": 11060
+    },
+    "nearBothSurfaces": 5564,
+    "depthCensoredBySearchLimit": 0,
+    "penetrationAtOrBelow10um": 2,
+    "penetrationAtOrBelow10umReasons": {
+      "surface penetration exceeds 10 µm": 2
+    }
+  },
+  "finalState": {
+    "observations": 38,
+    "sphereCentreInsideSolid": 7,
+    "surfacePenetrationBeyond10umWithCentreOutside": 31,
+    "uncertainContainment": 0,
+    "uniqueFragments": 38,
+    "uniqueFragmentsWithSphereCentreInsideSolid": 7,
+    "uniqueFragmentsOnlySurfacePenetration": 31,
+    "penetration": {
+      "observations": 38,
+      "minimumUm": 18.102269581770248,
+      "percentile25Um": 61.79766061259761,
+      "medianUm": 87.4414973371359,
+      "percentile75Um": 191.8585010034825,
+      "percentile95Um": 423.8658361816553,
+      "maximumUm": 686.2580089420085,
+      "bins": {
+        "10–20 µm": 1,
+        "20–50 µm": 4,
+        "50–100 µm": 15,
+        "100–250 µm": 15,
+        "250–500 µm": 2,
+        "500–1000 µm": 1,
+        ">1000 µm": 0
+      }
+    },
+    "penetrationWithCentreInside": {
+      "observations": 7,
+      "minimumUm": 138.81804063010554,
+      "percentile25Um": 230.53206720689815,
+      "medianUm": 248.06814707820985,
+      "percentile75Um": 437.6490279962403,
+      "percentile95Um": 617.5823968645285,
+      "maximumUm": 686.2580089420085,
+      "bins": {
+        "10–20 µm": 0,
+        "20–50 µm": 0,
+        "50–100 µm": 0,
+        "100–250 µm": 4,
+        "250–500 µm": 2,
+        "500–1000 µm": 1,
+        ">1000 µm": 0
+      }
+    },
+    "penetrationWithCentreOutside": {
+      "observations": 31,
+      "minimumUm": 18.102269581770248,
+      "percentile25Um": 57.11708980352383,
+      "medianUm": 78.81311071343782,
+      "percentile75Um": 136.9633345055405,
+      "percentile95Um": 218.26942379763187,
+      "maximumUm": 245.87226699510848,
+      "bins": {
+        "10–20 µm": 1,
+        "20–50 µm": 4,
+        "50–100 µm": 15,
+        "100–250 µm": 11,
+        "250–500 µm": 0,
+        "500–1000 µm": 0,
+        ">1000 µm": 0
+      }
+    },
+    "surfaceOfPenetration": {
+      "drum": 1,
+      "hopper": 37
+    },
+    "nearBothSurfaces": 18,
+    "depthCensoredBySearchLimit": 0,
+    "penetrationAtOrBelow10um": 0,
+    "penetrationAtOrBelow10umReasons": {}
+  },
+  "resistanceMetrics": {
+    "interval": "rotation",
+    "steps": 5000,
+    "durationS": 2.500000000000002,
+    "meanResistanceNm": 0.00010589343915999899,
+    "percentile95ResistanceNm": 0.0007241585825582454,
+    "resistingWorkJ": 0.000286537331202167,
+    "resistingWorkDefinition": "W = integral of total inferred resistance torque with respect to drum angle along the commanded direction, in joules.",
+    "resistanceThresholdMicroNm": 100,
+    "timeAboveResistanceThresholdS": 0.2930000000000002,
+    "confinedFragmentExposureFragmentS": 0.43700000000000033,
+    "confinedFragmentExposureDefinition": "Integral of the number of eligible confined fragments over rotation time, in fragment-seconds.",
+    "validation": "Unvalidated. Inferred from the rotor angular-impulse balance."
+  }
+}

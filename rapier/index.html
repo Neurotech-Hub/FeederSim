@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FeederSim</title>
+  </head>
+  <body>
+    <div id="app">
+      <div class="workspace" id="workspace">
+        <main class="layout">
+          <aside class="panel left" id="leftPanel"></aside>
+          <section class="viewport">
+            <div class="scene-area">
+              <div id="scene"></div>
+              <div class="drawer-toggles">
+                <button type="button" id="toggleLeft" aria-controls="leftPanel" aria-expanded="false">Setup</button>
+                <button type="button" id="toggleRight" aria-controls="rightPanel" aria-expanded="false">Results</button>
+              </div>
+              <div class="view-tools" id="viewTools"></div>
+              <button type="button" id="viewReset" class="view-reset" aria-label="Reset viewer" title="Reset viewer">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                  <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/>
+                  <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4.5 4.8v4.4h4.4"/>
+                </svg>
+              </button>
+              <div class="view-adjust" id="viewAdjust"></div>
+              <div class="viewport-legends">
+                <div class="legend particle-legend" id="particleLegend">
+                  <span><i class="swatch pellet"></i>Pellets</span>
+                  <span><i class="swatch debris"></i>Debris</span>
+                  <span><i class="swatch drum"></i>Drum</span>
+                </div>
+                <div id="frictionLegend" hidden class="legend heat-legend">
+                  <span id="heatLegendTitle">Cumulative resistance to drum rotation</span>
+                  <span>low</span>
+                  <i class="heat-scale" aria-hidden="true"></i>
+                  <span>high <span id="frictionMax"></span></span>
+                  <span id="heatNote" hidden></span>
+                </div>
+              </div>
+            </div>
+          </section>
+          <aside class="panel right" id="rightPanel">
+            <section class="run-controls">
+              <div class="run-head">
+                <h2>Run</h2>
+                <div id="status" class="status" role="status">Starting…</div>
+              </div>
+              <div class="transport" id="transport"></div>
+            </section>
+            <div id="runResults"></div>
+          </aside>
+        </main>
+        <div
+          class="split-divider"
+          id="splitDivider"
+          role="separator"
+          aria-orientation="horizontal"
+          aria-label="Resize timeline"
+          aria-valuemin="22"
+          aria-valuemax="75"
+          aria-valuenow="40"
+          tabindex="0"
+        >
+          <span class="split-grip" aria-hidden="true"></span>
+        </div>
+        <section class="torque-timeline" id="torqueTimeline">
+          <div class="torque-header">
+            <strong>Timeline</strong>
+            <div class="torque-axis" role="radiogroup" aria-label="Plot axis">
+              <label><input type="radio" name="plotAxis" value="time" checked> Time</label>
+              <label><input type="radio" name="plotAxis" value="angle"> Angle</label>
+              <label><input type="radio" name="plotAxis" value="polar"> Polar</label>
+              <label class="threshold-toggle"><input type="checkbox" id="showThresholds" checked> Thresholds</label>
+            </div>
+            <div class="timeline-actions">
+              <button type="button" id="timelineAutoFit">Auto fit</button>
+              <button type="button" id="timelineExpand" aria-pressed="false" aria-label="Expand timeline to full workspace">Expand</button>
+            </div>
+            <div class="legend">
+              <span><i class="swatch motor"></i>Motor drive torque (unvalidated)</span>
+              <span><i class="swatch resistance"></i>Contact resistance (unvalidated)</span>
+              <span><i class="swatch lag"></i>Motor lag</span>
+              <span><i class="swatch speed"></i>Drum speed</span>
+              <span><i class="swatch clearance"></i>Debris clearance</span>
+              <span id="availableTorqueLegend"><i class="swatch threshold"></i>Motor available torque</span>
+              <span><i class="swatch stall"></i>Stall</span>
+            </div>
+          </div>
+          <canvas class="plot" id="plot" width="900" height="220" tabindex="0" aria-label="Run timeline"></canvas>
+          <p class="cursor-readout" id="cursorReadout">Move across a chart to inspect a recorded sample.</p>
+        </section>
+      </div>
+    </div>
+    <script type="module" src="/src/ui/main.ts"></script>
+  </body>
+</html>

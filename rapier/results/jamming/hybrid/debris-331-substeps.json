@@ -1,0 +1,97 @@
+{
+  "restoredAngleDeg": 37.98055373610536,
+  "previousPenetrationUm": 9.999177800505002,
+  "proposedHoldPenetrationUm": 10.060380199358564,
+  "oneStepSolverPenetrationUm": 10.045739240781506,
+  "trials": [
+    {
+      "count": 1,
+      "finalPenetrationUm": 10.045739240781506,
+      "success": false,
+      "samples": [
+        {
+          "substep": 1,
+          "angleDeg": 37.991768559432344,
+          "penetrationUm": 10.045739240781506,
+          "admissible": false
+        }
+      ]
+    },
+    {
+      "count": 2,
+      "finalPenetrationUm": 10.043256404083104,
+      "success": false,
+      "samples": [
+        {
+          "substep": 1,
+          "angleDeg": 37.986161147768854,
+          "penetrationUm": 10.015474927988759,
+          "admissible": false
+        },
+        {
+          "substep": 2,
+          "angleDeg": 37.991768559432344,
+          "penetrationUm": 10.043256404083104,
+          "admissible": false
+        }
+      ]
+    },
+    {
+      "count": 3,
+      "finalPenetrationUm": 10.041353153029695,
+      "success": false,
+      "samples": [
+        {
+          "substep": 1,
+          "angleDeg": 37.984292010547684,
+          "penetrationUm": 10.005557677841294,
+          "admissible": false
+        },
+        {
+          "substep": 2,
+          "angleDeg": 37.98803028499002,
+          "penetrationUm": 10.024213472207911,
+          "admissible": false
+        },
+        {
+          "substep": 3,
+          "angleDeg": 37.991768559432344,
+          "penetrationUm": 10.041353153029695,
+          "admissible": false
+        }
+      ]
+    },
+    {
+      "count": 4,
+      "finalPenetrationUm": 10.040349863666364,
+      "success": false,
+      "samples": [
+        {
+          "substep": 1,
+          "angleDeg": 37.9833574419371,
+          "penetrationUm": 10.000645396833956,
+          "admissible": false
+        },
+        {
+          "substep": 2,
+          "angleDeg": 37.986161147768854,
+          "penetrationUm": 10.015001355861365,
+          "admissible": false
+        },
+        {
+          "substep": 3,
+          "angleDeg": 37.98896485360059,
+          "penetrationUm": 10.027989912352533,
+          "admissible": false
+        },
+        {
+          "substep": 4,
+          "angleDeg": 37.991768559432344,
+          "penetrationUm": 10.040349863666364,
+          "admissible": false
+        }
+      ]
+    }
+  ],
+  "successfulSubsteps": null
+}
