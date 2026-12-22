@@ -12,7 +12,7 @@ export const defaultParams: SimulationParams = {
   gravityDirection: [-1, 0, 0],
   gravity: 9.81,
 
-  pelletCount: 15,
+  pelletCount: 50,
   pelletMassKg: 0.00002,
   pelletDiameterMm: 3.5,
   pelletHeightMm: 2.5,
@@ -20,9 +20,9 @@ export const defaultParams: SimulationParams = {
   pelletSizeVariation: 0.05,
   pelletShape: "filleted-cylinder",
   pelletRingCount: 12,
-  pelletCollider: "spheres-38",
+  pelletCollider: "spheres-8",
 
-  debrisCount: 0,
+  debrisCount: 100,
   debrisMinMm: 0.2,
   debrisMaxMm: 1.5,
   debrisShape: "irregular",
