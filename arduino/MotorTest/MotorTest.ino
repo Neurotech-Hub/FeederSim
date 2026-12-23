@@ -1,8 +1,9 @@
 // 28BYJ-48 motor test over the USB serial monitor.
 //
 // Driver: ULN2003. Connect IN1-IN4 to the pins below, 5 V, and GND.
-// Half-step drive is 2048 steps per output revolution.
-// Default speed is 800 steps/sec, about 23 rpm.
+// Default drive energizes 2 coils and is 1024 steps per output revolution.
+// coils 1 uses one coil at a time. Both modes are 1024 steps/rev.
+// Default speed is 500 steps/sec, about 29 rpm at 1024 steps/rev.
 // Default direction is -1.
 //
 // Open the serial monitor at 115200 baud with newline endings, then send:
@@ -10,7 +11,8 @@
 //   stop
 //   direction 1
 //   direction -1
-//   speed 800
+//   speed 500
+//   coils 2
 //   reverse 4 0.5
 //   agit 1
 //   agit 2
@@ -26,11 +28,11 @@
 //
 // agit 1-5 starts one of five shake patterns. agit off stops the shake and
 // releases the motor. Each pattern pauses at the turn so the motor can reverse.
-//   1  fast twitch: 16 half-steps at 650 steps/sec, 3 ms turn pause
-//   2  short shake: 28 half-steps at 550 steps/sec, 6 ms turn pause
-//   3  drum rock: 80 half-steps at 450 steps/sec, 8 ms turn pause
-//   4  full-step punch: 24 full steps at 280 full-steps/sec, 8 ms turn pause
-//   5  slam: 48 half-steps at 700 steps/sec, 40 ms hold at each turn
+//   1  fast twitch: 16 steps at 650 steps/sec, 3 ms turn pause
+//   2  short shake: 28 steps at 550 steps/sec, 6 ms turn pause
+//   3  drum rock: 80 steps at 450 steps/sec, 8 ms turn pause
+//   4  full-step punch: 24 steps at 280 steps/sec, 8 ms turn pause
+//   5  slam: 48 steps at 700 steps/sec, 40 ms hold at each turn
 //
 // stop releases all four coils so the motor is unpowered.
 
@@ -39,17 +41,20 @@ const int PIN_IN2 = 9;
 const int PIN_IN3 = 10;
 const int PIN_IN4 = 11;
 
-const int STEPS_PER_REV = 2048;
-const float DEFAULT_STEPS_PER_SEC = 800.0;
+const int STEPS_PER_REV = 1024;
+const float DEFAULT_STEPS_PER_SEC = 500.0;
 
-const byte HALF_STEP[8] = {
+const byte ONE_COIL[4] = {
   0b1000,
-  0b1100,
   0b0100,
-  0b0110,
   0b0010,
+  0b0001
+};
+
+const byte TWO_COIL[4] = {
+  0b1100,
+  0b0110,
   0b0011,
-  0b0001,
   0b1001
 };
 
@@ -61,6 +66,7 @@ enum MotorMode {
 
 MotorMode mode = MODE_STOPPED;
 int direction = -1;
+int coilCount = 2;
 float stepsPerSec = DEFAULT_STEPS_PER_SEC;
 float reverseEverySeconds = 0.0;
 float reverseForSeconds = 0.0;
@@ -156,6 +162,10 @@ void handleLine(char *text) {
     setSpeed(strtok(NULL, " \t"));
     return;
   }
+  if (strcmp(command, "coils") == 0) {
+    setCoils(strtok(NULL, " \t"));
+    return;
+  }
   if (strcmp(command, "reverse") == 0) {
     char *everyValue = strtok(NULL, " \t");
     char *forValue = strtok(NULL, " \t");
@@ -230,6 +240,25 @@ void setSpeed(char *value) {
   Serial.println(F(" rpm"));
 }
 
+void setCoils(char *value) {
+  if (value == NULL) {
+    Serial.print(F("coils "));
+    Serial.println(coilCount);
+    return;
+  }
+  int next = atoi(value);
+  if (next != 1 && next != 2) {
+    Serial.println(F("coils must be 1 or 2"));
+    return;
+  }
+  coilCount = next;
+  if (mode != MODE_STOPPED) {
+    writeCoils(coilPattern());
+  }
+  Serial.print(F("coils "));
+  Serial.println(coilCount);
+}
+
 bool reverseEnabled() {
   return reverseEverySeconds > 0.0 && reverseForSeconds > 0.0;
 }
@@ -302,12 +331,8 @@ void setAgit(char *first, char *second) {
     agitHoldMs = 8;
   } else if (agitMode == 4) {
     agitStroke = 24;
-    agitStepSize = 2;
     agitSpeed = 280.0;
     agitHoldMs = 8;
-    if ((phase % 2) == 0) {
-      stepMotor(1);
-    }
   } else {
     agitStroke = 48;
     agitSpeed = 700.0;
@@ -389,15 +414,22 @@ void updateMotion() {
   }
 }
 
+byte coilPattern() {
+  if (coilCount == 1) {
+    return ONE_COIL[phase];
+  }
+  return TWO_COIL[phase];
+}
+
 void stepMotor(int stepDelta) {
   phase += stepDelta;
-  while (phase > 7) {
-    phase -= 8;
+  while (phase > 3) {
+    phase -= 4;
   }
   while (phase < 0) {
-    phase += 8;
+    phase += 4;
   }
-  writeCoils(HALF_STEP[phase]);
+  writeCoils(coilPattern());
 }
 
 void writeCoils(byte pattern) {
@@ -420,6 +452,7 @@ void printHelp() {
   Serial.println(F("  stop"));
   Serial.println(F("  direction 1 | -1"));
   Serial.println(F("  speed <steps/sec>"));
+  Serial.println(F("  coils 1 | 2"));
   Serial.println(F("  reverse <every_s> <for_s>"));
   Serial.println(F("  agit 1  fast twitch"));
   Serial.println(F("  agit 2  short shake"));
@@ -462,6 +495,8 @@ void printStatus() {
   }
   Serial.print(F("  direction "));
   Serial.print(direction);
+  Serial.print(F("  coils "));
+  Serial.print(coilCount);
   Serial.print(F("  speed "));
   Serial.print(stepsPerSec, 1);
   Serial.print(F("  reverse "));
