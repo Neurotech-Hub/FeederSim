@@ -52,7 +52,7 @@ export const defaultParams: SimulationParams = {
   controllerKd: 0.0008,
   stallAngleLagDeg: 15,
   stallDurationS: 0.25,
-  indexes: 4,
+  indexes: 8,
 
   timestepS: 1 / 2000,
   solverIterations: 8,

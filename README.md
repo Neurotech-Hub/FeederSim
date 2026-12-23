@@ -20,7 +20,7 @@ Open the address printed by Vite.
 
 The simulator starts with 50 pellets and 100 debris fragments. Pellets use the 8-sphere collision shape, which runs faster than the 38-sphere shape. The 38-sphere shape remains available under Advanced as the detailed reference. The 8-sphere shape can penetrate the drum and hopper walls more than the 38-sphere shape.
 
-The default reward cycle count is 4.
+The default reward cycle count is 8.
 
 ## Hopper and drum designs
 

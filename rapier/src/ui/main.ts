@@ -94,6 +94,8 @@ display.add(loadGroup);
 const outletGroup = new THREE.Group();
 display.add(outletGroup);
 let particleMeshes: THREE.Object3D[] = [];
+let displayedParticles: Float32Array | number[] | null = null;
+let displayedRotor: number[] | null = null;
 const sphereGeometry = new THREE.SphereGeometry(1, 12, 8);
 const pelletMaterial = new THREE.MeshStandardMaterial({ color: 0xf5c64c, roughness: 0.48, metalness: 0.04, clippingPlanes: [] });
 const debrisMaterial = new THREE.MeshStandardMaterial({ color: 0xba794c, roughness: 0.62, clippingPlanes: [] });
@@ -160,9 +162,11 @@ function resetViewer() {
   setChecked("showLoads", true);
   setChecked("clip", false);
   const heatSource = document.getElementById("heatSource") as HTMLSelectElement | null;
-  const heatPeriod = document.getElementById("heatPeriod") as HTMLSelectElement | null;
+  const heatThreshold = document.getElementById("heatThreshold") as HTMLInputElement | null;
   if (heatSource) heatSource.value = "both";
-  if (heatPeriod) heatPeriod.value = "dispensing";
+  if (heatThreshold) heatThreshold.value = "0";
+  const heatThresholdValue = document.getElementById("heatThresholdValue");
+  if (heatThresholdValue) heatThresholdValue.textContent = "0%";
   const clipZ = document.getElementById("clipZ") as HTMLInputElement | null;
   if (clipZ) clipZ.value = "0";
   const opacity = document.getElementById("hopperOpacity") as HTMLInputElement | null;
@@ -226,6 +230,9 @@ function buildParticles() {
     }
     particleGroup.add(group);
     particleMeshes.push(group);
+  }
+  if (displayedParticles && displayedRotor && displayedParticles.length >= particleMeshes.length * 7) {
+    applyParticleState(displayedParticles, displayedRotor);
   }
 }
 
@@ -301,6 +308,8 @@ function placeCollectionSurface(vertices: ArrayLike<number>) {
 }
 
 function applyParticleState(data: Float32Array | number[], rotor: number[]) {
+  displayedParticles = data;
+  displayedRotor = rotor;
   const collected: number[] = [];
   for (let i = 0; i < particleMeshes.length; i++) {
     const o = i * 7;
@@ -519,38 +528,65 @@ function heatPoints(cells: { x: number; y: number; z: number; value: number }[],
   return points;
 }
 
+function heatThresholdFraction() {
+  const input = document.getElementById("heatThreshold") as HTMLInputElement | null;
+  const value = Number(input?.value ?? 0);
+  return Number.isFinite(value) ? Math.min(1, Math.max(0, value / 100)) : 0;
+}
+
 function drawFrictionHeatmap() {
   clearHeatGroup(drumHeatGroup);
   clearHeatGroup(hopperHeatGroup);
   const legend = document.getElementById("frictionLegend");
   const enabled = (document.getElementById("showLoads") as HTMLInputElement | null)?.checked ?? false;
-  const period = (document.getElementById("heatPeriod") as HTMLSelectElement | null)?.value ?? "dispensing";
-  const sourceBins = period === "stall" ? latestFrictionHeatmap.stall : latestFrictionHeatmap.dispensing;
-  const selected = sourceBins
+  const selected = latestFrictionHeatmap.dispensing
     .map((bin) => ({ surface: bin.surface, x: bin.x, y: bin.y, z: bin.z, value: selectedHeatValue(bin) }))
     .filter((bin) => bin.value > 0);
-  const visible = enabled && selected.length > 0;
-  drumHeatGroup.visible = visible;
-  hopperHeatGroup.visible = visible;
-  if (legend) legend.hidden = !visible;
+  const hasData = enabled && selected.length > 0;
   const controls = document.getElementById("heatControls");
   if (controls) controls.hidden = !enabled;
+  const thresholdLabel = document.getElementById("heatThresholdValue");
+  if (thresholdLabel) thresholdLabel.textContent = `${Math.round(heatThresholdFraction() * 100)}%`;
+
+  const radius = smoothingRadiusM();
+  const diffuse: Record<"drum" | "hopper", { x: number; y: number; z: number; value: number }[]> = { drum: [], hopper: [] };
+  let minValue = Infinity;
+  let maxValue = 0;
+  if (hasData) {
+    for (const surface of ["drum", "hopper"] as const) {
+      diffuse[surface] = diffuseHeat(selected.filter((bin) => bin.surface === surface), radius);
+      for (const cell of diffuse[surface]) {
+        if (!(cell.value > 0)) continue;
+        minValue = Math.min(minValue, cell.value);
+        maxValue = Math.max(maxValue, cell.value);
+      }
+    }
+  }
+  const threshold = heatThresholdFraction();
+  const span = maxValue - minValue;
+  const cutoff = Number.isFinite(minValue) ? minValue + threshold * (span > 0 ? span : 0) : 0;
+  let shown = 0;
+  for (const surface of ["drum", "hopper"] as const) {
+    diffuse[surface] = diffuse[surface].filter((cell) => {
+      if (!(cell.value > 0)) return false;
+      const normalized = span > 0 ? (cell.value - minValue) / span : 1;
+      return normalized + 1e-12 >= threshold && cell.value + 1e-18 >= cutoff;
+    });
+    shown += diffuse[surface].length;
+  }
+  const visible = hasData && shown > 0;
+  drumHeatGroup.visible = visible;
+  hopperHeatGroup.visible = visible;
+  if (legend) legend.hidden = !hasData;
   const note = document.getElementById("heatNote");
   if (note) {
-    note.hidden = !enabled || visible;
-    note.textContent = period === "stall"
-      ? "No resistance recorded during a detected stall."
+    note.hidden = !hasData || visible;
+    note.textContent = hasData && !visible
+      ? "No resistance above the threshold."
       : "Resistance accumulates while the drum is dispensing.";
   }
   if (!visible) return;
 
-  const radius = smoothingRadiusM();
-  const diffuse: Record<"drum" | "hopper", { x: number; y: number; z: number; value: number }[]> = { drum: [], hopper: [] };
-  let maxValue = 0;
-  for (const surface of ["drum", "hopper"] as const) {
-    diffuse[surface] = diffuseHeat(selected.filter((bin) => bin.surface === surface), radius);
-    for (const cell of diffuse[surface]) maxValue = Math.max(maxValue, cell.value);
-  }
   for (const surface of ["drum", "hopper"] as const) {
     const group = surface === "drum" ? drumHeatGroup : hopperHeatGroup;
     if (diffuse[surface].length) group.add(heatPoints(diffuse[surface], maxValue, radius));
@@ -560,7 +596,7 @@ function drawFrictionHeatmap() {
   const maxLabel = document.getElementById("frictionMax");
   if (maxLabel) maxLabel.textContent = `total ${(total * 1e6).toPrecision(3)} µN·m·s`;
   const title = document.getElementById("heatLegendTitle");
-  if (title) title.textContent = period === "stall" ? "Resistance during stalls" : "Cumulative resistance to drum rotation";
+  if (title) title.textContent = "Cumulative resistance to drum rotation";
 }
 
 function drawLoads(points: { x: number; y: number; z: number; impulseNs: number }[]) {
@@ -716,7 +752,6 @@ const parameterGroups: { title: string; fields: Field[] }[] = [
       },
       { key: "settleTimeS", label: "Settling time, s", step: 0.1 },
       { key: "rotorCollider", label: "Rotor collider", options: ["trimesh", "prism-compound", "vhacd"] },
-      { key: "pelletCollider", label: "Pellet collider: spheres-38 is the detailed reference; spheres-8 is the fast option and penetrates walls more", options: ["spheres-38", "spheres-8"] },
     ],
   },
 ];
@@ -806,32 +841,51 @@ function pairOptionsHtml() {
   return partPairs.map((pair) => `<option value="${pair.id}" ${pair.id === selectedPairId ? "selected" : ""}>${escapeHtml(pair.name)}</option>`).join("");
 }
 
+function loadPreset(): "singulation" | "clearance" | "mixed" | null {
+  if (params.pelletCount === 25 && params.debrisCount === 0) return "singulation";
+  if (params.pelletCount === 0 && params.debrisCount === 150) return "clearance";
+  if (params.pelletCount === defaultParams.pelletCount && params.debrisCount === defaultParams.debrisCount) return "mixed";
+  return null;
+}
+
+function colliderMode(): "fast" | "accurate" | null {
+  if (params.pelletCollider === "spheres-8") return "fast";
+  if (params.pelletCollider === "spheres-38") return "accurate";
+  return null;
+}
+
 function renderLeft() {
   const particles = parameterGroups.find((group) => group.title === "Particles")!;
   const contacts = parameterGroups.find((group) => group.title.startsWith("Contacts"))!;
   const motor = parameterGroups.find((group) => group.title === "Motor")!;
   const solver = parameterGroups.find((group) => group.title === "Solver")!;
+  const accuracy = colliderMode();
+  const preset = loadPreset();
   left.innerHTML = `
     <div class="inspector-brand"><h1>FeederSim</h1><span class="app-version">${escapeHtml(appVersion)}</span></div>
+    <div class="model-select">
+      <div class="field field-wide"><label for="partPair">Hopper and drum pair</label>
+        <select id="partPair">${pairOptionsHtml()}</select>
+      </div>
+      <pre id="placementWarnings" hidden></pre>
+    </div>
+    <div class="run-modes">
+      <div class="mode-toggle" role="group" aria-label="Pellet collider">
+        <button type="button" data-accuracy="fast" aria-pressed="${accuracy === "fast"}">Fast</button>
+        <button type="button" data-accuracy="accurate" aria-pressed="${accuracy === "accurate"}">Accurate</button>
+      </div>
+      <div class="mode-toggle" role="group" aria-label="Particle load">
+        <button type="button" data-load="singulation" aria-pressed="${preset === "singulation"}">Singulation</button>
+        <button type="button" data-load="clearance" aria-pressed="${preset === "clearance"}">Clearance</button>
+        <button type="button" data-load="mixed" aria-pressed="${preset === "mixed"}">Mixed</button>
+      </div>
+    </div>
     <div class="inspector-tabs" role="tablist" aria-label="Setup inspector">
       <button type="button" role="tab" data-tab="setup" aria-selected="${inspectorTab === "setup"}">Setup</button>
       <button type="button" role="tab" data-tab="materials" aria-selected="${inspectorTab === "materials"}">Materials</button>
       <button type="button" role="tab" data-tab="advanced" aria-selected="${inspectorTab === "advanced"}">Advanced</button>
     </div>
     <div class="tab-panel" data-panel="setup" ${inspectorTab === "setup" ? "" : "hidden"}>
-      <details open><summary>Model</summary><div class="body">
-        <div class="field field-wide"><label for="partPair">Hopper and drum pair</label>
-          <select id="partPair">${pairOptionsHtml()}</select>
-        </div>
-        <p class="note" id="partPairNote">${escapeHtml(partPairs.find((pair) => pair.id === selectedPairId)?.description ?? "Each pair loads its matching Hopper and Drum together.")}</p>
-        <details class="advanced-geometry"><summary>Geometry alignment</summary><div class="body">
-          ${vectorField("rotorAxis", "Rotor axis")}
-          ${vectorField("rotorPivotMm", "Pivot, mm")}
-          ${vectorField("gravityDirection", "Gravity direction")}
-          <p class="tech-note">Relative CAD coordinates are preserved. STL files are in millimetres. Axial closures represent the motor and bearing.</p>
-        </div></details>
-        <pre id="placementWarnings" hidden></pre>
-      </div></details>
       <details open><summary>Particles</summary><div class="body">${particles.fields.map(fieldHtml).join("")}</div></details>
     </div>
     <div class="tab-panel" data-panel="materials" ${inspectorTab === "materials" ? "" : "hidden"}>
@@ -854,6 +908,12 @@ function renderLeft() {
         ${fieldHtml({ key: "controllerKp", label: "Controller Kp", step: 0.001 })}
         ${fieldHtml({ key: "controllerKd", label: "Controller Kd", step: 0.0001 })}
         ${fieldHtml({ key: "stallDurationS", label: "Stall duration, s", step: 0.05 })}
+      </div></details>
+      <details class="advanced-geometry"><summary>Geometry alignment</summary><div class="body">
+        ${vectorField("rotorAxis", "Rotor axis")}
+        ${vectorField("rotorPivotMm", "Pivot, mm")}
+        ${vectorField("gravityDirection", "Gravity direction")}
+        <p class="tech-note">Relative CAD coordinates are preserved. STL files are in millimetres. Axial closures represent the motor and bearing.</p>
       </div></details>
       <details><summary>Solver</summary><div class="body">${solver.fields.map(fieldHtml).join("")}
         ${fieldHtml({ key: "gravity", label: "Gravity, m/s²", step: 0.01 })}
@@ -952,17 +1012,47 @@ function selectInspectorTab(tab: "setup" | "materials" | "advanced") {
   });
 }
 
+function applyAccuracy(mode: "fast" | "accurate") {
+  if (modelLoaded) readParamsFromForm();
+  params.pelletCollider = mode === "fast" ? "spheres-8" : "spheres-38";
+  renderLeft();
+  updateAuxiliaryButtons();
+  if (modelLoaded) worker.postMessage({ type: "params", params, rebuild: true });
+}
+
+function applyLoadPreset(preset: "singulation" | "clearance" | "mixed") {
+  const collider = params.pelletCollider === "spheres-38" ? "spheres-38" : "spheres-8";
+  const pair = partPairs.find((item) => item.id === selectedPairId);
+  if (preset === "mixed") {
+    if (modelLoaded) readParamsFromForm();
+    params.pelletCount = defaultParams.pelletCount;
+    params.debrisCount = defaultParams.debrisCount;
+  } else {
+    params = mergeParams();
+    params.pelletCollider = collider;
+    if (pair) applyPairSettings(pair);
+    params.pelletCount = preset === "singulation" ? 25 : 0;
+    params.debrisCount = preset === "singulation" ? 0 : 150;
+  }
+  renderLeft();
+  updateAuxiliaryButtons();
+  if (modelLoaded) worker.postMessage({ type: "params", params, rebuild: true });
+}
+
 function bindLeft() {
   left.querySelectorAll<HTMLButtonElement>("[data-tab]").forEach((button) => {
     button.addEventListener("click", () => selectInspectorTab(button.dataset.tab as typeof inspectorTab));
+  });
+  left.querySelectorAll<HTMLButtonElement>("[data-accuracy]").forEach((button) => {
+    button.addEventListener("click", () => applyAccuracy(button.dataset.accuracy as "fast" | "accurate"));
+  });
+  left.querySelectorAll<HTMLButtonElement>("[data-load]").forEach((button) => {
+    button.addEventListener("click", () => applyLoadPreset(button.dataset.load as "singulation" | "clearance" | "mixed"));
   });
   document.getElementById("drumMaterial")?.addEventListener("change", (event) => applyMaterial("drum", (event.target as HTMLSelectElement).value));
   document.getElementById("hopperMaterial")?.addEventListener("change", (event) => applyMaterial("hopper", (event.target as HTMLSelectElement).value));
   document.getElementById("partPair")?.addEventListener("change", (event) => {
     selectedPairId = (event.target as HTMLSelectElement).value;
-    const note = document.getElementById("partPairNote");
-    const pair = partPairs.find((item) => item.id === selectedPairId);
-    if (note && pair) note.textContent = pair.description || "Each pair loads its matching Hopper and Drum together.";
     void loadSample();
   });
   document.getElementById("recordReplay")?.addEventListener("change", (event) => {
@@ -1424,10 +1514,7 @@ function renderTransport() {
           <option value="pellet">Pellets</option>
           <option value="debris">Debris</option>
         </select>
-        <select id="heatPeriod" aria-label="Heatmap period">
-          <option value="dispensing">During dispensing</option>
-          <option value="stall">During stalls</option>
-        </select>
+        <label>Threshold <input type="range" id="heatThreshold" min="0" max="100" step="1" value="0" aria-label="Heatmap threshold"> <span id="heatThresholdValue">0%</span></label>
       </span>
       <label>Section z <input type="range" id="clipZ" min="-31" max="29" step="0.1" value="0" aria-label="Section position, mm"> mm</label>
     </div>
@@ -1451,7 +1538,7 @@ function renderTransport() {
   toggle("showOutlets", (checked) => { outletGroup.visible = checked; });
   toggle("showLoads", () => drawFrictionHeatmap());
   document.getElementById("heatSource")!.addEventListener("change", () => drawFrictionHeatmap());
-  document.getElementById("heatPeriod")!.addEventListener("change", () => drawFrictionHeatmap());
+  document.getElementById("heatThreshold")!.addEventListener("input", () => drawFrictionHeatmap());
   toggle("clip", (checked) => {
     clipping = checked;
     applyClipping();
@@ -2348,6 +2435,8 @@ worker.onmessage = (event) => {
       break;
     case "loaded": {
       particles = message.particles;
+      displayedParticles = null;
+      displayedRotor = null;
       orientDisplayToGravity();
       resetCamera();
       if (hopperMesh) display.remove(hopperMesh);

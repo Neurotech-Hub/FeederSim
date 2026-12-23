@@ -164,6 +164,17 @@ select, input[type="number"], input[type="text"] {
 .left .field { gap: 6px; margin: 2px 0; }
 .left select, .left input[type="number"], .left input[type="text"] { height: 26px; }
 .left .inspector-tabs button { height: 30px; }
+.model-select { padding: 8px 8px 4px; }
+.model-select .field { margin: 0; }
+.run-modes { padding: 8px 8px 6px; border-bottom: 1px solid var(--border); }
+.mode-toggle { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-bottom: 4px; }
+.mode-toggle button {
+  height: 28px; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--surface-raised); color: var(--text-muted); font-weight: 600;
+}
+.mode-toggle button[aria-pressed="true"] {
+  color: var(--accent); border-color: var(--accent); background: var(--surface);
+}
 .left .note, .left .tech-note { margin: 2px 0 4px; }
 .left .vector-inputs { gap: 4px; }
 .tab-panel[hidden] { display: none !important; }
@@ -253,6 +264,7 @@ button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-v
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
 }
 .view-tools input[type="range"], .view-adjust input[type="range"] { width: 72px; }
+.view-tools #heatThreshold { width: 88px; }
 .view-tools select { height: 28px; max-width: 148px; }
 .view-adjust {
   position: absolute; right: 10px; bottom: 10px; z-index: 2;
